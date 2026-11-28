@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261128_075634
+TVBox 接口抓取报告  20261129_062429
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -146,10 +146,10 @@ TVBox 接口抓取报告  20261128_075634
   文件: tvbox/凯弟.json
   成功URL: https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json
 
-[时光] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/时光.json
-  成功URL: https://jiekou.netlify.app/svip.json
+[时光] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [东篱] okhttp/3.15
   状态: JSON
@@ -346,10 +346,10 @@ TVBox 接口抓取报告  20261128_075634
   文件: tvbox/多咪.json
   成功URL: https://d.kstore.dev/download/4071/api/api.json
 
-[空空4K] okhttp/3.15
-  状态: JSON
-  文件: tvbox/空空4K.json
-  成功URL: https://kong88.dpdns.org/4k.json
+[空空4K] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [鸟叔] okhttp/3.15
   状态: JSON
