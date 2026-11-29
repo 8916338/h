@@ -3643,7 +3643,7 @@
       "key": "qw",
       "name": "七味",
       "type": 3,
-      "api": "https://pan.29o.cn/down.php/64c724e1188ce33d5e8f04eccbcd455e.py",
+      "api": "https://pan.vron.cn/down.php/64c724e1188ce33d5e8f04eccbcd455e.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -4463,6 +4463,33 @@
       "name": "👖采集",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/72b7239d.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_xsx",
+      "name": "💝分享视讯",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享者新视讯.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小鹿",
+      "name": "小鹿",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "大师兄",
+      "name": "大师兄",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

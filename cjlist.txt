@@ -197,7 +197,6 @@ jszycj|👖裤佬丨极速丨采集|type: 1|api: https://jszyapi.com/api.php/pro
 高清资源网|📚七夏┃高大上|type: 1|api: https://api.1080zyku.com/inc/apijson.php
 魔都资源|🤣魔都┃动漫|type: 1|api: https://caiji.moduapi.cc/api.php/provide/vod/?ac=list
 sohu|搜狐|type: 1|api: http://tvbox-1-g5221611.deta.app/vod/sohu
-请勿扒取|💝分享亢龙|type: 1|api: http://110.42.66.100:12678/api.php
 官采|💝分享官源|type: 1|api: https://cj.jusj.top/api.php/provide/vod/?ac=list
 奇异果|💖分享异果|type: 0|api: https://iqiyizyapi.com/api.php/provide/vod/at/xml/
 优质资源|优质资源┃刺桐|type: 1|api: https://api.yyzy-tv.vip/inc/api_mac10_all.php
@@ -331,6 +330,7 @@ kuwomv|酷我｜MV(JX)|type: 1|api: http://nm.4688888.xyz/vod/kuwo/kwmv.php/prov
 CNTV低分辨|CNTV低分辨|type: 1|api: https://zhangqun1818.serv00.net/cctv.php
 巨量资源|巨量资源|type: 1|api: https://api.juliang.live/api/provide/vod
 暴风资源|暴风资源|type: 1|api: https://apibfzy.com/api.php/provide/vod/?ac=list
+未来4K|未来4K|type: 1|api: http://110.42.66.100:12678/api.php
 电影星球|电影星球|type: 1|api: https://www.ysxq.cc/api.php/provide/vod
 虎牙资源|虎牙资源|type: 1|api: https://www.huyaapi.com/api.php/provide/vod/at/json
 芒果资源|芒果资源|type: 0|api: https://caiji.mgzyapi.com/api.php/provide/vod/at/xml/
@@ -355,6 +355,7 @@ vod_无线|雷蒙影视 | ️🚀无线|type: 1|api: https://api.wuxianzy.net/ap
 vod_魔爪|雷蒙影视 | ️🚀魔爪|type: 1|api: https://mozhuazy.com/api.php/provide/vod/
 vod_蜂巢|雷蒙影视 | ️🚀蜂巢|type: 1|api: https://api.fczy888.me/api.php/provide/vod
 鸟叔采集6|6号采集【影片中插播的广告都有诈骗嫌疑,不要相信】|type: 1|api: https://www.feisuzyapi.com/api.php/provide/vod/
+请勿扒取|💝分享亢龙|type: 1|api: http://110.42.66.100:12678/api.php
 豪华资源|🥬┃豪华┃影视|type: 1|api: https://hhzyapi.com/api.php/provide/vod/?ac=list
 天空|🦄天空┃资源|type: 1|api: https://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8/?ac=list
 ①暴風|🌊暴風(采集)|type: 1|api: https://bfzyapi.com/api.php/provide/vod
@@ -395,7 +396,6 @@ t1_豆瓣|🍃豆瓣┃采集|type: 1|api: https://caiji.dbzy.tv/api.php/provide
 52a69bcb-934b-47a8-8315-75c9d6bbd194|魔漫｜平安™|type: 1|api: https://caiji.moduapi.cc/api.php/provide/vod/
 a9e6e326-5a44-5764-fcd1-addc4c76ab76|最大｜平安™|type: 1|api: https://api.zuidapi.com/api.php/provide/vod/
 6768cdcf-4d18-5fef-10d2-98d513b1f991|新浪｜平安™|type: 1|api: https://api.xinlangapi.com/xinlangapi.php/provide/vod/
-未来4K|未来4K|type: 1|api: http://110.42.66.100:12678/api.php
 龙马|龙马|type: 1|api: http://jhysj.jiaheyy.top/api.php/provide/vod/?ac=list
 剧屋影视|剧屋影视|type: 1|api: https://m.juwu.tv/api.php/provide/vod/
 快龙影视|快龙影视|type: 0|api: https://lz.118318.xyz/api.php/provide/vod/at/xml

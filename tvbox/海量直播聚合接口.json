@@ -1256,7 +1256,7 @@
     },
     {
       "name": "夜空1",
-      "url": "https://pan.29o.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
+      "url": "https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
       "ua": "",
       "source": "哈吉米"
     },
@@ -1597,15 +1597,15 @@
       "source": "接口013"
     },
     {
-      "name": "🌐Guovin ┃ 全网聚合",
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
-      "ua": "okhttp/3.15",
-      "source": "接口013"
-    },
-    {
       "name": "📺EasyTV ┃ 熵侦卫视",
       "url": "https://easyzz.dpdns.org/api/tv.png",
       "ua": "",
+      "source": "接口013"
+    },
+    {
+      "name": "🌐Guovin ┃ 全网聚合",
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
+      "ua": "okhttp/3.15",
       "source": "接口013"
     },
     {
