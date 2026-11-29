@@ -5,8 +5,8 @@
       "name": "在线live1",
       "type": 0,
       "url": "https://raw.githubusercontent.com/wlcmc1972/tvbox/main/tv/live1.txt",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://live.fanmingming.cn/tv/{name}.png"
+      "epg": "https://live.zhi35.com/epg.xml",
+      "logo": "https://raw.github.com/fanmingming/live/main/tv/{name}.png"
     }
   ],
   "sites": [
@@ -1397,17 +1397,6 @@
       "url": "https://raw.githubusercontent.com/wlcmc1972/tvbox/main/Web"
     },
     {
-      "name": "-咸鱼-",
-      "type": 0,
-      "url": "https://jx.xyflv.cc/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36",
-          "referer": "https://www.xyflv.cc/"
-        }
-      }
-    },
-    {
       "name": "-虾米-",
       "type": 0,
       "url": "https://jx.xmflv.com/?url=",
@@ -1418,9 +1407,9 @@
       }
     },
     {
-      "name": "-爱酷-",
+      "name": "-极速-",
       "type": 0,
-      "url": "https://jx.zhanlangbu.com/?url=",
+      "url": "https://jx.2s0.cn/player/?url=",
       "ext": {
         "flag": [
           "qq",
@@ -1459,9 +1448,9 @@
       }
     },
     {
-      "name": "-777-",
+      "name": "-77解析-",
       "type": 0,
-      "url": "https://jx.jsonplayer.com/player/?url=",
+      "url": "https://jx.77flv.cc/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -1469,33 +1458,12 @@
       }
     },
     {
-      "name": "-剖云-",
+      "name": "-hls-",
       "type": 0,
-      "url": "https://www.kkvip2022.com/vip/jiexi1/?url=",
+      "url": "https://jx.hls.one/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "-全看-",
-      "type": 0,
-      "url": "https://jx.quankan.app/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "-爱豆-",
-      "type": 0,
-      "url": "https://jx.aidouer.net/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36",
-          "referer": "https://jiejie.uk/"
         }
       }
     }
@@ -1560,8 +1528,9 @@
       ],
       "regex": [
         "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:7\\.166667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:4\\.066667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-        "17.19"
+        "#EXTINF.*?\\s+.*?08646.*?\\.ts",
+        "17.19",
+        "19.63"
       ]
     },
     {
@@ -1616,10 +1585,13 @@
       "name": "1080zyk",
       "hosts": [
         "high24-playback",
-        "high20-playback"
+        "high20-playback",
+        "yzzy.play",
+        "yzzy-dy"
       ],
       "regex": [
-        "16.63"
+        "16.63",
+        "17.66"
       ]
     },
     {
