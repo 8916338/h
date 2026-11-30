@@ -943,12 +943,6 @@
       "source": "yw88075_js"
     },
     {
-      "name": "develop2021线",
-      "url": "http://ztha.top/TVBox/lib/interface.txt",
-      "ua": "",
-      "source": "ztha_top"
-    },
-    {
       "name": "Kimentanm3线",
       "url": "http://ztha.top/TVBox/lib/iptv.m3u",
       "ua": "",
@@ -967,18 +961,6 @@
       "source": "ztha_top"
     },
     {
-      "name": "范明明（需开启V6网络）1线",
-      "url": "http://ztha.top/TVBox/lib/3d75a78a0fc7ede372c03598d6d10367.m3u",
-      "ua": "",
-      "source": "ztha_top"
-    },
-    {
-      "name": "世界杯",
-      "url": "http://ztha.top/TVBox/lib/fwc.m3u",
-      "ua": "",
-      "source": "ztha_top"
-    },
-    {
       "name": "虎牙一起看1线",
       "url": "http://ztha.top/TVBox/lib/huyayqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
@@ -987,12 +969,6 @@
     {
       "name": "斗鱼一起看1线",
       "url": "http://ztha.top/TVBox/lib/douyuyqk.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "ztha_top"
-    },
-    {
-      "name": "B站直播1线",
-      "url": "http://ztha.top/TVBox/lib/bililive.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "ztha_top"
     },
@@ -1033,7 +1009,7 @@
       "source": "东篱"
     },
     {
-      "name": "develop2022线",
+      "name": "develop2021线",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
       "ua": "",
       "source": "东篱"
@@ -1081,7 +1057,7 @@
       "source": "优质"
     },
     {
-      "name": "develop2023线",
+      "name": "develop2022线",
       "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
       "ua": "",
       "source": "余生"
@@ -1172,7 +1148,7 @@
     },
     {
       "name": "live5线",
-      "url": "http://mg.cttv.vip/migu.php",
+      "url": "http://1.94.31.214/live/live9/dgtv.txt",
       "ua": "",
       "source": "刺桐"
     },
@@ -1363,7 +1339,7 @@
       "source": "宝盒"
     },
     {
-      "name": "B站直播2线",
+      "name": "B站直播1线",
       "url": "https://file.icve.com.cn/file_doc/220/1003/370FAE41BD301F89BA1FCD6FDB8D5BD6.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "宝盒"
@@ -1429,12 +1405,6 @@
       "source": "心魔"
     },
     {
-      "name": "develop2024线",
-      "url": "https://ztha.top/TVBox/lib/interface.txt",
-      "ua": "",
-      "source": "挺好"
-    },
-    {
       "name": "Kimentanm5线",
       "url": "https://ztha.top/TVBox/lib/iptv.m3u",
       "ua": "",
@@ -1453,18 +1423,6 @@
       "source": "挺好"
     },
     {
-      "name": "范明明（需开启V6网络）2线",
-      "url": "https://ztha.top/TVBox/lib/3d75a78a0fc7ede372c03598d6d10367.m3u",
-      "ua": "",
-      "source": "挺好"
-    },
-    {
-      "name": "世界杯1线",
-      "url": "https://ztha.top/TVBox/lib/fwc.m3u",
-      "ua": "",
-      "source": "挺好"
-    },
-    {
       "name": "虎牙一起看3线",
       "url": "https://ztha.top/TVBox/lib/huyayqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
@@ -1473,12 +1431,6 @@
     {
       "name": "斗鱼一起看3线",
       "url": "https://ztha.top/TVBox/lib/douyuyqk.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "挺好"
-    },
-    {
-      "name": "B站直播3线",
-      "url": "https://ztha.top/TVBox/lib/bililive.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "挺好"
     },
@@ -1597,15 +1549,15 @@
       "source": "接口013"
     },
     {
-      "name": "📺EasyTV ┃ 熵侦卫视",
-      "url": "https://easyzz.dpdns.org/api/tv.png",
-      "ua": "",
-      "source": "接口013"
-    },
-    {
       "name": "🌐Guovin ┃ 全网聚合",
       "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
       "ua": "okhttp/3.15",
+      "source": "接口013"
+    },
+    {
+      "name": "📺EasyTV ┃ 熵侦卫视",
+      "url": "https://easyzz.dpdns.org/api/tv.png",
+      "ua": "",
       "source": "接口013"
     },
     {
@@ -1645,7 +1597,7 @@
       "source": "接口017"
     },
     {
-      "name": "develop2025线",
+      "name": "develop2023线",
       "url": "https://gh.927223.xyz/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
       "ua": "",
       "source": "接口018"
@@ -2192,7 +2144,7 @@
     },
     {
       "name": "🍿咪咕TV直播",
-      "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
+      "url": "http://8.137.121.66:20241",
       "ua": "",
       "source": "裤佬线路"
     },
