@@ -5,6 +5,8 @@ acfun|A站｜4K(JX)|type: 1|api: https://nm.4688888.xyz/vod/acfun.php/provide/vo
 咪咕|小咕｜星源|type: 1|api: https://xy.183933.xyz/php/咪咕.php
 小乐|小乐｜星源|type: 1|api: https://xy.183933.xyz/php/ls.php/vod
 feifan|🍀┃非凡┃资源|type: 1|api: http://ffzy5.tv/api.php/provide/vod
+tiantang|🍀┃天堂┃资源|type: 1|api: https://api.dyttcj.com/api.php/provide/vod
+JuLiang|🍀┃巨量┃资源|type: 1|api: https://api.juliang.live/api/provide/vod
 dyttzy|电影天堂|type: 1|api: http://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list
 ryzy|牛牛资源|type: 1|api: https://api.niuniuzy.me/api.php/provide/vod/
 bfzy|暴风资源|type: 1|api: https://bfzyapi.com/api.php/provide/vod/?ac=list
@@ -328,7 +330,6 @@ kuwomv|酷我｜MV(JX)|type: 1|api: http://nm.4688888.xyz/vod/kuwo/kwmv.php/prov
 京城|京城｜1K|type: 1|api: https://nm.4688888.xyz/vod/jc.php/provide/vod/
 旺旺短剧|旺旺短剧|type: 1|api: https://zhangqun1818.serv00.net/ww.php
 CNTV低分辨|CNTV低分辨|type: 1|api: https://zhangqun1818.serv00.net/cctv.php
-巨量资源|巨量资源|type: 1|api: https://api.juliang.live/api/provide/vod
 暴风资源|暴风资源|type: 1|api: https://apibfzy.com/api.php/provide/vod/?ac=list
 未来4K|未来4K|type: 1|api: http://110.42.66.100:12678/api.php
 电影星球|电影星球|type: 1|api: https://www.ysxq.cc/api.php/provide/vod
@@ -355,6 +356,7 @@ vod_无线|雷蒙影视 | ️🚀无线|type: 1|api: https://api.wuxianzy.net/ap
 vod_魔爪|雷蒙影视 | ️🚀魔爪|type: 1|api: https://mozhuazy.com/api.php/provide/vod/
 vod_蜂巢|雷蒙影视 | ️🚀蜂巢|type: 1|api: https://api.fczy888.me/api.php/provide/vod
 鸟叔采集6|6号采集【影片中插播的广告都有诈骗嫌疑,不要相信】|type: 1|api: https://www.feisuzyapi.com/api.php/provide/vod/
+巨量资源|巨量资源|type: 1|api: https://api.juliang.live/api/provide/vod
 请勿扒取|💝分享亢龙|type: 1|api: http://110.42.66.100:12678/api.php
 豪华资源|🥬┃豪华┃影视|type: 1|api: https://hhzyapi.com/api.php/provide/vod/?ac=list
 天空|🦄天空┃资源|type: 1|api: https://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8/?ac=list

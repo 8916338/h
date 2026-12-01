@@ -10,7 +10,7 @@ OleLive|欧乐影院 • 外|type: 3|api: https://qist.ugigc.dpdns.org/py/OleLiv
 华谊影视|华谊影视|type: 3|api: https://gh-proxy.org/raw.githubusercontent.com/qist/tvbox/master/py/%E5%8D%8E%E8%B0%8A%E5%BD%B1%E8%A7%86.py
 Didahd|嘀嗒影视|type: 3|api: https://qist.ugigc.dpdns.org/py/Didahd.py
 TVB云播|TVB云播 | 影视|type: 3|api: https://tv.sxi.qzz.io/py/TVB云播.py
-红果短剧|红果 • 短剧|type: 3|api: https://oss-v1.wangmeipo.cn/236/红果短剧.py
+红果短剧|🎬红果｜短剧|type: 3|api: https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/hgdj.py
 世界听书|世界 • 听书|type: 3|api: https://oss-v1.wangmeipo.cn/236/世界听书.py
 Ncat|网飞猫|type: 3|api: https://qist.ugigc.dpdns.org/py/Ncat.py
 py_douban|豆瓣[py]|type: 3|api: https://clun.top/py/douban.py
