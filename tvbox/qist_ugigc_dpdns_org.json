@@ -1,5 +1,5 @@
 {
-  "spider": "https://qist.ugigc.dpdns.org/jar/spider.jar;md5;62c4d3d61fb1b3c5d3ce8fad3a6d966c",
+  "spider": "https://qist.ugigc.dpdns.org/jar/spider.jar;md5;3869d9bafa3b567870dcd038b0ed336b",
   "lives": [
     {
       "name": "migu",
@@ -172,6 +172,13 @@
       "changeable": 1
     },
     {
+      "key": "红果短剧",
+      "name": "红果 • 短剧",
+      "type": 3,
+      "api": "https://qist.ugigc.dpdns.org/py/红果短剧.py",
+      "genre": "shortdrama"
+    },
+    {
       "key": "热播影视",
       "name": "热播 • APP",
       "type": 3,
@@ -182,15 +189,6 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       }
-    },
-    {
-      "key": "云播",
-      "name": "云播 • APP",
-      "type": 3,
-      "api": "csp_AppYB",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "未来",
@@ -451,7 +449,22 @@
       "ext": {
         "site": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt",
         "dataKey": "https://qist.ugigc.dpdns.org/88689667dce61725",
-        "dataIv": "https://qist.ugigc.dpdns.org/88689667dce61725"
+        "dataIv": "https://qist.ugigc.dpdns.org/88689667dce61725",
+        "ua": "https://qist.ugigc.dpdns.org/ExoPlayerLib/2.18.1"
+      }
+    },
+    {
+      "key": "ACFun",
+      "name": "ACFun • 合集",
+      "type": 3,
+      "api": "csp_ACFun",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
       }
     },
     {
@@ -762,13 +775,6 @@
         "type": "list"
       },
       "timeout": 60
-    },
-    {
-      "key": "红果短剧",
-      "name": "红果 • 短剧",
-      "type": 3,
-      "api": "https://qist.ugigc.dpdns.org/py/红果短剧.py",
-      "genre": "shortdrama"
     },
     {
       "key": "七猫短剧",

@@ -1,11 +1,11 @@
 {
   "spider": "https://13537.kstore.vip/tvbox/lib/spider.jar",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wall",
-  "logo": "https://5b0988e595225.cdn.sohucs.com/images/20190707/bac7909ac304469398f1ca62b0908814.gif",
+  "logo": "https://p9.itc.cn/q_70/images03/20230119/7ef94aa2546243778f79744c3a3f22e7.gif",
   "sites": [
     {
       "key": "豆瓣",
-      "name": "🔰苍蓝Q群：1030964575🔰",
+      "name": "🔰苍蓝小站🔰",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -22,8 +22,15 @@
       "ext": "https://13537.kstore.vip/tvbox/lib/机哥.js"
     },
     {
+      "key": "预告",
+      "name": "🌀Q群：1030964575🌀",
+      "type": 3,
+      "api": "csp_YGP",
+      "searchable": 0
+    },
+    {
       "key": "热播影视",
-      "name": "🔰热播✨测试🔰",
+      "name": "🔥vip接口热播✨正版咨询Q群🔥",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -34,8 +41,126 @@
       }
     },
     {
+      "key": "一起影视",
+      "name": "🔥vip接口影视✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_AppYQK",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "师兄",
+      "name": "🔥vip接口师兄✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_AppV7",
+      "ext": {
+        "host": "http://app2.dsx.ac/ndsx.php",
+        "version": "https://13537.kstore.vip/tvbox/4.0.6",
+        "version_number": "4006",
+        "pk_id": "https://13537.kstore.vip/tvbox/com.qdsj.zxt.hzjc",
+        "build_time": "1790053427039",
+        "sign_md5": "https://13537.kstore.vip/tvbox/56a4bb80bd67422e9c5b48f003d445c8",
+        "apk_length": "59954699",
+        "platform": "",
+        "platform_version": "https://13537.kstore.vip/tvbox/TP1A.220624.014",
+        "user_agent": "https://13537.kstore.vip/tvbox/Dart/3.11 (dart:io)",
+        "private_key": "https://13537.kstore.vip/tvbox/MIICdgIBADANBgkqhkiG9w0BAQEFAASCAmAwggJcAgEAAoGBAO9omsi+ys7fmBH3w1d0DfvRAQlj0wLB1BI3Xsb9WSiu4lEc1Me+XubnzTxaQPCBbnuZURerRrO981n9GhsQkDcWmtW+X1mpCllOWt8bbnWwKPsHqemRFxncDWE/d0nA9yrZn6nLVy/J7DJ3cVJlIs9bNLArqEiR8KVrAf1PNSLXAgMBAAECgYBGPn3z2q8s5cP7uaOSHFYiBZ/1PlniXDa6JY7ked9YJX/35qqz9LJps6evRpf5OTDOiRyXAkUbZedqBu5K9KArSGVyxp/Vym4b0siEVeM8qq9Gbf74lHPH+L+X/NmXemydwZHR1lU9PiLJVMsh8o6aAazkB8ijZcsNMyYZUSH36QJBAPvHq511Uz45lx5BtVSZClcUnqPRFSmNnRdjATikDzFTObemnGJU3eL/7VIPWtjEj9LvGP/WyX6gyo1zKc8BRtUCQQDza9oFnSmMHPkvrll/zMxcy3FeOTW0hctBhdIMbBmjJJyhlfTmBOvxwm8I91F05ydkSZ1yLuLhAjLxbjqs2fD7AkB/KOHQvW+UTqu22ULGfiCNyFkyrSc9/EqphBQa0ijmJX1R9nCm7Ou/eLgYKK8eKW/l/WGn3IeZT4XdGJu185QdAkBthqmivQRktuSoP5qlllCdsCxiaPtxLoI2CTBpxnoCngab7g0zMiO3s/Sh5CYSo69lwHnHVrFe7M5fM2nTPHzhAkEAiJETUvYFwCVKNGTYMzUg7v3QblqYXB+IhzcU37sHZOn6a46V5eJDadavIvuEmoxJHWTybi+1ZkN7LeUUg4ylCw=="
+      }
+    },
+    {
+      "key": "半日99",
+      "name": "🔥vip接口日出✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_App99",
+      "ext": {
+        "host": "http://103.217.190.91:19987/app/bn",
+        "versionName": "https://13537.kstore.vip/tvbox/3.5.8",
+        "name": "https://13537.kstore.vip/tvbox/半日闲",
+        "package": "https://13537.kstore.vip/tvbox/com.yf.lelian",
+        "buildNumber": "2001",
+        "buildSignature": "https://13537.kstore.vip/tvbox/A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
+      }
+    },
+    {
+      "key": "蓝鹰",
+      "name": "🔥vip接口蓝影✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "url": "http://103.217.190.91:5566",
+        "dataKey": "https://13537.kstore.vip/tvbox/hagYExMdMkeWfemK",
+        "dataIv": "https://13537.kstore.vip/tvbox/hagYExMdMkeWfemK",
+        "init": "https://13537.kstore.vip/tvbox/initV122",
+        "ua": "https://13537.kstore.vip/tvbox/okhttp/3.10.0"
+      }
+    },
+    {
+      "key": "星辰影视",
+      "name": "🔥vip接口星辰✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_XingChen"
+    },
+    {
+      "key": "独播影视",
+      "name": "🔥vip接口独播✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_Duboku"
+    },
+    {
+      "key": "厂长影视",
+      "name": "🔥vip接口厂长✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_Czsapp",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.4kcz.com"
+    },
+    {
+      "key": "爱看机器人",
+      "name": "🔥vip接口爱看✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_Ikanbot",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "金牌影视",
+      "name": "🔥vip接口金牌✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_Jpys",
+      "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
+    },
+    {
+      "key": "赏月动漫",
+      "name": "🔥vip接口赏月✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_AnimeTsukimi"
+    },
+    {
+      "key": "New6v",
+      "name": "🔥vip接口磁力✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_New6v",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.xb6v.com"
+    },
+    {
+      "key": "河马短剧",
+      "name": "🔥vip接口短剧✨正版咨询Q群🔥",
+      "type": 3,
+      "api": "csp_ShortHema",
+      "genre": "shortdrama"
+    },
+    {
       "key": "push_agent",
-      "name": "💯最佳搭档，OK影视app💯",
+      "name": "🌀以上线路仅为测试，vip正版接口Q群获取🌀",
       "type": 3,
       "api": "csp_PushGuard",
       "searchable": 0,
