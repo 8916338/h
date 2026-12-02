@@ -1201,6 +1201,14 @@
       }
     },
     {
+      "key": "xifan",
+      "name": "喜番｜短剧",
+      "type": 4,
+      "api": "https://nm.4688888.xyz/vod/fanxi/xifan.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
       "key": "七猫短剧",
       "name": "七猫｜短剧",
       "type": 3,

@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261201_143241
+TVBox 接口抓取报告  20261202_213820
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -31,10 +31,10 @@ TVBox 接口抓取报告  20261201_143241
   文件: tvbox/肥猫.json
   成功URL: http://肥猫.net/tv
 
-[小虎斑] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/小虎斑.json
-  成功URL: http://hb.小虎斑.site:25252/仅供测试
+[小虎斑] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [王二小] okhttp/3.15
   状态: JSON
@@ -817,12 +817,12 @@ TVBox 接口抓取报告  20261201_143241
   成功URL: 
 
 [讴歌家庭线路] okhttp/3.15
-  状态: TEXT
+  状态: JSON
   文件: tvbox/讴歌家庭线路.json
   成功URL: http://xn--dd2-mf3g9f.v.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌dd2
 
 [讴歌tkh] okhttp/3.15
-  状态: TEXT
+  状态: JSON
   文件: tvbox/讴歌tkh.json
   成功URL: https://xn--tkh-mf3g9f.v.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌tkh
 
@@ -882,7 +882,7 @@ TVBox 接口抓取报告  20261201_143241
   成功URL: 
 
 [欧歌1] okhttp/3.15
-  状态: TEXT
+  状态: JSON
   文件: tvbox/欧歌1.json
   成功URL: http://tv.nxog.top/m/111.php?ou=公众号欧歌
 
@@ -1032,7 +1032,7 @@ TVBox 接口抓取报告  20261201_143241
   成功URL: http://影视仓.com
 
 [欧歌免费] okhttp/3.15
-  状态: TEXT
+  状态: JSON
   文件: tvbox/欧歌免费.json
   成功URL: https://tv.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=tv
 
@@ -1061,7 +1061,7 @@ TVBox 接口抓取报告  20261201_143241
   文件: tvbox/cdn_jsdelivr_net.json
   成功URL: https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json
 
-[700sjro44343.vicp.fun/eggp] okhttp/3.15
+[700sjro44343.vicp.fun/eggp] okhttp/4.9.3
   状态: JSON
   文件: tvbox/700sjro44343_vicp_fun_eggp.json
   成功URL: https://700sjro44343.vicp.fun/eggp/0615/tv.php
@@ -1157,7 +1157,7 @@ TVBox 接口抓取报告  20261201_143241
   成功URL: https://www.ls660.com/TV/feimao.json
 
 [a.nxog.top/m] okhttp/3.15
-  状态: TEXT
+  状态: JSON
   文件: tvbox/a_nxog_top_m.json
   成功URL: http://a.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8Capp&mz=index&jar=index&123&b=tv
 
@@ -1192,7 +1192,7 @@ TVBox 接口抓取报告  20261201_143241
   成功URL: https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
 
 [装歌] okhttp/3.15
-  状态: TEXT
+  状态: JSON
   文件: tvbox/装歌.json
   成功URL: https://tv.nxog.top/m/111.php
 

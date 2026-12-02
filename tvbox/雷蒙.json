@@ -1,5 +1,5 @@
 {
-  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1130.jar;md5;AB4F1789B08AD1F7DA458C7574943E4C",
+  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1201.jar;md5;82121676C5511F098A1715242366A439",
   "logo": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/W/ICONSGIF.gif",
   "wallpaper": "https://pic.850930.xyz/",
   "lives": [
@@ -1268,24 +1268,6 @@
       }
     },
     {
-      "key": "csp_HiApp",
-      "name": "雷蒙影视 | 🌐云播(SP)",
-      "type": 3,
-      "api": "csp_HiApp",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "api_base": "http://app.tuxianimg.com/api/vod/",
-        "aes_key": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/MickwrKuMickwrKu",
-        "aes_iv": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/MickwrKuMickwrKu",
-        "platform": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/android",
-        "referer": "http://app.tuxianimg.com/",
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
-      }
-    },
-    {
       "key": "csp_AppRJ",
       "name": "雷蒙影视 | ⚡秒播(SP)",
       "type": 3,
@@ -1327,13 +1309,22 @@
       }
     },
     {
-      "key": "csp_DianYingXia",
-      "name": "雷蒙影视 | 🦸影侠(SP)",
+      "key": "csp_Mahua",
+      "name": "雷蒙影视 | 🍡麻花(SP)",
       "type": 3,
-      "api": "csp_DianYingXia",
+      "api": "csp_Mahua",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
+    },
+    {
+      "key": "csp_YunYun",
+      "name": "雷蒙影视 | 💠云韵(SP)",
+      "type": 3,
+      "api": "csp_YunYun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "csp_DongPianDi",
