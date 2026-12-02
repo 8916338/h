@@ -806,9 +806,9 @@
     },
     {
       "key": "咕噜咕噜",
-      "name": "咕噜4k",
+      "name": "咕噜咕噜",
       "type": 3,
-      "api": "https://gitee.com/kevin0973/lc/raw/master/lib/咕噜咕噜.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py9/咕噜咕噜(1).py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1141,7 +1141,7 @@
       "key": "华谊影视",
       "name": "华谊影视",
       "type": 3,
-      "api": "https://gh-proxy.org/raw.githubusercontent.com/qist/tvbox/master/py/%E5%8D%8E%E8%B0%8A%E5%BD%B1%E8%A7%86.py",
+      "api": "https://gitee.com/kevin0973/lc/raw/master/lib/华谊影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1456,7 +1456,7 @@
       "key": "咸鱼影视",
       "name": "咸鱼影视",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/phu889/kjh998/refs/heads/main/py/咸鱼影视.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py9/咸鱼影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1481,9 +1481,9 @@
     },
     {
       "key": "开端影视",
-      "name": "💝分享开端",
+      "name": "开端影视",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/开端影视.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/开端影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1573,7 +1573,7 @@
       "key": "搜TV啦",
       "name": "搜TV啦",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/搜TV啦.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py9/搜TV啦.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1852,7 +1852,7 @@
       "key": "咕噜",
       "name": "咕噜",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/%E5%92%95%E5%99%9C1080p.py",
+      "api": "https://mpimg.cn/down.php/2542f809bfd6602273ad747965ce77f9.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1861,16 +1861,16 @@
       "key": "云播",
       "name": "云播",
       "type": 3,
-      "api": "https://pan.29o.cn/down.php/50044f29473ab3d13de5d21fdf224154.py",
+      "api": "https://pan.vron.cn/down.php/50044f29473ab3d13de5d21fdf224154.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "文才影视",
-      "name": "文才影视",
+      "name": "🌾文才快看",
       "type": 3,
-      "api": "https://clun.top/py/%E6%96%87%E6%89%8D%E5%BD%B1%E8%A7%86.py",
+      "api": "https://fastlink.cokey.xyz/f/0LYlCj/%E6%96%87%E6%89%8D%E5%BD%B1%E8%A7%86.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3110,9 +3110,9 @@
     },
     {
       "key": "小蜜蜂",
-      "name": "💝分享蜜蜂",
+      "name": "小蜜蜂",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/小蜜蜂.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/小蜜蜂.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -4499,6 +4499,60 @@
       "name": "💝分享西瓜",
       "type": 3,
       "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/南瓜影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jsdb",
+      "name": "金陵 • 影视",
+      "type": 3,
+      "api": "https://qist.ugigc.dpdns.org/py/jsdb.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "瓜子APP",
+      "name": "瓜子APP",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py9/瓜子APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "金牌APP",
+      "name": "金牌APP",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py9/金牌APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "八戒影视",
+      "name": "八戒影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py8/八戒影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_瓜子",
+      "name": "☀瓜子🔹影院",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/瓜娃子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_瓜瓜子",
+      "name": "☀呱子🔹备用",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/瓜子.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
