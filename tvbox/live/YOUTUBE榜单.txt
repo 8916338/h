@@ -154,10 +154,13 @@ Fatt Macc - Pillow Talking (Official Music Video), https://www.youtube.com/watch
 Lupita!, https://www.youtube.com/watch?v=j-ddxvfn_FQ
 Deep Dive, https://www.youtube.com/watch?v=lT4zormsIx8
 New Releases On Vevo,#genre#
+Toosii - I&#039;m Hot, https://www.youtube.com/watch?v=CPiicHIQe9E
+Finn Wolfhard - Good Morning (Official Video), https://www.youtube.com/watch?v=so4nNkqTXok
+Freya Skye - crushed (one-take video), https://www.youtube.com/watch?v=9YqBc0zc-LU
 Mollie Elizabeth - Run Rabbit | Vevo DSCVR Artists to Watch 2027, https://www.youtube.com/watch?v=9H_F3QL37IY
 Mollie Elizabeth - Bang Bang | Vevo DSCVR Artists to Watch 2027, https://www.youtube.com/watch?v=UQ3wl7UIuig
-Private video, https://www.youtube.com/watch?v=L8O85pQIOL0
-Private video, https://www.youtube.com/watch?v=ilT8uD2i4X4
+Sarah Kinsley - The Look That Never Ends (Official Video), https://www.youtube.com/watch?v=L8O85pQIOL0
+Alleh - MUY RÁPIDO (Official Video), https://www.youtube.com/watch?v=ilT8uD2i4X4
 Greylan James - Good Run (Visualizer), https://www.youtube.com/watch?v=Djm5ck9Vi7c
 Dexter and the Moonrocks - Said What I Said | Vevo DSCVR Artists to Watch 2027, https://www.youtube.com/watch?v=IPSzaSfkGaA
 Dexter and the Moonrocks - Why Don&#039;t You Say So | Vevo DSCVR Artists to Watch 2027, https://www.youtube.com/watch?v=IAWCgkyUCW8
@@ -201,9 +204,6 @@ Carly Rae Jepsen - Something Tragic (Garden Party), https://www.youtube.com/watc
 The Band Perry - Go Tell It On The Mountain (Official Video), https://www.youtube.com/watch?v=mu7vsQ7Z-GQ
 Master Peace - never moved on ? (Official Video), https://www.youtube.com/watch?v=RmF1VLaotl4
 Gera MX - Tsunami Mental (Video Oficial), https://www.youtube.com/watch?v=UGxGl4RHiCc
-KXLLSWXTCH - PEDIGREE [Official Video], https://www.youtube.com/watch?v=Cq7axVgLwPU
-Octavio Cuadras - CABRÓN, https://www.youtube.com/watch?v=rRblCVotwl0
-Xavier Flores - Quiero Perderme Contigo, https://www.youtube.com/watch?v=DzsEXbklFo0
 Music Videos 2026 - Best Music Videos - Vevo 2026 &amp; Vevo Songs,#genre#
 Ariana Grande - hate that i made you love me (official music video), https://www.youtube.com/watch?v=82-jTNka3uc
 Olivia Rodrigo - the cure (Official Music Video), https://www.youtube.com/watch?v=B402rKl4bUg
@@ -537,8 +537,8 @@ Olivia Rodrigo - the cure (Official Music Video), https://www.youtube.com/watch?
 Olivia Dean - Man I Need, https://www.youtube.com/watch?v=oIv_Y2RPQ_A
 KAROL G, Bruno Mars - Still (Official Video), https://www.youtube.com/watch?v=aQXq3ndLkHs
 Temper City - Self Aware (Official Video), https://www.youtube.com/watch?v=mh4AQkw4Jjc
-Lil Baby - Dead Fresh (Official Video), https://www.youtube.com/watch?v=PXxbEfhtDiM
 Jamie Miller - Babydoll feat. Antonio Cipriano, https://www.youtube.com/watch?v=8g25GeJgxgs
+Lil Baby - Dead Fresh (Official Video), https://www.youtube.com/watch?v=PXxbEfhtDiM
 SIENNA SPIRO - Great Expectation (Official Music Video), https://www.youtube.com/watch?v=B452TVVco2Q
 Belly Gang Kushington - WTF GOIN (Official Music Video) ft. 21 Savage, https://www.youtube.com/watch?v=xxFjwI1qYmc
 Drake - shabang, https://www.youtube.com/watch?v=MoR47PedfaU
@@ -600,8 +600,8 @@ MILEY - Let&#039;s Get Married (Official Video), https://www.youtube.com/watch?v
 Benson Boone - The Time Of My Life (Official Music Video), https://www.youtube.com/watch?v=ptlsli-QXXc
 Madonna &amp; Sabrina Carpenter - Bring Your Love (Official Video), https://www.youtube.com/watch?v=EHrt-gFgvXo
 Gracie Abrams - Hit the Wall (Official Music Video), https://www.youtube.com/watch?v=jFCTQ68gxoY
-Charli xcx - Camera (Official Video), https://www.youtube.com/watch?v=eO3zsYsDnbI
 Tyla - IS IT LOVE (Official Music Video), https://www.youtube.com/watch?v=YdrW1SJwiMs
+Charli xcx - Camera (Official Video), https://www.youtube.com/watch?v=eO3zsYsDnbI
 Tyla - THAT GIRL (Biuro Version), https://www.youtube.com/watch?v=kSBQZH3dkZ8
 Gracie Abrams - Here You Come, There You Go (Rehearsal), https://www.youtube.com/watch?v=V50uAh6hNYc
 Katy Perry - bandaids (Official Video), https://www.youtube.com/watch?v=2kelRnwRA4w
@@ -614,8 +614,10 @@ Carly Rae Jepsen - Versailles (Official Music Video), https://www.youtube.com/wa
 Highline: Today&#039;s R&amp;B Hits,#genre#
 Kehlani - Folded [Official Music Video], https://www.youtube.com/watch?v=KFMYx1TibeQ
 Tems - What You Need (Official Video), https://www.youtube.com/watch?v=A__GXZsG3hk
+My Life, https://www.youtube.com/watch?v=Jhn6BzCN80w
 Jhené Aiko - So Good feat. Kendrick Lamar (Official Audio), https://www.youtube.com/watch?v=QArBw68H-_Q
 LAYA - Yeeha [Official Visualizer], https://www.youtube.com/watch?v=yqHyz6JfAK0
+Paris Alexa - HONEYMOON Remix (feat. Craig David), https://www.youtube.com/watch?v=1-3ch1w4htU
 Victoria Monét - Reach Out (Official Video), https://www.youtube.com/watch?v=h99lQg2zSl0
 Dave - Raindance (ft. Tems), https://www.youtube.com/watch?v=SOJpE1KMUbo
 Ayra Starr - Heaven Baby ft. ZAYN, https://www.youtube.com/watch?v=2ZTcvsdMR1c
@@ -627,8 +629,8 @@ Justin Bieber - DAISIES (Audio), https://www.youtube.com/watch?v=msGuqelopMA
 Daniel Caesar - Who Knows (Official Lyric Video), https://www.youtube.com/watch?v=glscfhJyZHo
 Mariah the Scientist - Burning Blue (Official Music Video), https://www.youtube.com/watch?v=Jx9h3iWudTU
 Beyoncé - MORNING DEW (DONK), https://www.youtube.com/watch?v=Mv5f9Q2LJYM
-Tyla - IS IT (Official Music Video), https://www.youtube.com/watch?v=SZpiiixlHWY
 Ravyn Lenae - Love Me Not (Official Music Video), https://www.youtube.com/watch?v=cswfR85D7jM
+Tyla - IS IT (Official Music Video), https://www.youtube.com/watch?v=SZpiiixlHWY
 Kendrick Lamar, SZA - luther, https://www.youtube.com/watch?v=sNY_2TEmzho
 Chris Brown - It Depends/Obvious (Official Video), https://www.youtube.com/watch?v=jdlCOIaWwTQ
 Michael Jackson - Don&#039;t Stop &#039;Til You Get Enough (Official Video - Upscaled), https://www.youtube.com/watch?v=yURRmWtbTbo
@@ -660,8 +662,6 @@ Justin Bieber - GO BABY (Audio), https://www.youtube.com/watch?v=cfhRITCzKGE
 Wale, Leon Thomas - Watching Us, https://www.youtube.com/watch?v=MYIVW-wvlJQ
 kwn - do what i say (Official Video), https://www.youtube.com/watch?v=h0m20CpYfV4
 Trippie Redd – Say What ft. PARTYNEXTDOOR (official visualizer), https://www.youtube.com/watch?v=6LRuA2vkCzM
-kwn - risk it all (Official Video), https://www.youtube.com/watch?v=dYd1TyhMK40
-kwn - good girl (Audio), https://www.youtube.com/watch?v=xusFSCkAwvY
 未找到播放列表: RDCLAK5uy_lS3E3PgpboCkZ_PfLPCkLLNPI1uH6kfc0
 未找到播放列表: RDCLAK5uy_kkkZR6KAV5kBSqDCeaBb_pDDhA83VGFwg
 Genre Blurring,#genre#
@@ -706,14 +706,14 @@ Joy Crookes - Painkiller (Official Video) ft. Denzel Curry, https://www.youtube.
 2hollis - Daisy (Audio), https://www.youtube.com/watch?v=IxIrES0ML5s
 Carly Rae Jepsen - After All (Official Music Video), https://www.youtube.com/watch?v=lASHbOexq6s
 Fuck, https://www.youtube.com/watch?v=4avspFPZOWs
-54 Ultra - Honeymoon (Official Lyric Video), https://www.youtube.com/watch?v=v4yGzn2nzS8
 Fenix Flexin, Purps On The Beat - Bluestrips (Official Video), https://www.youtube.com/watch?v=oxn_lrL7ipk
+54 Ultra - Honeymoon (Official Lyric Video), https://www.youtube.com/watch?v=v4yGzn2nzS8
 Teezo Touchdown - HONEYMOON NIGHT (Pre-Wedding Photo Shoot), https://www.youtube.com/watch?v=ST-RAktVYqQ
 Erika de Casier – Whispers (Official Video), https://www.youtube.com/watch?v=z99LpHPVUGU
 Hot Chip &amp; Beth Ditto - Me In Your Head (Official Video), https://www.youtube.com/watch?v=hUadLhO_oNw
 Joji - Bluffin&#039; (with The Kid LAROI), https://www.youtube.com/watch?v=ecY8wBOHDT8
-Shay Lia, KAYTRANADA - SO GOOD (Audio), https://www.youtube.com/watch?v=WaqVpspXmK8
 strongboi - dizzy, https://www.youtube.com/watch?v=6cztt7jIx7Q
+Shay Lia, KAYTRANADA - SO GOOD (Audio), https://www.youtube.com/watch?v=WaqVpspXmK8
 Quadeca - The Hero Never Dies, https://www.youtube.com/watch?v=RL2Ue-oOyMo
 New R&amp;B,#genre#
 Snoh Aalegra - Run Free, https://www.youtube.com/watch?v=QANTop9DJBk
@@ -727,8 +727,8 @@ Isaia Huron - Forerunner (Audio), https://www.youtube.com/watch?v=rafY2fG__9M
 Bruno Mars - Dance With Me [Official Music Video], https://www.youtube.com/watch?v=1l7wbZmdtys
 Jhené Aiko - So Good feat. Kendrick Lamar (Official Audio), https://www.youtube.com/watch?v=QArBw68H-_Q
 Leon Thomas - Trophy (Audio), https://www.youtube.com/watch?v=dYVbVAwsXYc
-Snoh Aalegra - Supernova, https://www.youtube.com/watch?v=FNRe31wyUWc
 DRAKE - CLASSIC, https://www.youtube.com/watch?v=mCNuYHwje2o
+Snoh Aalegra - Supernova, https://www.youtube.com/watch?v=FNRe31wyUWc
 B2K - COSIGN (Official Music Video), https://www.youtube.com/watch?v=Fcw40ko08aA
 Say Now - Hot &amp; talking (Official Music Video), https://www.youtube.com/watch?v=2Tp9lBaj7W8
 EJ Jones - Love Is Gone (Official Video), https://www.youtube.com/watch?v=tJTyb20gqgs
@@ -738,9 +738,9 @@ PARTYNEXTDOOR - Some Of Your Love (Official Lyric Video), https://www.youtube.co
 Tommy Richman - Narcissist feat. Viuta (Official Music Video), https://www.youtube.com/watch?v=y_kEy8I7_zI
 Ella Mai - Over and Over (Official Lyric Video), https://www.youtube.com/watch?v=LFI2AbHndO4
 B2K - Lil Freak (Official Visualizer), https://www.youtube.com/watch?v=FyPg2TBufJc
-Lihtz - GRWM (Official Video), https://www.youtube.com/watch?v=wGDfMbLUjZg
 Trevor Jackson - Close (Official Music Video), https://www.youtube.com/watch?v=G9LJhBJGxCU
 Sasha Keable - options (Official Video), https://www.youtube.com/watch?v=aTAgTa8hn3A
+Lihtz - GRWM (Official Video), https://www.youtube.com/watch?v=wGDfMbLUjZg
 Jhené Aiko - Ceiling (Freestyle) [Official Audio], https://www.youtube.com/watch?v=YUa0pVdWc_k
 Two Steps (Official Music Video) [Prod. by J. Cole], https://www.youtube.com/watch?v=SPX7CDzKpM0
 Snoh Aalegra - I Love You, https://www.youtube.com/watch?v=pjSMPn8dEN0

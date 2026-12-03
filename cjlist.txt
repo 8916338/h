@@ -332,7 +332,9 @@ kuwomv|酷我｜MV(JX)|type: 1|api: http://nm.4688888.xyz/vod/kuwo/kwmv.php/prov
 CNTV低分辨|CNTV低分辨|type: 1|api: https://zhangqun1818.serv00.net/cctv.php
 暴风资源|暴风资源|type: 1|api: https://apibfzy.com/api.php/provide/vod/?ac=list
 未来4K|未来4K|type: 1|api: http://110.42.66.100:12678/api.php
-电影星球|电影星球|type: 1|api: https://www.ysxq.cc/api.php/provide/vod
+播剧影视|播剧影视|type: 1|api: https://www.ysxq.cc/api.php/provide/vod/
+聚合CMS|聚合CMS|type: 1|api: http://150.109.94.44:1112/api.php/provide/vod/
+全民┃影视|全民┃影视|type: 1|api: http://www.cmov.cn/api.php/provide/vod/
 虎牙资源|虎牙资源|type: 1|api: https://www.huyaapi.com/api.php/provide/vod/at/json
 芒果资源|芒果资源|type: 0|api: https://caiji.mgzyapi.com/api.php/provide/vod/at/xml/
 母鸡资源|母鸡资源|type: 1|api: https://mujiziyuan00.com/api.php/provide/vod/?ac=list
@@ -356,6 +358,7 @@ vod_无线|雷蒙影视 | ️🚀无线|type: 1|api: https://api.wuxianzy.net/ap
 vod_魔爪|雷蒙影视 | ️🚀魔爪|type: 1|api: https://mozhuazy.com/api.php/provide/vod/
 vod_蜂巢|雷蒙影视 | ️🚀蜂巢|type: 1|api: https://api.fczy888.me/api.php/provide/vod
 鸟叔采集6|6号采集【影片中插播的广告都有诈骗嫌疑,不要相信】|type: 1|api: https://www.feisuzyapi.com/api.php/provide/vod/
+电影星球|电影星球|type: 1|api: https://www.ysxq.cc/api.php/provide/vod
 巨量资源|巨量资源|type: 1|api: https://api.juliang.live/api/provide/vod
 请勿扒取|💝分享亢龙|type: 1|api: http://110.42.66.100:12678/api.php
 豪华资源|🥬┃豪华┃影视|type: 1|api: https://hhzyapi.com/api.php/provide/vod/?ac=list
