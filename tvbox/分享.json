@@ -188,6 +188,12 @@
       "filterable": 0
     },
     {
+      "key": "GZ",
+      "name": "💝分享瓜子",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/瓜子APP.py"
+    },
+    {
       "key": "ky4K",
       "name": "💝分享酷影",
       "type": 3,
@@ -423,6 +429,12 @@
       "filterable": 1
     },
     {
+      "key": "小蜜蜂",
+      "name": "💝分享蜜蜂",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/小蜜蜂.py"
+    },
+    {
       "key": "sf_py",
       "name": "💝分享珊瑚",
       "type": 3,
@@ -443,6 +455,37 @@
       "ext": {
         "site": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
       }
+    },
+    {
+      "key": "py_极速",
+      "name": "💖分享极速",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/极速追剧.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+    {
+      "key": "追剧达人",
+      "name": "💝分享达人",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/追剧达人.py"
+    },
+    {
+      "key": "厂长影视",
+      "name": "💝分享厂长",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/厂长影视.py"
+    },
+    {
+      "key": "GZ",
+      "name": "💝分享瓜子",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/瓜子APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     },
     {
       "key": "壹影.py",
@@ -558,12 +601,6 @@
       "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/美剧侠.py"
     },
     {
-      "key": "小蜜蜂",
-      "name": "💝分享蜜蜂",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/小蜜蜂.py"
-    },
-    {
       "key": "麦田影院[AppV2]",
       "name": "💝分享麦田",
       "type": 3,
@@ -655,22 +692,6 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
       }
-    },
-    {
-      "key": "py_极速",
-      "name": "💖分享极速",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/极速追剧.py",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0
-    },
-    {
-      "key": "追剧达人",
-      "name": "💝分享达人",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/追剧达人.py"
     },
     {
       "key": "分享者影巢.py",
@@ -770,18 +791,6 @@
       "name": "💝分享一起",
       "type": 3,
       "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/一起看.py"
-    },
-    {
-      "key": "厂长影视",
-      "name": "💝分享厂长",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/厂长影视.py"
-    },
-    {
-      "key": "GZ",
-      "name": "💝分享瓜子",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/瓜子APP.py"
     },
     {
       "key": "TVB云播",

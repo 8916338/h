@@ -1,5 +1,5 @@
 {
-  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1203.jar;md5;2CF506E38242C0F3E783A77CD3430AAF",
+  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1205.jar;md5;A2136D5D89D9C24526C6A864CD5327F1",
   "logo": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/W/ICONSGIF.gif",
   "wallpaper": "https://pic.850930.xyz/",
   "lives": [
@@ -16,11 +16,6 @@
       "url": "http://193.123.86.190:14888/TV/iptv.php",
       "ua": "bingcha/1.1 (mianfeifenxiang)",
       "playerType": 2
-    },
-    {
-      "name": "牛播一",
-      "url": "http://127.0.0.1:9978/proxy?do=cctva",
-      "timeZone": "Asia/Shanghai"
     },
     {
       "name": "直播",
@@ -326,7 +321,7 @@
       "timeout": 30,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
+      "changeable": 0,
       "ext": {
         "Cloud-drive": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/tvfan/Cloud-drive.txt"
       }
@@ -693,32 +688,23 @@
       "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/Xxxg"
     },
     {
-      "key": "csp_HxqAmns",
-      "name": "雷蒙影视 | 🚀韩剧(SP)",
+      "key": "csp_AppPtbAmns_橘汁",
+      "name": "雷蒙影视 | 🍿橘汁(SP)",
       "type": 3,
-      "api": "csp_HxqAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "csp_JinPaiAmns",
-      "name": "雷蒙影视 | 🚀金牌(SP)",
-      "type": 3,
-      "api": "csp_JinPaiAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "csp_NewGrV2Amns",
-      "name": "雷蒙影视 | 🚀秋天(SP)",
-      "type": 3,
-      "api": "csp_NewGrV2Amns",
+      "api": "csp_AppPtbAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/NewGrV2"
+      "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/Juzhi"
+    },
+    {
+      "key": "csp_AppMqAmns",
+      "name": "雷蒙影视 | 🍿梦栖(SP)",
+      "type": 3,
+      "api": "csp_AppMqAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
     },
     {
       "key": "csp_AppV7Amns_师兄",
@@ -819,6 +805,34 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/AppV7Xhr"
+    },
+    {
+      "key": "csp_HxqAmns",
+      "name": "雷蒙影视 | 🚀韩剧(SP)",
+      "type": 3,
+      "api": "csp_HxqAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "csp_JinPaiAmns",
+      "name": "雷蒙影视 | 🚀金牌(SP)",
+      "type": 3,
+      "api": "csp_JinPaiAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "csp_NewGrV2Amns",
+      "name": "雷蒙影视 | 🚀冬天(SP)",
+      "type": 3,
+      "api": "csp_NewGrV2Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/NewGrV2"
     },
     {
       "key": "csp_DMlmmAmns",
@@ -966,14 +980,14 @@
       "genre": "shortdrama"
     },
     {
-      "key": "csp_JuzhiAmns",
-      "name": "雷蒙影视 | 🔆橘汁(SP)",
+      "key": "csp_AppPtbAmns_苹果",
+      "name": "雷蒙影视 | 🔆苹果(SP)",
       "type": 3,
-      "api": "csp_JuzhiAmns",
+      "api": "csp_AppPtbAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/Juzhi"
+      "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/Xpguo"
     },
     {
       "key": "csp_RbysAmns",

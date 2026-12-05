@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261205_070133
+TVBox 接口抓取报告  20261206_063737
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -197,7 +197,7 @@ TVBox 接口抓取报告  20261205_070133
   成功URL: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/天神IY.png
 
 [星微Vip] okhttp/3.15
-  状态: TEXT
+  状态: JSON
   文件: tvbox/星微Vip.json
   成功URL: https://7337.kstore.vip/xw/测试勿传
 
@@ -1412,7 +1412,7 @@ TVBox 接口抓取报告  20261205_070133
   成功URL: https://cnb.cool/xiaomi666888/devcontainer/-/git/raw/main/gege.json
 
 [接口027] okhttp/3.15
-  状态: TEXT
+  状态: JSON
   文件: tvbox/接口027.json
   成功URL: https://wp.v6x8.com/down.php/686212a83cc05575a2cb4da72791ad1d.json
 
