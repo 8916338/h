@@ -242,7 +242,7 @@
     },
     {
       "name": "tv",
-      "url": "https://a.nxog.top/m/tv/没了?ou=4b4",
+      "url": "https://a.nxog.top/m/tv/没了?ou=4b5",
       "ua": "",
       "source": "a_nxog_top_m"
     },
@@ -1945,32 +1945,8 @@
       "source": "教育专线2"
     },
     {
-      "name": "线路1",
-      "url": "https://7337.kstore.vip/xw/lib/综合直播.txt",
-      "ua": "bingcha/1.1 (mianfeifenxiang)",
-      "source": "星微Vip"
-    },
-    {
-      "name": "线路2",
-      "url": "https://7337.kstore.vip/xw/lib/Yoursmile.txt",
-      "ua": "okhttp/3.15",
-      "source": "星微Vip"
-    },
-    {
-      "name": "线路3",
-      "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
-      "ua": "okhttp/3.15,AptvPlayer/1.4.1,Mozilla/5.0",
-      "source": "星微Vip"
-    },
-    {
-      "name": "线路5",
-      "url": "https://7337.kstore.vip/xw/lib/平台直播.txt",
-      "ua": "",
-      "source": "星微Vip"
-    },
-    {
       "name": "tv1线",
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4b4",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4b5",
       "ua": "",
       "source": "欧歌1"
     },
@@ -2144,13 +2120,13 @@
     },
     {
       "name": "欧歌tkh",
-      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4b4",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4b5",
       "ua": "",
       "source": "讴歌tkh"
     },
     {
       "name": "欧歌dd2",
-      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4b4",
+      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4b5",
       "ua": "",
       "source": "讴歌家庭线路"
     },

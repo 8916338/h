@@ -25,7 +25,7 @@
       "key": "可可影视",
       "name": "可可豆 | 影视",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/py/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1690,7 +1690,7 @@
       "key": "山楂影视",
       "name": "💥｜山楂 | 影视",
       "type": 3,
-      "api": "https://chigua.eu.org/py/山楂影视.py",
+      "api": "https://chigua.eu.org/py/%E5%B1%B1%E6%A5%82%E5%BD%B1%E8%A7%86.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2572,7 +2572,7 @@
       "key": "裤佬枫叶影视",
       "name": "👖裤佬丨枫叶丨影视",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/fy.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/fy.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -4670,6 +4670,42 @@
       "name": "👖短剧",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/29b94aff.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ky4K",
+      "name": "💝分享酷影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/酷影聚.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "iysd4K",
+      "name": "💝分享iy影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/iysdq.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_kafei",
+      "name": "初忆┃咖啡体育",
+      "type": 3,
+      "api": "https://gitee.com/cycod/tvbox/raw/master/kfty.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_cctv",
+      "name": "初忆┃央卫视频",
+      "type": 3,
+      "api": "https://gitee.com/cycod/tvbox/raw/master/cctv.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
