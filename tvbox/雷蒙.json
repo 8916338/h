@@ -1,5 +1,5 @@
 {
-  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1205.jar;md5;A2136D5D89D9C24526C6A864CD5327F1",
+  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1206.jar;md5;C666142184C7C308230C14281CFCAED6",
   "logo": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/W/ICONSGIF.gif",
   "wallpaper": "https://pic.850930.xyz/",
   "lives": [
@@ -117,7 +117,7 @@
       "key": "公告1",
       "name": "📢【Lem声明】勿传播本线路",
       "type": 3,
-      "api": "csp_Bili",
+      "api": "csp_Bili2",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
@@ -191,8 +191,7 @@
         "type": "rect",
         "ratio": 1
       },
-      "playerType": 2,
-      "searchable": 1,
+      "searchable": 0,
       "quickSearch": 0,
       "changeable": 0
     },
@@ -222,21 +221,6 @@
       "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/json/lf_live.json"
     },
     {
-      "key": "csp_Jianpian_FM",
-      "name": "雷蒙影视 | 🏆荐片(SP)",
-      "api": "csp_JianpianFM",
-      "type": 3,
-      "playerType": "2",
-      "ext": "https://api.ztcgi.com"
-    },
-    {
-      "key": "drjs_荐片",
-      "name": "雷蒙影视 | 🏆荐片(DRPY)",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/libs/drpy2.min.js",
-      "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/荐片.js"
-    },
-    {
       "key": "csp_GuaziAmns",
       "name": "雷蒙影视 | ⭐瓜子(SP)",
       "type": 3,
@@ -262,6 +246,13 @@
       "name": "雷蒙影视 | 🌱瓜子(PY)",
       "type": 3,
       "api": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/app/瓜子影视.py"
+    },
+    {
+      "key": "drjs_荐片",
+      "name": "雷蒙影视 | 🏆荐片(DRPY)",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/libs/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/荐片.js"
     },
     {
       "key": "csp_IkanBot",
@@ -630,19 +621,6 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8="
-    },
-    {
-      "key": "csp_MusicGuard",
-      "name": "雷蒙影视 | 🎙️易听(SP)",
-      "type": 3,
-      "api": "csp_MusicGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
     },
     {
       "key": "csp_YueTingGuard",
@@ -1247,14 +1225,14 @@
       "ext": ""
     },
     {
-      "key": "csp_YunZhenXiang",
-      "name": "雷蒙影视 | 🦶帧享(SP)",
+      "key": "csp_MaiTian",
+      "name": "雷蒙影视 | 🌾麦田(SP)",
       "type": 3,
-      "api": "csp_YunZhenXiang",
-      "group": "综合影视",
+      "api": "csp_MaiTian",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "changeable": 0
     },
     {
       "key": "csp_Mtq",
@@ -1385,10 +1363,10 @@
       "ext": {}
     },
     {
-      "key": "csp_Gz360",
+      "key": "csp_GuaZi",
       "name": "雷蒙影视 | 🌻瓜子(SP)",
       "type": 3,
-      "api": "csp_Gz360",
+      "api": "csp_GuaZi",
       "searchable": 1,
       "quickSearch": 0,
       "timeout": 12,
@@ -1430,7 +1408,7 @@
     },
     {
       "key": "csp_JpysXM",
-      "name": "雷蒙影视 | 🥇金牌(SP)",
+      "name": "雷蒙影视 | 🌏金牌(SP)",
       "type": 3,
       "api": "csp_JpysXM",
       "searchable": 1,
@@ -2126,17 +2104,9 @@
       "api": "csp_PushGuard",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 0,
-      "ext": "http://127.0.0.1:9978/file/ctv/pg.json",
-      "jar": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/pg.jar"
-    },
-    {
-      "key": "csp_AList",
-      "name": "雷蒙影视 | 📜AList",
-      "type": 3,
-      "api": "csp_AList",
-      "searchable": 1,
-      "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/T/a.json"
+      "ext": {
+        "Cloud-drive": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/tvfan/Cloud-drive.txt"
+      }
     },
     {
       "key": "py_火花_APP",
@@ -3046,54 +3016,6 @@
         "verName": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/2.2.0",
         "deviceId": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/ee0b3ae17bbf6218"
       }
-    },
-    {
-      "key": "T4_央视",
-      "name": "雷蒙影视 | 4️⃣央视(T4)",
-      "type": 4,
-      "api": "https://catbox.n13.club/t9/cntv.php"
-    },
-    {
-      "key": "T4_豆瓣",
-      "name": "雷蒙影视 | 4️⃣豆瓣(T4)",
-      "type": 4,
-      "api": "https://catbox.n13.club/t9/douban.php"
-    },
-    {
-      "key": "T4_预告",
-      "name": "雷蒙影视 | 4️⃣预告(T4)",
-      "type": 4,
-      "api": "https://catbox.n13.club/t9/yugaopian.php"
-    },
-    {
-      "key": "T4_采集",
-      "name": "雷蒙影视 | 4️⃣采集(T4)",
-      "type": 4,
-      "api": "https://catbox.n13.club/t9/caiji.php"
-    },
-    {
-      "key": "T4_糖豆",
-      "name": "雷蒙影视 | 4️⃣糖豆(T4)",
-      "type": 4,
-      "api": "https://catbox.n13.club/t9/tangdou.php"
-    },
-    {
-      "key": "T4_蜻蜓",
-      "name": "雷蒙影视 | 4️⃣蜻蜓(T4)",
-      "type": 4,
-      "api": "https://catbox.n13.club/t9/qingting.php"
-    },
-    {
-      "key": "T4_博看",
-      "name": "雷蒙影视 | 4️⃣博看(T4)",
-      "type": 4,
-      "api": "https://catbox.n13.club/t9/bookan.php"
-    },
-    {
-      "key": "T4_企鹅体育",
-      "name": "雷蒙影视 | 4️⃣企鹅体育(T4)",
-      "type": 4,
-      "api": "https://catbox.n13.club/t9/qietiyu.php"
     },
     {
       "key": "vod_量子",
