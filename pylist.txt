@@ -248,10 +248,7 @@ bl|♨️小哩｜4K测试|type: 3|api: https://gh-proxy.org/https://raw.githubu
 初见影视.py|初见影视.py|type: 3|api: http://150.158.52.248/tgyg/py/初见影视.py
 4k-av|💓‍4k-av|type: 3|api: https://pan.szfx.top/down.php/21da377c5e328d67e943a2acc1947ff3.py
 py_ceshi|白嫖 | py|type: 3|api: https://raw.githubusercontent.com/yueer521/Tvbox/main/lib/白嫖影视.py
-新影视|New | 影视|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/新影视.py
-VIP兔|VIP兔 | 影视|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/VIP兔.py
 可可影视|可可豆 | 影视|type: 3|api: https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py
-FreeOK|FreeOK | 影视|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/FreeOK.py
 韩小圈|韩小圈|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/韩小圈.py
 听书网|听书网|type: 3|api: https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/听书网456.py
 275听书|275听书|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/275听书.py
@@ -401,12 +398,15 @@ APP电影|APP电影|type: 3|api: https://jsnz.pages.dev/f/77cec76a.py
 PY电影|PY电影|type: 3|api: https://jsnz.pages.dev/f/e1aeef83.py
 移动影院|移动影院|type: 3|api: https://meow.668yun.top/api/s/OWI0MAGzodWnJqBlFEC9C1nJ2g1MmOr9/%E7%A7%BB%E5%8A%A84k.py
 饭团|饭团|type: 3|api: https://bitbucket.org/guot55/ygbh/raw/main/pro/py/%E9%A5%AD%E5%9B%A2%E5%BD%B1%E8%A7%86.py
+VIP兔|VIP兔 | 影视|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/VIP兔.py
 HDmoli|HDmoli|type: 3|api: https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/pytesx/HDmoli.py
 蝶卡影视|蝶卡影视|type: 3|api: https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/蝶卡影视.py
 欧克影视|欧克影视|type: 3|api: https://yydsys.top/duo/py/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py
 网飞猫|网飞猫|type: 3|api: https://fastly.jsdelivr.net/gh/dql521/TVBox@main/py/Ncat.py
 酷我音乐|酷我丨音乐|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/酷我音乐.py
 爱看剧|爱看丨视频|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/爱看剧.py
+新影视|New | 影视|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/新影视.py
+FreeOK|FreeOK | 影视|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/FreeOK.py
 资源大集合|资源｜集合|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/搜剧AI.py
 央库云|央视｜云聚|type: 3|api: http://47.96.82.41:5188/svip/py/央库云.py
 央视影视|☀央视🔹栏目|type: 3|api: https://raw.githubusercontent.com/vcloudc/tvbox/main/tw/py/央视影视.py
@@ -425,9 +425,10 @@ py_西饭短剧APP|✨py稀饭短剧✨乐哥甄选✨|type: 3|api: https://raw.
 7|👖采集|type: 3|api: https://jsnz.pages.dev/f/72b7239d.py
 8|👖音乐|type: 3|api: https://jsnz.pages.dev/f/eded33cf.py
 9|👖动漫|type: 3|api: https://jsnz.pages.dev/f/7e20bdb7.py
-21|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
-23|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
-24|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
+13|👖MV|type: 3|api: https://jsnz.pages.dev/f/192d420e.py
+22|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
+24|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
+25|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
 测试专用|📌测试|type: 3|api: https://jsnz.pages.dev/f/e7124867.py
 热热影视|热热｜APP|type: 3|api: http://47.96.82.41:5188/svip/py/热播影视.py
 边缘影视|边缘｜影视|type: 3|api: http://47.96.82.41:5188/svip/py/边缘影视.py
@@ -488,12 +489,13 @@ py_好帅|雷蒙影视 | 🧿好帅(PY)|type: 3|api: https://raw.githubuserconte
 py_甜圈|雷蒙影视 | 🧿甜圈(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/甜圈短剧.py
 py_嗷呜|雷蒙影视 | 🧿嗷呜(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/嗷呜动漫.py
 py_柠檬|雷蒙影视 | 🧿柠檬(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/LIVES.py
+21|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
+23|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
 iysd4K|💝分享iy影|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/iysdq.py
 分享者咕噜.py|💝分享咕嘟|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/分享者咕噜.py
 多多|🌀多多｜1920|type: 3|api: https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/dd.py
 短剧|短剧|type: 3|api: https://jsnz.pages.dev/f/29b94aff.py
 12|👖磁力|type: 3|api: https://jsnz.pages.dev/f/baad9656.py
-13|👖4k|type: 3|api: https://jsnz.pages.dev/f/af676592.py
 14|👖APP|type: 3|api: https://jsnz.pages.dev/f/77cec76a.py
 15|👖PY|type: 3|api: https://jsnz.pages.dev/f/e1aeef83.py
 20|👖FM|type: 3|api: https://jsnz.pages.dev/f/cec31b11.py

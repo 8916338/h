@@ -19,9 +19,9 @@ CCTV12,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ
 CCTV13新闻,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 CCTV14少儿,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 CCTV15音乐,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-CCTV16,https://iptv.raind.fun/relay/ysp-cctv16.m3u8
+CCTV16,http://vapi.91kds.cc/live1/dsdq.m3u8?id=cctv16hd&apiKey=f809b8f71047ce428d04cebfc1b77ab2
 CCTV17,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-CCTV5+,https://iptv.raind.fun/relay/ysp-cctv5p.m3u8
+CCTV5+,http://vapi.91kds.cc/live1/dsdq.m3u8?id=cctv5p&apiKey=f809b8f71047ce428d04cebfc1b77ab2
 
 
 
@@ -141,7 +141,7 @@ CCTV17,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226660/1.m3u8
 重庆卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
 云南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 海南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
-山西卫视,https://iptv.raind.fun/relay/ysp-shanxiws2.m3u8
+山西卫视,http://vapi.91kds.cc/live1/sxtv.m3u8?id=sxws&apiKey=f809b8f71047ce428d04cebfc1b77ab2@@User-Agent=Mozilla/5.0@@
 陕西卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 三沙卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SANSHA-HQ/G_SANSHA-HQ.m3u8
 大湾区卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NANFANG/G_NANFANG.m3u8
@@ -366,13 +366,14 @@ CCTV17,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226660/1.m3u8
 
 汕头小公园,https://gctxyc.liveplay.myqcloud.com/gc/bsszjs_1_md.m3u8#https://gctxyc.liveplay.myqcloud.com:443/gc/bsszjs_1/index.m3u8?contentid=2820180516001#https://gctxyc.liveplay.myqcloud.com:443/gc/bsszjs_1_md.m3u8
 
+汕头1,http://vapi.91kds.cc/live1/gdsttv.m3u8?id=gdsttv1&apiKey=f809b8f71047ce428d04cebfc1b77ab2
 汕头1,http://www.yahao.host:4022/rtp/239.253.43.45:5146
 汕头1,http://183.16.200.23:55555/rtp/239.253.43.45:5146
-汕头1,
 
+汕头2,http://vapi.91kds.cc/live1/gdsttv.m3u8?id=gdsttv2&apiKey=f809b8f71047ce428d04cebfc1b77ab2
 汕头2,http://www.yahao.host:4022/rtp/239.253.43.46:5146
 汕头2,http://183.16.200.23:55555/rtp/239.253.43.46:5146
-汕头2,
+
 
 汕头3,
 汕头3,
