@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261207_064021
+TVBox 接口抓取报告  20261208_125107
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -331,7 +331,7 @@ TVBox 接口抓取报告  20261207_064021
   文件: tvbox/教育专线1.json
   成功URL: http://box.nihaohezi.com/app/hzjy.json
 
-[教育专线2] okhttp/4.9.3
+[教育专线2] okhttp/3.15
   状态: JSON
   文件: tvbox/教育专线2.json
   成功URL: https://jihulab.com/bhjk1/vip/-/raw/main/vip.json
