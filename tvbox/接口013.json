@@ -280,6 +280,22 @@
       "changeable": 1
     },
     {
+      "key": "蓝鹰",
+      "name": "苍鹰 | 免扫4K",
+      "type": 3,
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "url": "http://103.217.190.91:5566",
+        "dataKey": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/hagYExMdMkeWfemK",
+        "dataIv": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/hagYExMdMkeWfemK",
+        "init": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/initV122",
+        "ua": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/okhttp/3.10.0"
+      },
+      "quickSearch": 1
+    },
+    {
       "key": "魔方",
       "name": "幻方 | 免扫4K",
       "type": 3,
@@ -788,14 +804,14 @@
       "changeable": 1
     },
     {
-      "key": "好戏影视",
-      "name": "好戏｜影视",
+      "key": "csp_XBPQ_haoxi",
+      "name": "🍎┃好戏┃2K",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjzy/%E5%A5%BD%E6%88%8F%E5%BD%B1%E8%A7%86.json",
+      "ext": "https://jihulab.com/dimaston1/4k/-/raw/main/json/%E5%A5%BD%E6%88%8F.json",
       "changeable": 1
     },
     {
@@ -831,12 +847,13 @@
     },
     {
       "key": "可可影视",
-      "name": "可可豆 | 影视",
+      "name": "可可｜影视",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
+      "api": "csp_XBPQ",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "ext": "https://gitee.com/dmjuntop/four-d/raw/master/movie/json/KKYS.json",
       "changeable": 1
     },
     {
@@ -950,6 +967,33 @@
       "filterable": 1,
       "ext": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjzy/hjzy10.json",
       "changeable": 1
+    },
+    {
+      "key": "csp_xBPQ_疯狗",
+      "name": "🐕┃疯狗┃2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://jihulab.com/wanda/4k/-/raw/main/json/%E7%96%AF%E7%8B%97%E5%BD%B1%E8%A7%86.json",
+      "changeable": 1
+    },
+    {
+      "key": "xbpq_喵次元",
+      "name": "💖喵喵动漫",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "简介": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/分享者提醒您请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p>",
+        "分类url": "https://www.catwcy.com/show/{cateId}/by/{by}/class/{class}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html",
+        "分类": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/日本动漫$1#动漫电影$2#欧美动漫$25#4K专区$26",
+        "搜索url": "https://raw.githubusercontent.com/search.html?wd={wd}"
+      },
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "csp_歪片",
@@ -1067,66 +1111,6 @@
       "changeable": 1
     },
     {
-      "key": "csp_星辰",
-      "name": "星辰┃影视",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "ext": {
-        "主页url": "http://www.xingchenwu.com/",
-        "简介": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/【大千视界】提醒您请勿相信影片中的广告，以免上当受骗！+<span class=\"detail-sketch\">&&</span>",
-        "导演": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/导演：&&</p>",
-        "主演": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/主演：&&</p>",
-        "影片状态": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/状态：&&</p>",
-        "影片类型": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/类型：&&</p>",
-        "数组": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/stui-vodlist__thumb lazyload\"&&</a>",
-        "标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/title=\"&&\"",
-        "副标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/✨大千视界蓝光✨+text-right\">&&</span>",
-        "图片": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/data-original=\"&&\"",
-        "链接": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/href=\"&&\"",
-        "搜索url": "http://www.xingchenwu.com/search.php;post;searchword={wd}",
-        "搜索数组": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/stui-vodlist__thumb lazyload\"&&</a>",
-        "搜索标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/title=\"&&\"",
-        "搜索副标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/text-right\">&&</span>",
-        "搜索图片": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/data-original=\"&&\"",
-        "搜索链接": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/href=\"&&\"",
-        "线路数组": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/<h3&&/h3>",
-        "线路标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/大千视界专享✨+>&&<",
-        "播放链接": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/href='&&'",
-        "分类url": "http://www.xingchenwu.com/{cateId}/index{catePg}.html[http://www.xingchenwu.com/{cateId}/index.html];;ak",
-        "分类": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman"
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "csp_xBPQ_疯狗",
-      "name": "🐕┃疯狗┃2K",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://jihulab.com/wanda/4k/-/raw/main/json/%E7%96%AF%E7%8B%97%E5%BD%B1%E8%A7%86.json",
-      "changeable": 1
-    },
-    {
-      "key": "xbpq_喵次元",
-      "name": "💖喵喵动漫",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "简介": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/分享者提醒您请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p>",
-        "分类url": "https://www.catwcy.com/show/{cateId}/by/{by}/class/{class}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html",
-        "分类": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/日本动漫$1#动漫电影$2#欧美动漫$25#4K专区$26",
-        "搜索url": "https://raw.githubusercontent.com/search.html?wd={wd}"
-      },
-      "searchable": 1,
-      "quickSearch": 1
-    },
-    {
       "key": "csp_子子",
       "name": "🗽┃子子┃2K",
       "type": 3,
@@ -1135,17 +1119,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/dimaston1/4k/-/raw/main/json/%E5%AD%90%E5%AD%90%E5%BD%B1%E8%A7%86.json",
-      "changeable": 1
-    },
-    {
-      "key": "csp_XBPQ_haoxi",
-      "name": "🍎┃好戏┃2K",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://jihulab.com/dimaston1/4k/-/raw/main/json/%E5%A5%BD%E6%88%8F.json",
       "changeable": 1
     },
     {
@@ -1203,6 +1176,39 @@
       "changeable": 1
     },
     {
+      "key": "csp_星辰",
+      "name": "星辰┃影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": {
+        "主页url": "http://www.xingchenwu.com/",
+        "简介": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/【大千视界】提醒您请勿相信影片中的广告，以免上当受骗！+<span class=\"detail-sketch\">&&</span>",
+        "导演": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/导演：&&</p>",
+        "主演": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/主演：&&</p>",
+        "影片状态": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/状态：&&</p>",
+        "影片类型": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/类型：&&</p>",
+        "数组": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/stui-vodlist__thumb lazyload\"&&</a>",
+        "标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/title=\"&&\"",
+        "副标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/✨大千视界蓝光✨+text-right\">&&</span>",
+        "图片": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/data-original=\"&&\"",
+        "链接": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/href=\"&&\"",
+        "搜索url": "http://www.xingchenwu.com/search.php;post;searchword={wd}",
+        "搜索数组": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/stui-vodlist__thumb lazyload\"&&</a>",
+        "搜索标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/title=\"&&\"",
+        "搜索副标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/text-right\">&&</span>",
+        "搜索图片": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/data-original=\"&&\"",
+        "搜索链接": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/href=\"&&\"",
+        "线路数组": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/<h3&&/h3>",
+        "线路标题": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/大千视界专享✨+>&&<",
+        "播放链接": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/href='&&'",
+        "分类url": "http://www.xingchenwu.com/{cateId}/index{catePg}.html[http://www.xingchenwu.com/{cateId}/index.html];;ak",
+        "分类": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman"
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "奇优",
       "name": "️💢奇优",
       "type": 3,
@@ -1230,13 +1236,14 @@
       }
     },
     {
-      "key": "泥巴影视",
-      "name": "泥巴影视",
+      "key": "好戏影视",
+      "name": "好戏｜影视",
       "type": 3,
       "api": "csp_XBPQ",
-      "ext": "https://gitee.com/kevin0973/lc/raw/master/lib/%E6%B3%A5%E5%B7%B4%E5%BD%B1%E8%A7%86.json",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjzy/%E5%A5%BD%E6%88%8F%E5%BD%B1%E8%A7%86.json",
       "changeable": 1
     },
     {
@@ -2811,23 +2818,9 @@
       "playerType": 2
     },
     {
-      "name": "🐟斗鱼 ┃ 一起看公网",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-      "playerType": 1,
-      "ua": "okhttp/3.15"
-    },
-    {
       "name": "🐯虎牙 ┃ 一起看公网",
       "type": 0,
       "url": "https://sub.ottiptv.cc/huyayqk.m3u",
-      "playerType": 1,
-      "ua": "okhttp/3.15"
-    },
-    {
-      "name": "🎙️YY轮播 ┃ 影视公网",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
       "playerType": 1,
       "ua": "okhttp/3.15"
     },
@@ -2839,16 +2832,32 @@
       "ua": "okhttp/3.15"
     },
     {
-      "name": "📡自动更新 ┃ 全国电视",
+      "name": "🎵音乐台 ┃ 现场MV",
       "type": 0,
-      "url": "https://z.szyyds.cn/iptv",
+      "url": "https://szyyds.cn/tv/live/yy.txt",
       "playerType": 1,
       "ua": "okhttp/3.15"
     },
     {
-      "name": "🎵音乐台 ┃ 现场MV",
+      "name": "🐎小马综合 ┃ 高清直播",
       "type": 0,
-      "url": "https://szyyds.cn/tv/live/yy.txt",
+      "url": "https://szyyds.cn/tv/live/x.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "🐟斗鱼 ┃ 一起看公网",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "📡自动更新 ┃ 全国电视",
+      "type": 0,
+      "url": "https://z.szyyds.cn/iptv",
       "playerType": 1,
       "ua": "okhttp/3.15"
     },
@@ -2910,6 +2919,16 @@
       }
     },
     {
+      "name": "虾米",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
       "name": "诺讯",
       "type": 0,
       "url": "https://www.nxflv.com/?url=",
@@ -2940,29 +2959,19 @@
       }
     },
     {
-      "name": "虾米",
-      "type": 0,
-      "url": "https://jx.xmflv.com/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "云解",
-      "type": 0,
-      "url": "https://yparse.ik9.cc/index.php?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
       "name": "冰豆",
       "type": 0,
       "url": "https://bd.jx.cn/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "盘古",
+      "type": 0,
+      "url": "https://www.playm3u8.cn/jiexi.php?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -2980,9 +2989,9 @@
       }
     },
     {
-      "name": "盘古",
+      "name": "云解",
       "type": 0,
-      "url": "https://www.playm3u8.cn/jiexi.php?url=",
+      "url": "https://yparse.ik9.cc/index.php?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -3010,19 +3019,9 @@
       }
     },
     {
-      "name": "XY",
+      "name": "ikun",
       "type": 0,
-      "url": "https://jx.xyflv.cc/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "七七",
-      "type": 0,
-      "url": "https://jx.77flv.cc/?url=",
+      "url": "https://jx.hls.one/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -3033,6 +3032,16 @@
       "name": "咸鱼",
       "type": 0,
       "url": "https://jx.xymp4.cc/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "XY",
+      "type": 0,
+      "url": "https://jx.xyflv.cc/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"

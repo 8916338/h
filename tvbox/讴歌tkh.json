@@ -5,7 +5,7 @@
   "sites": [
     {
       "key": "豆瓣2",
-      "name": "📢网络收集免费仅限测试用内置接口会崩溃！",
+      "name": "📢免费仅限测试用，如有收费,直接找退款！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -51,7 +51,7 @@
         ],
         "url_key": "csp_wogg1",
         "threadinfo": {
-          "chunksize": 209,
+          "chunksize": 293,
           "threads": 16
         }
       }
@@ -70,7 +70,7 @@
         ],
         "url_key": "https://xn--tkh-mf3g9f.v.nxog.top/m/woog2",
         "threadinfo": {
-          "chunksize": 200,
+          "chunksize": 221,
           "threads": 16
         }
       }
@@ -366,7 +366,7 @@
     {
       "name": "欧歌tkh",
       "type": 0,
-      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4b8",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4b9",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
