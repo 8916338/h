@@ -51,7 +51,7 @@
         ],
         "url_key": "csp_wogg1",
         "threadinfo": {
-          "chunksize": 293,
+          "chunksize": 232,
           "threads": 16
         }
       }
@@ -70,7 +70,7 @@
         ],
         "url_key": "http://a.nxog.top/m/woog2",
         "threadinfo": {
-          "chunksize": 221,
+          "chunksize": 232,
           "threads": 16
         }
       }
@@ -366,7 +366,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://a.nxog.top/m/tv/没了?ou=4b9",
+      "url": "https://a.nxog.top/m/tv/没了?ou=4ba",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10

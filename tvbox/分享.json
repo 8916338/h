@@ -109,11 +109,11 @@
       "searchable": 1,
       "changeable": 1,
       "ext": {
-        "host": "http://103.217.190.91:5566",
-        "key": "https://raw.githubusercontent.com/maoystv/6/main/hagYExMdMkeWfemK",
-        "Iv": "https://raw.githubusercontent.com/maoystv/6/main/hagYExMdMkeWfemK",
-        "init": "https://raw.githubusercontent.com/maoystv/6/main/V122",
+        "host": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt",
+        "key": "https://raw.githubusercontent.com/maoystv/6/main/oW5UxZ5kWVr1DI69",
+        "Iv": "https://raw.githubusercontent.com/maoystv/6/main/oW5UxZ5kWVr1DI69",
         "api": 2,
+        "init": "https://raw.githubusercontent.com/maoystv/6/main/initV122",
         "ua": "https://raw.githubusercontent.com/maoystv/6/main/okhttp/3.10.0"
       }
     },
@@ -134,10 +134,22 @@
       "changeable": 1
     },
     {
+      "name": "💝分享师兄",
+      "key": "大师兄",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py"
+    },
+    {
       "key": "K看客",
       "name": "💝分享看客",
       "type": 3,
       "api": "https://pan.szfx.top/down.php/5791f643190c0b70cea7eb7845256738.py"
+    },
+    {
+      "key": "K客",
+      "name": "💝分享库克",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py"
     },
     {
       "key": "盘库",
