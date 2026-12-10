@@ -23,9 +23,9 @@
     },
     {
       "key": "可可影视",
-      "name": "可可豆 | 影视",
+      "name": "可可影视",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/可可影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -806,9 +806,9 @@
     },
     {
       "key": "咕噜咕噜",
-      "name": "咕噜咕噜",
+      "name": "咕噜4k",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py9/咕噜咕噜(1).py",
+      "api": "https://gitee.com/kevin0973/lc/raw/master/lib/咕噜咕噜.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1168,7 +1168,7 @@
       "key": "FoFo影院",
       "name": "FoFo影院",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/FoFo影院.py",
+      "api": "https://gitee.com/kevin0973/lc/raw/master/lib/FoFo影院.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1267,7 +1267,7 @@
       "key": "千千音乐",
       "name": "千千音乐",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py9/千千音乐.py",
+      "api": "https://gitee.com/kevin0973/lc/raw/master/lib/千千音乐.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1402,7 +1402,7 @@
       "key": "听书网",
       "name": "听书网",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/听书网456.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/%E5%90%AC%E4%B9%A6%E7%BD%91456.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1427,9 +1427,9 @@
     },
     {
       "key": "猎手影视",
-      "name": "🐆┃猎手┃影视",
+      "name": "猎手｜影视",
       "type": 3,
-      "api": "https://play.iptv365.org/肥猫/api/LSYS.py",
+      "api": "http://47.96.82.41:5188/svip/py/猎手影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1456,7 +1456,7 @@
       "key": "咸鱼影视",
       "name": "咸鱼影视",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py9/咸鱼影视.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/咸鱼影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1481,9 +1481,9 @@
     },
     {
       "key": "开端影视",
-      "name": "开端影视",
+      "name": "💝分享开端",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/开端影视.py",
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/开端影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1591,7 +1591,7 @@
       "key": "山木",
       "name": "山木",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/sm.py",
+      "api": "https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1940,9 +1940,9 @@
     },
     {
       "key": "大马猴",
-      "name": "大马猴",
+      "name": "💝分享马猴",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/pytesx1/大马猴.py",
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/大马猴.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3110,9 +3110,9 @@
     },
     {
       "key": "小蜜蜂",
-      "name": "小蜜蜂",
+      "name": "💝分享蜜蜂",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/小蜜蜂.py",
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/小蜜蜂.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3821,18 +3821,18 @@
     },
     {
       "key": "14",
-      "name": "👖APP",
+      "name": "👖4k",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/77cec76a.py",
+      "api": "https://jsnz.pages.dev/f/af676592.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "15",
-      "name": "👖PY",
+      "name": "👖APP",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/e1aeef83.py",
+      "api": "https://jsnz.pages.dev/f/77cec76a.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3848,9 +3848,9 @@
     },
     {
       "key": "21",
-      "name": "👖API",
+      "name": "👖FM",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/cf616b2f.py",
+      "api": "https://jsnz.pages.dev/f/cec31b11.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -4487,7 +4487,7 @@
     },
     {
       "key": "大师兄",
-      "name": "大师兄",
+      "name": "💝分享师兄",
       "type": 3,
       "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py",
       "searchable": 1,
@@ -4805,6 +4805,33 @@
       "name": "动漫",
       "type": 3,
       "api": "https://mpimg.cn/down.php/37a8852cebefc099a91b65fcccb5a375.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "K客",
+      "name": "💝分享库克",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "11",
+      "name": "👖网盘",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/261c1664.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "16",
+      "name": "👖PY",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/e1aeef83.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

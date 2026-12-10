@@ -519,8 +519,8 @@
     {
       "key": "极速资源",
       "name": "极速资源",
-      "type": 0,
-      "api": "https://jszyapi.com/api.php/provide/vod/at/xml",
+      "type": 1,
+      "api": "https://www.jisuzy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3797,6 +3797,60 @@
       "name": "全民┃影视",
       "type": 1,
       "api": "http://www.cmov.cn/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xkyk_4k_pan",
+      "name": "影视 • 星光4K[直连]",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "厂长资源",
+      "name": "厂长资源",
+      "type": 1,
+      "api": "https://api.changzhang.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "红果影视",
+      "name": "红果影视",
+      "type": 1,
+      "api": "https://hong.hgyx.vip/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "家和影视",
+      "name": "家和影视",
+      "type": 1,
+      "api": "http://jhysj.jiaheyy.top/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "无水印采集",
+      "name": "无水印采集",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "木吉资源",
+      "name": "木吉资源",
+      "type": 1,
+      "api": "https://mujiziyuan00.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
