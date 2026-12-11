@@ -32,10 +32,24 @@
       }
     },
     {
-      "key": "csp_LocalPy",
-      "name": "扫描（py）｜PY",
+      "key": "localpy",
+      "name": "扫描｜PY",
       "type": 3,
-      "api": "csp_LocalPy"
+      "api": "csp_LocalPy",
+      "ext": "https://nm.4688888.xyz/interface/file/py.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "webpage",
+      "name": "扫描｜HTML",
+      "type": 3,
+      "api": "csp_WebPage",
+      "ext": "https://nm.4688888.xyz/interface/file/html.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
     },
     {
       "key": "抖音直播",
@@ -431,30 +445,6 @@
       "api": "https://nm.4688888.xyz/vod/jc.php/provide/vod/",
       "searchable": 1,
       "changeable": 1
-    },
-    {
-      "key": "现在就听",
-      "name": "音乐｜网页",
-      "type": 3,
-      "api": "csp_WebPage",
-      "searchable": 0,
-      "ext": "http://nn.4688888.xyz/html/AppleMusicAuto.html"
-    },
-    {
-      "key": "音乐QQ",
-      "name": "去音｜网页",
-      "type": 3,
-      "api": "csp_WebPage",
-      "searchable": 0,
-      "ext": "http://nn.4688888.xyz/html/QQ音乐.html"
-    },
-    {
-      "key": "小霸王",
-      "name": "小霸王｜网页",
-      "type": 3,
-      "api": "csp_WebPage",
-      "searchable": 0,
-      "ext": "http://nn.4688888.xyz/html/小霸王.html"
     },
     {
       "key": "玩偶",
