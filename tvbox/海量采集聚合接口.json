@@ -2255,7 +2255,7 @@
     },
     {
       "key": "小绵阳采集",
-      "name": "影视 • 小绵阳",
+      "name": "影视 | 小绵阳",
       "type": 1,
       "api": "https://vs.okcdn100.top/api.php/provide/vod",
       "searchable": 1,
@@ -2741,9 +2741,9 @@
     },
     {
       "key": "wujin",
-      "name": "无尽资源",
+      "name": "影视 • 无尽",
       "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=list",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3851,6 +3851,33 @@
       "name": "木吉资源",
       "type": 1,
       "api": "https://mujiziyuan00.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "modu",
+      "name": "影视 • 魔都",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "金蝉资源",
+      "name": "金蝉资源┃刺桐",
+      "type": 1,
+      "api": "https://zy.jinchancaiji.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

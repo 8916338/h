@@ -223,12 +223,6 @@
       "source": "PG"
     },
     {
-      "name": "migu",
-      "url": "https://develop202.github.io/migu_video/interface.txt",
-      "ua": "okhttp/3.8.1",
-      "source": "QIST"
-    },
-    {
       "name": "live",
       "url": "https://epg.pw/test_channels.m3u",
       "ua": "okhttp/3.8.1",
@@ -241,8 +235,26 @@
       "source": "QIST"
     },
     {
+      "name": "zbds",
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "ua": "okhttp/3.8.1",
+      "source": "QIST"
+    },
+    {
+      "name": "cntv",
+      "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u",
+      "ua": "okhttp/3.8.1",
+      "source": "QIST"
+    },
+    {
+      "name": "中文",
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+      "ua": "okhttp/3.8.1",
+      "source": "QIST"
+    },
+    {
       "name": "tv",
-      "url": "https://a.nxog.top/m/tv/没了?ou=4ba",
+      "url": "https://a.nxog.top/m/tv/没了?ou=4bb",
       "ua": "",
       "source": "a_nxog_top_m"
     },
@@ -1351,6 +1363,12 @@
       "source": "小荷接口"
     },
     {
+      "name": "咪咕1线",
+      "url": "https://develop202.github.io/migu_video/interface.txt",
+      "ua": "",
+      "source": "小马"
+    },
+    {
       "name": "手动不知何时更新1线",
       "url": "https://szyyds.cn/tv/live/x.txt",
       "ua": "",
@@ -1717,12 +1735,6 @@
       "source": "接口032"
     },
     {
-      "name": "vbsk",
-      "url": "https://live.zbds.top/tv/iptv4.m3u",
-      "ua": "",
-      "source": "接口032"
-    },
-    {
       "name": "千寻",
       "url": "http://smzb.bypbwxx.top/zhibo/shengma/%E7%A5%9E%E9%A9%AC99%E7%9B%B4%E6%92%AD.txt",
       "ua": "",
@@ -1964,7 +1976,7 @@
     },
     {
       "name": "tv1线",
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4ba",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4bb",
       "ua": "",
       "source": "欧歌1"
     },
@@ -2138,13 +2150,13 @@
     },
     {
       "name": "欧歌tkh",
-      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4ba",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4bb",
       "ua": "",
       "source": "讴歌tkh"
     },
     {
       "name": "欧歌dd2",
-      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4ba",
+      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4bb",
       "ua": "",
       "source": "讴歌家庭线路"
     },
