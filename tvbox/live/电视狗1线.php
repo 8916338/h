@@ -1,152 +1,539 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="电视狗1线",电视狗1线
-<!DOCTYPE html>
-<html lang="en">
+﻿<!doctype html>
+<html lang="zh-CN">
 <head>
-  <meta charset="utf8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <script nonce="AfVfDzP9Flb9OljcYAR/Sw==">
-      (function(){
-          setTimeout(function(){
-              window.location.reload();
-          }, 5000);
-      }())
-  </script>
-  <link rel="icon" href="data:,">
-  <title>One moment, please...</title>
-  <style nonce="AfVfDzP9Flb9OljcYAR/Sw==">
-.spinner {
-    -webkit-animation: spin 1s ease-out;
-    animation: spin 1s ease-out;
+    <meta charset="UTF-8">
+    <title>老薛主机 - 专业的海外空间解决方案提供商</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta http-equiv="Cache-Control" content="no-siteapp" />
+    <meta name="renderer" content="webkit">
+    <meta name="force-rendering" content="webkit">
+    <link rel="stylesheet" href="static/css/reset.css">
+    <link rel="stylesheet" href="static/css/font-awesome.min.css">
+        <link rel="stylesheet" href="static/css/style.css">
+    <script src="static/js/jquery.min.js"></script>
+    <script src="static/js/jquery.superslide.2.1.2.js"></script>
+    <script src="static/js/main.js"></script>
+    
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11\/svg\/","svgExt":".svg","source":{"concatemoji":"http:\/\/www.laoxuehost.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=d17490a007ed649eff9f2cc989e2a5d6"}};
+			!function(a,b,c){function d(a,b){var c=String.fromCharCode;l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,a),0,0);var d=k.toDataURL();l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,b),0,0);var e=k.toDataURL();return d===e}function e(a){var b;if(!l||!l.fillText)return!1;switch(l.textBaseline="top",l.font="600 32px Arial",a){case"flag":return!(b=d([55356,56826,55356,56819],[55356,56826,8203,55356,56819]))&&(b=d([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]),!b);case"emoji":return b=d([55358,56760,9792,65039],[55358,56760,8203,9792,65039]),!b}return!1}function f(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var g,h,i,j,k=b.createElement("canvas"),l=k.getContext&&k.getContext("2d");for(j=Array("flag","emoji"),c.supports={everything:!0,everythingExceptFlag:!0},i=0;i<j.length;i++)c.supports[j[i]]=e(j[i]),c.supports.everything=c.supports.everything&&c.supports[j[i]],"flag"!==j[i]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[j[i]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(h=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",h,!1),a.addEventListener("load",h,!1)):(a.attachEvent("onload",h),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),g=c.source||{},g.concatemoji?f(g.concatemoji):g.wpemoji&&g.twemoji&&(f(g.twemoji),f(g.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
 }
-@keyframes spin {
-    0% {
-        -webkit-transform: rotate(0deg);
-        -moz-transform: rotate(0deg);
-        -ms-transform: rotate(0deg);
-        -o-transform: rotate(0deg);
-        transform: rotate(0deg);
-    }
-    100% {
-        -webkit-transform: rotate(360deg);
-        -moz-transform: rotate(360deg);
-        -ms-transform: rotate(360deg);
-        -o-transform: rotate(360deg);
-        transform: rotate(360deg);
-    }
-}
-#outer-container {
-    text-align: center;
-}
-#container {
-        display: inline-block;
-        height: 100px;
-    }
-#text {
-    float: left;
-    height: 100px;
-    line-height: 100px;
-    font-size: 3rem;
-    font-family: "Montserrat", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    padding: 0 .4em 0 .2em;
-    letter-spacing: 0.06em;
-    color: rgba(38, 122, 72, 0.86);
-}
-@media (min-height: 180px) {
-    #outer-container {
-        margin-top: 0;
-    }
-}
-@media (min-height: 360px) {
-    #outer-container {
-        margin-top: 5%;
-    }
-}
-@media (min-height: 540px) {
-    #outer-container {
-        margin-top: 10%;
-    }
-}
-@media (min-height: 720px) {
-    #outer-container {
-        margin-top: 20%;
-    }
-}
-@media (min-width: 1450px) {
-    .throbber {
-        width: 90px;
-        height: 90px;
-        float: left;
-        padding: 5px 0 5px 5px;
-        opacity: 0.86;
-    }
-    #container {
-        display: inline-block;
-        border: 3px solid rgb(38, 122, 72, 0.86);
-        border-radius: 51px;
-        height: 100px;
-    }
-}
+</style>
+<link rel='stylesheet' id='wp-syntax-css-css'  href='static/css/wp-syntax.css' type='text/css' media='all' />
 
-  </style>
+
 </head>
 <body>
-  <div id="outer-container">
-    <div id="container">
-<div class="throbber">
-    <svg class="spinner" width="90px" height="90px" viewBox="0 0 47 47"
-         version="1.1"
-         xmlns="http://www.w3.org/2000/svg"
-         xmlns:xlink="http://www.w3.org/1999/xlink">
-        <title>Loader</title>
-        <defs>
-            <polygon id="path-1"
-                     points="0 0.375484146 0 15.7255695 15.7013244 15.7255695 15.7013244 0.375484146 0 0.375484146"></polygon>
-        </defs>
-        <g id="Page-1" stroke="none" stroke-width="1" fill="none"
-           fill-rule="evenodd">
-            <g id="Logo" transform="translate(-5.000000, -2.000000)">
-                <g id="Group-2" transform="translate(5.000000, 2.000000)">
-                    <path d="M22.6150244,4.52988293 C23.1538049,3.06256585 23.6031707,1.59582195 24.231939,0.158882927 C25.1902805,2.22459024 25.8190488,4.43989512 26.7768171,6.47579756 C29.1417195,7.40376098 31.7164024,7.7929439 34.1116829,8.69110244 C28.9623171,11.2663585 23.7229634,13.7510537 18.4836098,16.176139 C19.7709512,12.2545049 21.2382683,8.4217122 22.6150244,4.52988293 L22.6150244,4.52988293 Z"
-                          id="Fill-1" fill="#467C45"></path>
-                    <path d="M13.7718598,8.94461585 C16.1424939,7.68077439 18.4500793,6.28968902 20.8207134,5.02527439 C18.9240915,10.8412378 16.7747012,16.5614817 14.8465549,22.3774451 C12.7292622,18.3950549 10.895689,14.2544695 8.9044939,10.2090305 C8.27228659,8.85004268 7.5455061,7.55353049 7.00844512,6.16359146 C9.31545732,6.95342073 11.4648476,8.24935976 13.7718598,8.94461585"
-                          id="Fill-3" fill="#467C45"></path>
-                    <path d="M24.2134256,15.0745049 C29.4602305,12.4969561 34.7379866,9.91940732 40.0157427,7.4031878 C39.1565598,9.61276098 38.1747183,11.7300537 37.2232549,13.9086756 C38.4504134,16.2099561 39.9544134,18.388578 41.0898646,20.7511878 C35.4435598,18.9405415 29.8287793,17.0381878 24.2134256,15.0745049"
-                          id="Fill-5" fill="#467C45"></path>
-                    <g id="Group-9"
-                       transform="translate(0.000000, 11.919659)">
-                        <mask id="mask-2" fill="white">
-                            <use xlink:href="#path-1"></use>
-                        </mask>
-                        <g id="Clip-8"></g>
-                        <path d="M8.34869024,0.375484146 C9.93064146,3.33419146 11.2781659,6.43963049 12.7426171,9.45622805 C13.7387878,11.5362646 14.793422,13.5876427 15.7013244,15.7255695 C10.4579585,13.9091915 5.21401951,12.03435 -0.000114634146,10.0718134 C2.05069024,9.1341061 4.21842195,8.4898622 6.29845854,7.61119146 C6.97193415,5.17980122 7.67521463,2.77706951 8.34869024,0.375484146"
-                              id="Fill-7" fill="#467C45"
-                              mask="url(#mask-2)"></path>
-                    </g>
-                    <path d="M29.1793195,18.0496049 C33.5600634,19.4670561 37.9081366,21.0776659 42.2888805,22.5593122 C43.6742341,23.0745927 45.1558805,23.4609098 46.5085634,24.1372512 C44.2216122,25.039422 41.9025634,25.9100683 39.6477098,26.8110927 C38.8103073,29.4195927 38.2302585,32.1261049 37.3607585,34.7346049 C35.5890878,31.4497634 34.0432463,28.0353854 32.3684415,24.6852024 C31.3052098,22.4945439 30.1456854,20.3044585 29.1793195,18.0496049"
-                          id="Fill-10" fill="#467C45"></path>
-                    <path d="M28.9972232,29.3489207 C29.5789915,27.69475 30.0684793,26.0113476 30.7419549,24.3887012 C31.538089,25.7660305 32.1811866,27.2356402 32.9154183,28.6444939 C34.7220524,32.4709817 36.68115,36.205189 38.4568329,40.0316768 C36.2827963,39.1449817 34.1402841,38.1654329 31.9364427,37.2460671 C29.6403207,38.4709329 27.4662841,39.9405427 25.1094061,41.1035061 C26.3033207,37.1549329 27.7419793,33.2671159 28.9972232,29.3489207"
-                          id="Fill-12" fill="#467C45"></path>
-                    <path d="M4.97133902,25.64555 C9.93385122,27.1873793 14.7737049,29.036428 19.6748878,30.6705378 C20.4148512,30.9170012 21.1542415,31.1944159 21.8328756,31.5337329 C16.5304732,33.9685622 11.3214976,36.6498549 5.95776585,38.99355 C6.82096098,36.8355622 7.89966829,34.7698549 8.7319122,32.581489 C7.68358293,30.1764646 6.11194878,28.01905 4.97133902,25.64555"
-                          id="Fill-14" fill="#467C45"></path>
-                    <path d="M15.4549183,35.8770488 C19.4671134,33.9317073 23.4483573,31.8952317 27.4915037,30.0433171 C26.4110768,33.6542927 25.0222841,37.203939 23.8186256,40.8143415 C23.1090402,42.7275854 22.5530646,44.7033049 21.7511988,46.5855976 C20.7630524,44.4866463 20.0534671,42.2650366 19.1277963,40.1351341 C16.6276256,39.2094634 14.0042232,38.684439 11.4736744,37.9748537 C12.6773329,37.0801341 14.1584061,36.586061 15.4549183,35.8770488"
-                          id="Fill-16" fill="#467C45"></path>
-                </g>
-            </g>
-        </g>
-    </svg>
-</div>
-      <div id="text">
-        Please wait while your request is being verified...
-      </div>
+
+    <div class="head">
+        <div class="container nav-box">
+            <div class="logo">
+                <a href="http://www.laoxuehost.com">
+                    <img src="static/picture/logo.png" alt="老薛主机">
+                </a>
+            </div>
+			<div class="mnav">
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+            <div class="nav">
+                <ul>
+					<li><a href="javascript:;" class="dropdown" data-id="dropdown-host">虚拟主机<i class="fa fa-angle-down"></i></a></li>
+                    <li><a href="https://www.laoxuehost.com/domain">域名注册</a></li>
+					<li><a href="https://www.laoxuehost.com/vps">VPS主机</a></li>
+                    <li><a href="https://www.laoxuehost.com/servers">服务器</a></li>
+                    <li><a href="javascript:;" class="dropdown" data-id="dropdown-about">关于我们<i class="fa fa-angle-down"></i></a></li>
+                    <li class="c"></li>
+                </ul>
+            </div>
+            <div class="user">
+                <a href="https://my.laoxuehost.com" class="r"><span>会员</span>登录</a>
+                <a href="https://my.laoxuehost.com/register.php" class="l">注册</a>
+            </div>
+            <hr class="c">
+        </div>
+        <div class="c"></div>
     </div>
-  </div>
-  <div id="isygg2vl4rac"></div>
-  <script nonce="AfVfDzP9Flb9OljcYAR/Sw==">
-(function(O,M){var a0D={O:0x201,M:0x1fc,V:0x1ef,p:0x1dc,z:0x20d},Q=a0p,V=O();while(!![]){try{var p=-parseInt(Q(0x1fe))/0x1*(parseInt(Q(a0D.O))/0x2)+parseInt(Q(0x1f9))/0x3+parseInt(Q(a0D.M))/0x4*(-parseInt(Q(0x1e9))/0x5)+-parseInt(Q(a0D.V))/0x6*(parseInt(Q(0x1ec))/0x7)+-parseInt(Q(a0D.p))/0x8+parseInt(Q(0x205))/0x9+parseInt(Q(a0D.z))/0xa;if(p===M)break;else V['push'](V['shift']());}catch(z){V['push'](V['shift']());}}}(a0V,0x5e50d));var a0z=window['navigator'],a0E={'webdriverCheck':function(){var R=a0p;return'webdriver'in window||!!a0z[R(0x1d9)];},'userAgentCheck':function(){var a0d={O:0x1f7,M:0x1e7},G=a0p;return/headless|bytespider/i[G(a0d.O)](a0z[G(a0d.M)]);},'appVersionCheck':function(){var b=a0p;return/headless/i['test'](a0z[b(0x1e0)]);},'pluginArraySpoofing':function(){var a0J={O:0x1f3},c=a0p;let O=PluginArray[c(0x1f3)]===a0z['plugins'][c(0x1fa)];if(a0z[c(0x1e2)][c(0x203)]>0x0)O&=Plugin[c(a0J.O)]===a0z['plugins'][0x0][c(0x1fa)];return!O;},'mimeTypeArraySpoofing':function(){var a0q={O:0x1e5,M:0x1f3},I=a0p;let O=MimeTypeArray[I(0x1f3)]===a0z[I(a0q.O)]['__proto__'];if(a0z[I(0x1e5)]['length']>0x0)O&=MimeType[I(a0q.M)]===a0z['mimeTypes'][0x0]['__proto__'];return!O;},'noLanguage':function(){var a0j={O:0x206,M:0x1e8,V:0x203},Z=a0p;return!a0z[Z(a0j.O)]||a0z[Z(a0j.M)][Z(a0j.V)]===0x0;},'zeroOuterDimensions':function(){var g=a0p;return window[g(0x1ff)+'t']===0x0&&window['outerWidth']===0x0;}},a0X=function(V,p){var a0F={O:0x1dd},a0x={O:0x1ea,M:0x1e4,V:0x1ea,p:0x20a},v=a0p,z=(function(){var X=!![];return function(f,n){var a0m={O:0x208},A=X?function(){var C=a0p;if(n){var u=n[C(a0m.O)](f,arguments);return n=null,u;}}:function(){};return X=![],A;};}()),E=z(this,function(){var r=a0p;return E[r(0x1e4)]()[r(a0x.O)](r(0x20a)+'+$')[r(a0x.M)]()[r(0x1d4)+'r'](E)[r(a0x.V)](r(a0x.p)+'+$');});E(),window['addEventLi'+'stener']?window[v(0x204)]['addEventLi'+v(0x1d8)](v(0x1f6)+'Loaded',V,p):window[v(0x204)][v(0x1de)+'t'](v(0x1df)+v(a0F.O),V);};function a0p(O,M){var V=a0V();return a0p=function(p,z){p=p-0x1d4;var E=V[p];return E;},a0p(O,M);}a0X(function(){var a0T={O:0x207,M:0x1ee,V:0x20c,p:0x204,z:0x1db,E:0x203,X:0x209,f:0x1f2,n:0x1e4,A:0x1d5,u:0x1e6,P:0x1ed,y:0x202,i:0x1f0,w:0x1fd,s:0x1f5,N:0x1f4,o:0x200,t:0x20b,h:0x1d6};setTimeout(function(){var l=a0p,O=window[l(0x204)]['getElement'+'ById']('isygg2vl4rac'),M=+((+!+[]+!![]+!![]+!![]+!![]+!![])+(+!+[]+!![]+!![]+!![]+!![]+[])+(+!+[]+!![]+!![]+!![]+!![]+!![]+!![])+(+!+[]+!![]+!![]+!![]+!![]+!![]+!![]+!![]+!![]+[])+(+!+[]+!![]+!![]+!![]+!![])+(+!+[]+!![]+!![]+!![]+!![]+[])+(+!+[]+!![]+!![]+!![])),V=window[l(0x204)][l(a0T.O)+l(0x20c)](l(a0T.M)),p=window[l(0x204)][l(0x207)+l(a0T.V)](l(0x1db)),z=window['document']['createElem'+'ent'](l(0x1db)),E=window[l(a0T.p)][l(a0T.O)+'ent'](l(0x1db)),X=window[l(0x204)]['createElem'+l(0x20c)](l(0x1db)),f=window['document'][l(0x207)+l(0x20c)](l(a0T.z)),n=+((+!+[]+!![]+!![])+(+!+[]+!![]+!![]+!![]+!![]+!![]+[])+(+!+[]+!![]+!![]+!![]+!![]+!![]+!![]+!![]+!![])+(+!+[]+!![]+!![]+!![]+!![]+[])+(+!+[]+!![]+!![]+!![])+(+!+[]+[])+(+!+[]+!![]+!![]+!![]+!![]+!![])),A='wsidchk',u='pdata',P='http%3A%2F%2Fnn666.shop',y='/z0f76a1d14fd21a8fb5fd0d03e0fdc3d3cedae52f',i='failedChecks',w=Object['entries'](a0E)[l(0x1da)](([t,h])=>{try{return h()?t:null;}catch(W){return null;}})['filter'](t=>t!==null),s=w[l(a0T.E)]>0x0;if(s){var N=new URLSearchParams();N['append']('id',l(0x1e1)+'1b41b08f12'+'0950635027'+'9e'),N['append']('ts','1796981413'),N[l(0x1d7)](A,M+n),N['append'](u,P),N['append']('cttl','0'),w[l(a0T.X)](t=>N[l(0x1d7)](i,t));var o=new XMLHttpRequest();o[l(a0T.f)]('GET',y+'?'+N[l(a0T.n)]()),o[l(0x1f1)](null);}else V['id']='isygg2vl4rac',V[l(a0T.A)]=l(0x1eb)+l(0x1e3),V['method']=l(0x1f8),V[l(a0T.u)]=y,p['id']='esfc86r8xrgu',p['name']=A,p[l(0x1ed)]=M+n,p['type']='hidden',E[l(0x1f4)]='id',E[l(a0T.P)]=l(a0T.y)+l(0x1fb)+l(a0T.i)+'c7',E[l(a0T.w)]=l(0x1f5),X[l(0x1f4)]='ts',X['value']='1796981413',X[l(0x1fd)]=l(a0T.s),z['id']='dfmwprfitdk5',z[l(a0T.N)]=u,z['value']=P,z['type']='hidden',f[l(0x1f4)]=l(a0T.o),f[l(a0T.P)]='0',f['type']='hidden',V['appendChil'+'d'](p),V['appendChil'+'d'](z),V[l(a0T.t)+'d'](E),V[l(a0T.t)+'d'](X),V[l(0x20b)+'d'](f),O['appendChil'+'d'](V),V[l(a0T.h)]();},0x3e8);},![]);function a0V(){var a=['display:no','3493pGALgC','value','form','9066clUoFe','d49030b349','send','open','prototype','name','hidden','DOMContent','test','GET','755406lqBEUY','__proto__','60b54a2be4','479684lvaaGm','type','16OCtVSO','outerHeigh','cttl','37124ZBLOMH','7fa3b767c4','length','document','3254886rupMjp','language','createElem','apply','forEach','(((.+)+)+)','appendChil','ent','12273850yBkzqp','constructo','style','submit','append','stener','webdriver','map','input','2268976AJOkeN','techange','attachEven','onreadysta','appVersion','a6105c0a61','plugins','ne;','toString','mimeTypes','action','userAgent','languages','5tcEfRf','search'];a0V=function(){return a;};return a0V();}
-  </script>
+	
+    <div class="dropdown-box">
+        <div class="dropdown-nav dropdown-about">
+            <div class="container">
+				<ul>
+					<li><a class="aboutlink" href="https://www.laoxuehost.com/about"><span>关于我们</span></a></li>
+					<li><a class="bloglink" href="https://www.laoxuehost.com/category/blog"><span>官方博客</span></a></li>
+					<li><a class="datalink" href="https://www.laoxuehost.com/datacenter"><span>机房介绍</span></a></li>
+					<li><a class="speciallink" href="https://www.laoxuehost.com/special"><span>优惠促销</span></a></li>
+					<li><a class="affiliatelink" href="https://www.laoxuehost.com/agent"><span>代理加盟</span></a></li>
+					<li><a class="contactlink" href="https://www.laoxuehost.com/contact"><span>联系我们</span></a></li>
+				</ul>
+            </div>
+        </div>
+		
+        <div class="dropdown-nav dropdown-host">
+            <div class="container">
+				<ul>
+					<li><a class="hostlink" href="https://www.laoxuehost.com/hosting"><span>海外主机</span></a></li>
+					<li><a class="diylink" href="https://www.laoxuehost.com/diy-hosting"><span>弹性主机</span></a></li>
+					<li><a class="cnhostlink" href="https://www.laoxuehost.com/cnhost"><span>国内主机</span></a></li>
+					<li><a class="taokelink" href="https://www.laoxuehost.com/taoke"><span>淘客主机</span></a></li>
+					<li><a class="movielink" href="https://www.laoxuehost.com/movie"><span>影视主机</span></a></li>
+									</ul>
+            </div>
+        </div>
+		    </div>
+	
+
+<div class="fullSlide">
+    <div class="bd">
+        <ul>				
+				<li style="background: url(static/images/banner-agent-2-1.png);">
+				<a href="https://www.laoxuehost.com/agent/"></a>            </li>
+            <li style="background: url(static/images/haoping-1.jpg);">
+				<a href="https://www.laoxuehost.com/haopinghuodong201905/"></a>            </li>
+           
+        </ul>
+    </div>
+    <a class="prev" href="javascript:void(0)"><i class="fa fa-angle-left"></i></a>
+    <a class="next" href="javascript:void(0)"><i class="fa fa-angle-right"></i></a>
+</div>
+
+<script type="text/javascript">
+    jQuery(".fullSlide").slide({ 
+        mainCell:".bd ul", 
+        effect:"leftLoop", 
+        vis:"auto", 
+        autoPlay:true, 
+        autoPage:true,
+		interTime:5000,		
+        trigger:"click" 
+    });
+	var fullSlideli = jQuery(".fullSlide li");
+	var liwidth = fullSlideli.width();
+	liheight = liwidth*0.25;
+	fullSlideli.height(liheight);
+	fullSlideli.parent().height(liheight);
+</script>
+
+
+<div class="notice">
+    <div class="container">
+        <div class="evaluate-loop">
+            <ul>
+                            <li>
+                    <div class="left">
+                        <p>过年期间购买的空间，也是我第一次建站。所以很小心，看了搜索了很久，综合了个方面的信息，觉得老薛主机很不错。不仅价格便宜，而且速度也不错。</p>
+                    </div>
+                    <div class="right">
+                        <span class="name">Qiang Wang</span>
+                        <span class="url"></span>
+                    </div>
+                    <hr class="c">
+                </li>
+                            <li>
+                    <div class="left">
+                        <p>贵公司的空间很稳定，服务很好，感谢贵司，我会一直支持，在这祝贵司2017做的更好，生意兴隆！</p>
+                    </div>
+                    <div class="right">
+                        <span class="name">世耀</span>
+                        <span class="url"></span>
+                    </div>
+                    <hr class="c">
+                </li>
+             
+            </ul>
+            <a class="prev" href="javascript:void(0)"><i class="fa fa-angle-left"></i></a>
+            <a class="next" href="javascript:void(0)"><i class="fa fa-angle-right"></i></a>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    jQuery(".notice").slide({ 
+        mainCell:".evaluate-loop ul", 
+        effect:"leftLoop", 
+        vis:"auto", 
+        autoPlay:false, 
+        autoPage:true, 
+        trigger:"click" 
+    });
+</script>
+
+
+<div class="index-host">
+	<div class="container">
+		<div class="title-top">
+			<h2>热销主机套餐推荐</h2>
+			<h3>这里仅列出最受用户欢迎的四个主机套餐，您可以点击下面的按钮查看所有套餐</h3>
+			<div class="button">
+				<a class="btn" href="https://www.laoxuehost.com/hosting">查看所有虚拟主机</a>
+				<a class="btn btn-green" href="http://wpa.b.qq.com/cgi/wpa.php?ln=1&key=XzkzODA0ODQyN180NTkwMjdfNDAwMDAwMjQwNF8yXw" target="_blank">联系客服自定义套餐</a>
+				<div class="c"></div>
+			</div>
+		</div>
+		<div class="item item-1">
+			<div class="pricing-col">
+				<i class="fa fa-server"></i>
+				<h3>淘客1号<span style="font-size:14px;">(国内)</span></h3>
+				<p>1GB空间<br />10GB月流量<br />可建1个网站</p>
+				<div class="pricing">
+					<h4><strong><span>108元/年</span></strong></h4>
+				</div>
+				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=200&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
+			</div>
+		</div>
+		<div class="item item-2">
+			<div class="pricing-col">
+				<i class="fa fa-server"></i>
+				<h3>淘客2号<span style="font-size:14px;">(香港)</span></h3>
+				<p>2GB空间<br />30GB月流量<br />可建10个网站</p>
+				<div class="pricing">
+					<h4><strong><span>238元/年</span></strong></h4>
+				</div>
+				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=80&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
+			</div>
+		</div>
+		<div class="item item-3">
+			<div class="pricing-col">
+				<i class="fa fa-server"></i>
+				<h3>影视1号<span style="font-size:14px;">(国内)</span></h3>
+				<p>1GB空间<br />20GB月流量<br />可建1个网站</p>
+				<div class="pricing">
+					<h4><strong><span>108元/年</span></strong></h4>
+				</div>
+				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=218&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
+			</div>
+		</div>
+		<div class="item item-4">
+			<div class="pricing-col">
+				<i class="fa fa-server"></i>
+				<h3>影视2号<span style="font-size:14px;">(香港)</span></h3>
+				<p>2GB空间<br />50GB月流量<br />可建10个网站</p>
+				<div class="pricing">
+					<h4><strong><span>238元/年</span></strong></h4>
+				</div>
+				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=222&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
+			</div>
+		</div>
+		<div class="c"></div>
+		<br /><br />
+		<div class="item item-1">
+			<div class="pricing-col">
+				<i class="fa fa-server"></i>
+				<h3>郑州2号</h3>
+				<p>1GB空间<br />40GB月流量<br />可建10个网站</p>
+				<div class="pricing">
+					<h4><strong><span>158元/年</span></strong></h4>
+				</div>
+				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=204&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
+			</div>
+		</div>	<div class="item item-3">
+			<div class="pricing-col">
+				<i class="fa fa-server"></i>
+				<h3>美国1号</h3>
+				<p>300MB空间<br />15GB月流量<br />可建1个网站</p>
+				<div class="pricing">
+					<h4><strong><span>45元/年</span></strong></h4>
+				</div>
+				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=85&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
+			</div>
+		</div>
+		<div class="item item-4">
+			<div class="pricing-col">
+				<i class="fa fa-server"></i>
+				<h3>太阳3号</h3>
+				<p>2GB空间<br />200GB月流量<br />不限制建站数</p>
+				<div class="pricing">
+					<h4><strong><span>288元/年</span></strong></h4>
+				</div>
+				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=93&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
+			</div>
+		</div>
+		<div class="item item-2">
+			<div class="pricing-col">
+				<i class="fa fa-server"></i>
+				<h3>香港3号</h3>
+				<p>2GB空间<br />80GB月流量<br />不限制建站数</p>
+				<div class="pricing">
+					<h4><strong><span>288元/年</span></strong></h4>
+				</div>
+				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=97&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
+			</div>
+		</div>
+		<div class="c"></div>
+		
+	</div>
+</div>
+
+
+<div class="why-box">
+    <div class="container">
+        <h2>为什么选择我们？</h2>
+        <p>10年品质保证，10万站长的选择，市场份额持续增长
+		<br />高性价比，主机低至48元每年；免备案，购买可直接开通使用，高效快捷
+		<br />连续3年荣获主机点评网“十佳口碑主机商”，美国1号荣获“2012年度最佳虚拟主机”
+		</p>
+        <span>全球多地优质机房</span>
+        <span>免费网站搬家服务</span>
+        <span>免费程序安装服务</span>
+        <span>免费无限SSL证书</span>
+    </div> 
+</div>
+
+<div class="index-product">
+    
+    <div class="container">
+        
+        <div class="item item-1">
+            <h2 class="title">虚拟主机</h2>
+            <div class="icon-vhost"></div>
+            <p>简单易用的控制面板<br>快速无忧的网站搬家<br>诚信可靠的客户服务<br><strong>最低48元/年起</strong></p>
+            <div class="btn-explore">
+                <a href="https://www.laoxuehost.com/hosting">查看所有虚拟主机</a>
+            </div>
+        </div>
+        <div class="item item-2">
+            <h2 class="title">VPS云主机</h2>
+            <div class="icon-vps"></div>
+            <p>Xenserver全虚拟化技术<br>香港和洛杉矶顶级数据中心<br>线路针对大陆进行特别优化<br><strong>最低58元/月起</strong></p>
+            <div class="btn-explore">
+                <a href="https://www.laoxuehost.com/vps">查看所有VPS</a>
+            </div>
+        </div>
+        <div class="item item-3">
+            <h2 class="title">独立服务器</h2>
+            <div class="icon-server"></div>
+            <p>高速稳定的数据中心任您挑选<br>免费无限次数重装系统<br>7*24小时不间断机房现场服务<br><strong>最低100元/月起</strong></p>
+            <div class="btn-explore">
+                <a href="https://www.laoxuehost.com/servers">查看所有服务器</a>
+            </div>
+        </div>
+        <div class="c"></div>
+    </div>
+    <div class="c"></div>
+</div>
+
+<div class="promobox">
+    <div class="container">
+        <h3>
+            cPanel中文控制面板 + 大陆直连线路 + 免备案 + 高端服务器配置
+			<br />免费网站搬家 + 免费程序安装 + 免费无限SSL证书
+			<br />在线销售咨询 + 金牌售后服务
+        </h3>
+    </div>
+</div>
+
+<div class="domain-reg">
+    <div class="container">
+        <div class="input-box">
+            <form action="https://my.laoxuehost.com/cart.php/cart.php?a=add&domain=register" method="POST">
+                <h3>域名注册，从这里开始</h3>
+                <input type="text" name="sld" placeholder="输入想要查询的域名">
+                <a href="javascript:;" class="hz-btn"><div class="info"><span>￥60</span>.com</div><i class="fa fa-sort-down"></i></a>
+                <button type="submit">搜索<span>域名</span></button>
+                <input type="hidden" name="tld" id="tld" value=".com">
+                <ul class="tlds">
+                                    <li data-tld="com"><span>￥60</span>com</li>
+                                    <li data-tld="net"><span>￥60</span>net</li>
+                 
+                </ul>
+
+
+            </form>
+            
+        </div>
+    </div>
+</div>
+
+<div class="index-agent">
+	<div class="container">
+		<div class="dsc">
+			<p>想以更优惠的价格购买老薛主机产品？</p>
+			<p>马上加入老薛主机代理，和我们一起赚钱</p>
+		</div>
+		<div class="btn-explore">
+			<a href="http://www.laoxuehost.com/agent/" class="btn" target="_blank">成为代理</a>
+		</div>
+		<div class="c"></div>
+	</div>
+</div>
+
+<div class="typical">
+    <div class="container">
+        <h2>典型客户</h2>
+            <a href="http://www.youhuiquan.news/" target="_blank"><img src="static/picture/huochangliang-1.png"></a>
+            <a href="http://music4x.com/" target="_blank"><img src="static/picture/laoluologo.png"></a>
+            <a href="http://www.zeove.com/" target="_blank"><img src="static/picture/zeove.png"></a>
+            <a href="http://www.huaovo.cn/" target="_blank"><img src="static/picture/huaovo.png"></a>
+            <a href="http://www.co120.com/" target="_blank"><img src="static/picture/xiaofu.jpg"></a>
+            <a href="http://sciencesoft.cn/" target="_blank"><img src="static/picture/thumbnail.png"></a>
+            <a href="http://www.laow.wang/" target="_blank"><img src="static/picture/laow.png"></a>
+            <a href="https://tanghuoji.com/" target="_blank"><img src="static/picture/tanghuoji.png"></a>
+            <a href="https://www.qq3m.cn/" target="_blank"><img src="static/picture/logopic.png"></a>
+        </div>
+</div>
+
+<div class="footer">
+    <div class="container">
+        <div class="about">
+            <h3>老薛主机</h3>
+			<ul>
+            <li>
+                <a href="/" style="padding:0;"><img src="static/picture/logo2.png" alt="老薛主机" width="193" height="51" /></a>
+            </li>
+            <li><p>老薛主机，成立于2008月10月，专注于提供高性价比的海外空间托管服务和域名注册服务！</p>
+				
+			<img src="static/picture/laoxuehostauthlogo.png" border="0"></li>
+			</ul>
+        </div>
+        <div class="blog">
+            <h3>博客文章</h3>
+			
+			<ul>
+                        <li><a href="http://www.laoxuehost.com/2019shuang11/"><i class="fa fa-newspaper-o"></i>双11狂欢主机买一年送一年</a></li>
+                        <li><a href="http://www.laoxuehost.com/zhanqunfuwuqi/"><i class="fa fa-newspaper-o"></i>香港站群服务器上线，200多个IP更有利于SEO</a></li>
+                        <li><a href="http://www.laoxuehost.com/hkvpsaddbtcpanel/"><i class="fa fa-newspaper-o"></i>香港VPS新增预装宝塔面板功能，开箱即可使用</a></li>
+            			
+			</ul>
+        </div>
+        <div class="follow">
+            <h3>关注我们</h3>
+			<ul>
+            <li><img src="static/picture/weixinma.jpg" alt="二维码"></li>
+            <li>扫描二维码关注我们</li>
+			
+			</ul>
+        </div>
+        <div class="contact">
+            <h3>联系我们</h3>
+			<ul>
+            <li><i class="fa fa-map-marker"></i> 香港上环文咸东街97号永达商业大厦3楼</li>
+            <li><i class="fa fa-phone"></i> 4000002404（销售咨询热线）</li>
+            <li><i class="fa fa-tty"></i> +852-31779288（香港总机）</li>
+            <li><i class="fa fa-envelope-o"></i> <a href="mailto:sales@laoxuehost.com">sales@laoxuehost.com</a></li>
+            			<li>
+                <i class="fa fa-qq"></i> 企业QQ：<a href="http://wpa.b.qq.com/cgi/wpa.php?ln=1&amp;key=XzkzODA0ODQyN180NTkwMjdfNDAwMDAwMjQwNF8yXw" target="_blank"><img src="static/picture/a01.png" alt=""></a>
+            </li>
+			</ul>
+        </div>
+        <hr class="c">
+    
+        <div class="f-ico">
+            <a key ="5704d2efefbfb07456a0ab69" logo_size="124x47"  logo_type="realname"  href="http://www.anquan.org" >
+                <script src="static/js/aq_auth.js"></script>
+            </a>
+            <img src="static/picture/footer_ali.png"></a>
+            <img src="static/picture/footer_trust.png" border="0">
+            <a href="http://www.etuan.com/" target="_blank">
+                <img src="static/picture/footer_a1.png">
+            </a>
+        </div>
+
+    </div>
+</div>
+<div class="footer-b">
+    <div class="container">
+        <div class="l">
+            <a href="http://weibo.com/laoxuehost" target="_blank"><i class="fa fa-weibo"></i> 新浪</a>
+            <a href="http://t.qq.com/laoxue-host" target="_blank"><i class="fa fa-tencent-weibo"></i> 腾讯</a>
+            <a href="http://twitter.com/laoxuehost" target="_blank"><i class="fa fa-twitter"></i> Twitter</a>
+            <a href="http://www.laoxuehost.com/feed/"><i class="fa fa-rss"></i> RSS</a>
+        </div>
+        <div class="r">
+             © Copyright 2008 - 2019 铭佑科技(北京)有限公司 
+			 <div id="footer-page"><a href="/tos">服务协议</a>/<a href="/aup">使用限制</a>/<a href="/pp">隐私保护</a></div>
+        </div>
+        <hr class="c">
+    </div>
+</div>
+
+<div id="kefu">
+	<div id="kefutitle">QQ在线客服</div>
+	<div id="qqlist">
+		<!--<h3 class="tel">服务热线</h3>
+		<ul class="tel">
+			<li>
+				<p>4000002404</p>
+			</li>
+		</ul>
+	-->
+		<h3>QQ客服</h3>
+		<ul>
+			<li>
+				<a href="http://wpa.b.qq.com/cgi/wpa.php?ln=1&key=XzkzODA0ODQyN180NTkwMjdfNDAwMDAwMjQwNF8yXw" target="_blank">
+					<img border="0" src="static/picture/button_old_41.gif" alt="点击咨询" /> 售前客服
+				</a>
+			</li>
+			<li>
+				<a href="http://wpa.b.qq.com/cgi/wpa.php?ln=1&key=XzkzODA0ODQyN180NTkwMjdfNDAwMDAwMjQwNF8yXw" target="_blank">
+					<img border="0" src="static/picture/button_old_41.gif" alt="点击咨询" /> 售后服务
+				</a>
+			</li>
+		</ul>
+		<ul>
+			
+			<li style="height:auto;line-height:1.5;font-size:12px;">如果上面按钮无法点击，请通过【找服务】搜索账号4000002404
+</li>
+		</ul>
+		<ul>
+			<li>
+				<a href="http://wpa.qq.com/msgrd?v=3&amp;uin=2851298888&amp;site=qq&amp;menu=yes" target="_blank">
+					<img border="0" src="static/picture/92c1df9bd8f447b186969f14f3f9794a.gif" alt="点击咨询" /> 代理加盟
+				</a>
+			</li>
+            <li>
+				<a href="http://wpa.qq.com/msgrd?v=3&amp;uin=2851298881&amp;site=qq&amp;menu=yes" target="_blank">
+					<img border="0" src="static/picture/2e6f46e939194e72ac8bced9350761f3.gif" alt="点击咨询" /> 商务合作
+				</a>
+			</li>
+			<li>
+				<a href="http://wpa.qq.com/msgrd?v=3&amp;uin=2851298881&amp;site=qq&amp;menu=yes" target="_blank">
+					<img border="0" src="static/picture/2e6f46e939194e72ac8bced9350761f3.gif" alt="点击咨询" /> 投诉建议
+				</a>
+			</li>
+		</ul>
+		
+		<div id="gongdanlink"><a href="https://my.laoxuehost.com/submitticket.php" target="_blank"><i class="fa fa-comments"></i>提交工单</a></div>
+		<div id="helplink"><a href="http://help.laoxuehost.com/" target="_blank"><i class="fa fa-question-circle"></i>帮助中心</a></div>
+	</div>
+</div>
+<script type="text/javascript">
+	$(document).ready(function(){
+		var elm_kefu = $('#kefu');
+		var elm_title = $('#kefutitle');
+		var is_open = false;
+		elm_title.click(function(){
+			if(is_open) {
+				elm_title.css('background-position', '0px');
+				elm_kefu.animate({right:'-152px',height:'160px'}, 500);
+				is_open = false;
+			} else {
+				elm_title.css('background-position', '-40px');
+				elm_kefu.animate({right:'10px',height:'373px'}, 500);
+				is_open = true;
+			}
+		});
+	});
+</script>
+
+<script type='text/javascript' src='static/js/wp-embed.min.js'></script>
 </body>
 </html>
+<!-- Dynamic page generated in 2.151 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2019-11-11 15:04:39 -->
+
+<!-- Compression = gzip -->

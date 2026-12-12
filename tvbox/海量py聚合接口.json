@@ -3407,7 +3407,7 @@
     },
     {
       "key": "push_agent",
-      "name": "UC盘",
+      "name": "💝分享Uc盘",
       "type": 3,
       "api": "https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py",
       "searchable": 1,
@@ -4832,6 +4832,24 @@
       "name": "👖PY",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/e1aeef83.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "💝分享师兄",
+      "name": "大师兄",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "pikpak",
+      "name": "💝分享Pi盘",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/PikPak分享-v1.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
