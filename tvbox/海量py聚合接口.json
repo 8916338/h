@@ -1591,7 +1591,7 @@
       "key": "山木",
       "name": "山木",
       "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/sm.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2363,9 +2363,9 @@
     },
     {
       "key": "py_aigua",
-      "name": "爱瓜TV[py]",
+      "name": "💝分享矮瓜",
       "type": 3,
-      "api": "https://clun.top/py/aigua.py",
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/aigua.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3407,7 +3407,7 @@
     },
     {
       "key": "push_agent",
-      "name": "💝分享Uc盘",
+      "name": "UC盘",
       "type": 3,
       "api": "https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py",
       "searchable": 1,
@@ -4850,6 +4850,15 @@
       "name": "💝分享Pi盘",
       "type": 3,
       "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/PikPak分享-v1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "裤佬全家桶",
+      "name": "裤佬全家桶",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/Li-Deng-Hui/ComponentProject/blob/master/py/裤佬全家桶.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

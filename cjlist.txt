@@ -343,6 +343,8 @@ CNTV低分辨|CNTV低分辨|type: 1|api: https://zhangqun1818.serv00.net/cctv.ph
 母鸡资源|母鸡资源|type: 1|api: https://mujiziyuan00.com/api.php/provide/vod/?ac=list
 吉吉资源|吉吉资源|type: 0|api: https://caiji.jjzyapi.com/api.php/provide/vod/at/xml/
 金鹰点播|金鹰点播|type: 1|api: https://jinyingzy.com/api.php/provide/vod/?ac=list
+乡村电视|乡村电视|type: 1|api: https://9c74296dd85649b3a03c0d438b3b0374.sg2.agentos-app.run/api.php/provide/vod/
+极风采集|极风采集|type: 1|api: https://2229527.xyz/caiji/wsy/wsy.php
 小绵阳采集|影视 | 小绵阳|type: 1|api: https://vs.okcdn100.top/api.php/provide/vod
 天翼影视|天翼｜影视|type: 1|api: http://7.qqqtv.top/api.php/provide/vod/
 豆瓣采集资源|豆瓣 | 采集|type: 1|api: https://caiji.dbzy.tv/api.php/provide/vod/from/dbm3u8/at/josn/
