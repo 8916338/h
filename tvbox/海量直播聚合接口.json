@@ -254,7 +254,7 @@
     },
     {
       "name": "tv",
-      "url": "https://a.nxog.top/m/tv/没了?ou=4bd",
+      "url": "https://a.nxog.top/m/tv/没了?ou=4be",
       "ua": "",
       "source": "a_nxog_top_m"
     },
@@ -1117,38 +1117,20 @@
       "source": "分享"
     },
     {
-      "name": "💝分享者直播+",
-      "url": "https://xoxo.cn.mt/Lonely.m3u",
+      "name": "💝分享者直播2",
+      "url": "http://45.192.97.170:5211/801210",
       "ua": "",
       "source": "分享"
     },
     {
-      "name": "💕分享者直播3",
-      "url": "http://lisha521.dynv6.net.fh4u.org/tv.txt",
+      "name": "💝分享者直播3",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png",
       "ua": "",
       "source": "分享"
     },
     {
       "name": "💕分享者直播4",
-      "url": "http://lisha521.dynv6.net.fh4u.org/iptv.txt",
-      "ua": "okhttp/3.15,AptvPlayer/1.4.0",
-      "source": "分享"
-    },
-    {
-      "name": "💕分享者直播5",
-      "url": "http://lisha521.dynv6.net.fh4u.org/hlj.txt",
-      "ua": "okhttp/3.15",
-      "source": "分享"
-    },
-    {
-      "name": "💕分享者直播7",
-      "url": "http://lisha521.dynv6.net.fh4u.org/live.txt",
-      "ua": "okhttp/3.15",
-      "source": "分享"
-    },
-    {
-      "name": "💕分享者直播8",
-      "url": "http://127.0.0.1:10079/c/3600/null/http://lisha521.dynv6.net.fh4u.org/live1.txt",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/lib/iptv.m3u",
       "ua": "okhttp/3.15",
       "source": "分享"
     },
@@ -1537,15 +1519,15 @@
       "source": "接口013"
     },
     {
-      "name": "📺EasyTV ┃ 熵侦卫视",
-      "url": "https://easyzz.dpdns.org/api/tv.png",
-      "ua": "",
-      "source": "接口013"
-    },
-    {
       "name": "🌐Guovin ┃ 全网聚合",
       "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
       "ua": "okhttp/3.15",
+      "source": "接口013"
+    },
+    {
+      "name": "📺EasyTV ┃ 熵侦卫视",
+      "url": "https://easyzz.dpdns.org/api/tv.png",
+      "ua": "",
       "source": "接口013"
     },
     {
@@ -1976,7 +1958,7 @@
     },
     {
       "name": "tv1线",
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4bd",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4be",
       "ua": "",
       "source": "欧歌1"
     },
@@ -2150,13 +2132,13 @@
     },
     {
       "name": "欧歌tkh",
-      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4bd",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4be",
       "ua": "",
       "source": "讴歌tkh"
     },
     {
       "name": "欧歌dd2",
-      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4bd",
+      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4be",
       "ua": "",
       "source": "讴歌家庭线路"
     },
