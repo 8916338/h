@@ -1,5 +1,5 @@
 {
-  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1210.jar;md5;1A5B8FD8A37565E05314F2191DF7FD9C",
+  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1214.jar;md5;D557B21A9EBFC081D85900D7848A601D",
   "logo": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/W/ICONSGIF.gif",
   "wallpaper": "https://pic.850930.xyz/",
   "lives": [
@@ -1091,6 +1091,15 @@
       "api": "csp_KafLiveAmns",
       "searchable": 0,
       "quickSearch": 0,
+      "changeable": 1
+    },
+    {
+      "key": "csp_BiliYsAmns",
+      "name": "雷蒙影视 | 🎉影视(SP)",
+      "type": 3,
+      "api": "csp_BiliYsAmns",
+      "searchable": 1,
+      "quickSearch": 1,
       "changeable": 1
     },
     {
