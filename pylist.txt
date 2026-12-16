@@ -32,7 +32,6 @@ py_wbbb|歪比巴卜[py]|type: 3|api: https://clun.top/py/wbbb.py
 py_kkys|可可追剧[py]|type: 3|api: https://clun.top/py/kkys.py
 py_bubuzhuiju|布布追剧[py]|type: 3|api: https://clun.top/py/bubuzhuiju.py
 py_dsystv|袋鼠影视[py]|type: 3|api: https://clun.top/py/dsystv.py
-py_ysttv|影视天堂[py]|type: 3|api: https://clun.top/py/ysttv.py
 py_xlys|雪落影视[py]|type: 3|api: https://clun.top/py/xlys.py
 py_shanzha|山楂影视[py]|type: 3|api: https://clun.top/py/shanzha.py
 py_qiyoudy|奇优影视[py]|type: 3|api: https://clun.top/py/qiyoudy.py
@@ -471,6 +470,7 @@ py_好帅|雷蒙影视 | 🧿好帅(PY)|type: 3|api: https://raw.githubuserconte
 py_甜圈|雷蒙影视 | 🧿甜圈(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/甜圈短剧.py
 py_嗷呜|雷蒙影视 | 🧿嗷呜(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/嗷呜动漫.py
 py_柠檬|雷蒙影视 | 🧿柠檬(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/LIVES.py
+py_ysttv|影视天堂[py]|type: 3|api: https://clun.top/py/ysttv.py
 💝分享师兄|大师兄|type: 3|api: https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py
 pikpak|💝分享Pi盘|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/PikPak分享-v1.py
 12|👖磁力|type: 3|api: https://jsnz.pages.dev/f/baad9656.py
