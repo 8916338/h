@@ -4,123 +4,119 @@
    "key": "精品资源站",
    "name": "精品 | 采集",
    "type": 1,
-   "api": "https://www.jingpinx.com/api.php/provide/vod/",
-   "ext": "proxy"
+   "api": "https://www.jingpinx.com/api.php/provide/vod/"
   },
   {
    "key": "souav",
    "name": "souav | 采集",
    "type": 1,
    "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
-   "playUrl": "https://jiexi.souavzyw.top/m3u8/?url=",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
+   "playUrl": "https://jiexi.souavzyw.top/m3u8/?url="
   },
   {
    "key": "py_porn",
    "name": "肉视频[py]",
    "type": 3,
    "api": "./js/ss/porn.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_huangguo",
    "name": "黄果短剧[py]",
    "type": 3,
    "api": "./js/ss/huangguo.py",
-   "ext": ""
-  },
-  {
-   "key": "py_huangguo2",
-   "name": "黄果剧场[py]",
-   "type": 3,
-   "api": "./js/ss/黄果剧场.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_huangdou",
    "name": "黄豆短剧[py]",
    "type": 3,
    "api": "./js/ss/huangdou.py",
-   "ext": ""
+   "ext": {}
+  },
+  {
+   "key": "py_ysttv",
+   "name": "成人短剧[py]",
+   "type": 3,
+   "api": "./py/ysttv.py",
+   "ext": {}
   },
   {
    "key": "py_lsys111",
    "name": "恋丝影视[py]",
    "type": 3,
    "api": "./js/ss/lsys111.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_rolizxwnoble",
    "name": "乱伦仓库[py]",
    "type": 3,
    "api": "./js/ss/rolizxwnoble.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_shaofu36",
    "name": "少妇喝了[py]",
    "type": 3,
    "api": "./js/ss/shaofu36.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_xx01",
    "name": "猎奇影视[py]",
    "type": 3,
    "api": "./js/ss/xx01.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_ybhz51",
    "name": "玉蚌含珠[py]",
    "type": 3,
    "api": "./js/ss/ybhz51.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_花都",
    "name": "花都影院[py]",
    "type": 3,
    "api": "./js/ss/花都影院.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_redtube",
    "name": "RedTube[py]",
    "type": 3,
    "api": "./js/ss/redtube.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_Youavhub",
    "name": "Youavhub[py]",
    "type": 3,
    "api": "./js/ss/youav.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_owoav",
    "name": "owoav[py]",
    "type": 3,
    "api": "./js/ss/owoav.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_91porn",
    "name": "91porn[py]",
    "type": 3,
    "api": "./js/ss/91porn.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_Youavhub",
    "name": "Youavhub[py]",
    "type": 3,
    "api": "./js/ss/youav.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "py_xigua",
@@ -136,33 +132,26 @@
    "name": "51短剧[py]",
    "type": 3,
    "api": "./js/ss/51短剧.py",
-   "ext": ""
+   "ext": {}
   },
   {
    "key": "xp天堂",
    "name": "XP天堂[js]",
    "type": 3,
-   "filterable": 0,
-   "changeable": 0,
    "api": "./js/ss/xp天堂.js"
   },
   {
    "key": "女优色库",
    "name": "女优色库[py]",
    "type": 3,
-   "filterable": 0,
-   "changeable": 0,
-   "api": "./js/ss/女优色库.py"
+   "api": "./js/ss/女优色库.py",
+   "ext": {}
   },
   {
    "key": "Jable",
    "name": "Jable[js]",
    "jar": "./jar/gm.jar",
    "type": 3,
-   "quickSearch": 1,
-   "searchable": 1,
-   "changeable": 0,
-   "filterable": 1,
    "timeout": 60,
    "style": {
     "type": "rect",
@@ -207,10 +196,6 @@
    "name": "123AV[js]",
    "jar": "./jar/gm.jar",
    "type": 3,
-   "quickSearch": 1,
-   "searchable": 1,
-   "changeable": 0,
-   "filterable": 1,
    "timeout": 60,
    "style": {
     "type": "rect",
@@ -255,10 +240,6 @@ v.m3u8"
    "name": "MissAV[js]",
    "jar": "./jar/gm.jar",
    "type": 3,
-   "quickSearch": 1,
-   "searchable": 1,
-   "changeable": 0,
-   "filterable": 1,
    "timeout": 60,
    "style": {
     "type": "rect",
