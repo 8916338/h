@@ -161,14 +161,6 @@
       "ext": ""
     },
     {
-      "key": "ppg",
-      "name": "皮皮狗┃App",
-      "type": 3,
-      "jar": "https://raw.githubusercontent.com/redscarful/xpg/refs/heads/main/pipigou.jar",
-      "api": "csp_Pipigou",
-      "ext": ""
-    },
-    {
       "key": "干饭",
       "name": "干饭┃APP",
       "type": 3,
