@@ -4862,6 +4862,24 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "py_Egg",
+      "name": "蛋蛋[py]",
+      "type": 3,
+      "api": "https://clun.top/py/ddmf.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "网盘搜索",
+      "name": "网盘搜索",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/网盘搜索.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "parses": [

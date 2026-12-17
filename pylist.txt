@@ -26,16 +26,15 @@ py_huavod|华视[py]|type: 3|api: https://clun.top/py/huavod.py
 py_Asyouwish|如意[py]|type: 3|api: https://clun.top/py/ruyishipin.py
 py_8kvod|酷客[py]|type: 3|api: https://clun.top/py/8kvod.py
 py_pufferfish|河豚[py]|type: 3|api: https://clun.top/py/pufferfish.py
+py_Egg|蛋蛋[py]|type: 3|api: https://clun.top/py/ddmf.py
 py_ppnix|PPnix[py]|type: 3|api: https://clun.top/py/ppnix.py
 py_libvio|LIBVIO[py]|type: 3|api: https://clun.top/py/libvio.py
 py_wbbb|歪比巴卜[py]|type: 3|api: https://clun.top/py/wbbb.py
 py_kkys|可可追剧[py]|type: 3|api: https://clun.top/py/kkys.py
 py_bubuzhuiju|布布追剧[py]|type: 3|api: https://clun.top/py/bubuzhuiju.py
 py_dsystv|袋鼠影视[py]|type: 3|api: https://clun.top/py/dsystv.py
-py_xlys|雪落影视[py]|type: 3|api: https://clun.top/py/xlys.py
 py_shanzha|山楂影视[py]|type: 3|api: https://clun.top/py/shanzha.py
 py_qiyoudy|奇优影视[py]|type: 3|api: https://clun.top/py/qiyoudy.py
-py_dantatv|蛋挞影视[py]|type: 3|api: https://clun.top/py/dantatv.py
 py_yangguang|阳光影视[py]|type: 3|api: https://clun.top/py/yangguang.py
 py_saohuo|骚火影视[py]|type: 3|api: https://clun.top/py/saohuo.py
 py_duoduo|多多影视[py]|type: 3|api: https://clun.top/py/duoduo.py
@@ -384,6 +383,7 @@ APP电影|APP电影|type: 3|api: https://jsnz.pages.dev/f/77cec76a.py
 PY电影|PY电影|type: 3|api: https://jsnz.pages.dev/f/e1aeef83.py
 网飞猫|网飞猫|type: 3|api: https://fastly.jsdelivr.net/gh/dql521/TVBox@main/py/Ncat.py
 裤佬全家桶|裤佬全家桶|type: 3|api: https://gh-proxy.org/https://github.com/Li-Deng-Hui/ComponentProject/blob/master/py/裤佬全家桶.py
+网盘搜索|网盘搜索|type: 3|api: https://raw.githubusercontent.com/zheng197600/tvbox/main/js/网盘搜索.py
 咸鱼影视|咸鱼影视|type: 3|api: https://raw.githubusercontent.com/zheng197600/tvbox/main/js/咸鱼影视.py
 酷我音乐|酷我丨音乐|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/酷我音乐.py
 爱看剧|爱看丨视频|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/爱看剧.py
@@ -470,6 +470,8 @@ py_好帅|雷蒙影视 | 🧿好帅(PY)|type: 3|api: https://raw.githubuserconte
 py_甜圈|雷蒙影视 | 🧿甜圈(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/甜圈短剧.py
 py_嗷呜|雷蒙影视 | 🧿嗷呜(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/嗷呜动漫.py
 py_柠檬|雷蒙影视 | 🧿柠檬(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/LIVES.py
+py_xlys|雪落影视[py]|type: 3|api: https://clun.top/py/xlys.py
+py_dantatv|蛋挞影视[py]|type: 3|api: https://clun.top/py/dantatv.py
 py_ysttv|影视天堂[py]|type: 3|api: https://clun.top/py/ysttv.py
 💝分享师兄|大师兄|type: 3|api: https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py
 pikpak|💝分享Pi盘|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/PikPak分享-v1.py
