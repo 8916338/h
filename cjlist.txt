@@ -358,7 +358,6 @@ CNTV低分辨|CNTV低分辨|type: 1|api: https://zhangqun1818.serv00.net/cctv.ph
 天翼影视|天翼｜影视|type: 1|api: http://7.qqqtv.top/api.php/provide/vod/
 豆瓣采集资源|豆瓣 | 采集|type: 1|api: https://caiji.dbzy.tv/api.php/provide/vod/from/dbm3u8/at/josn/
 ds05|🍀都司资源|type: 0|api: http://y.ds05.cn/zyapi.php
-feifanapi|🍀非凡API|type: 1|api: https://api.ffzyapi.com/api.php/provide/vod
 feifancj2|🍀非凡采集HTTPS|type: 1|api: https://cj.ffzyapi.com/api.php/provide/vod
 hongniu3|🍀红牛资源3|type: 1|api: https://www.hongniuzy3.com/api.php/provide/vod
 3|👖体育|type: 1|api: https://jsnzkpg.de5.net/t4.json
@@ -374,6 +373,7 @@ vod_无线|雷蒙影视 | ️🚀无线|type: 1|api: https://api.wuxianzy.net/ap
 vod_魔爪|雷蒙影视 | ️🚀魔爪|type: 1|api: https://mozhuazy.com/api.php/provide/vod/
 vod_蜂巢|雷蒙影视 | ️🚀蜂巢|type: 1|api: https://api.fczy888.me/api.php/provide/vod
 鸟叔采集6|6号采集【影片中插播的广告都有诈骗嫌疑,不要相信】|type: 1|api: https://www.feisuzyapi.com/api.php/provide/vod/
+feifanapi|🍀非凡API|type: 1|api: https://api.ffzyapi.com/api.php/provide/vod
 豆瓣|豆瓣 | 采集|type: 1|api: https://caiji.dbzy5.com/api.php/provide/vod/
 百度资源|百度资源|type: 1|api: https://api.apibdzy.com/api.php/provide/vod
 光速资源2|光速资源2|type: 1|api: https://api.guangsuapi.com/api.php/provide/vod/

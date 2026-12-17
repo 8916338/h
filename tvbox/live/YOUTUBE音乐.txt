@@ -1,41 +1,41 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="YOUTUBE音乐",YOUTUBE音乐
-js=https://clonglii.serv00.net/youtube06.js?t=1797468066000
+js=https://clonglii.serv00.net/youtube06.js?t=1797547080000
 Decoder=3
 
 RELEASED,#genre#
 
-js=https://clonglii.serv00.net/youtube06.js?t=1797468066000
+js=https://clonglii.serv00.net/youtube06.js?t=1797547080000
 Decoder=3
 
 New Releases On Vevo,#genre#
 
-js=https://clonglii.serv00.net/youtube06.js?t=1797468067000
+js=https://clonglii.serv00.net/youtube06.js?t=1797547080000
 Decoder=3
 
 The Hit List,#genre#
 
-js=https://clonglii.serv00.net/youtube06.js?t=1797468067000
+js=https://clonglii.serv00.net/youtube06.js?t=1797547080000
 Decoder=3
 
 Pop Certified,#genre#
 
-js=https://clonglii.serv00.net/youtube06.js?t=1797468068000
+js=https://clonglii.serv00.net/youtube06.js?t=1797547080000
 Decoder=3
 
 Highline R&amp;B,#genre#
 
-js=https://clonglii.serv00.net/youtube06.js?t=1797468069000
+js=https://clonglii.serv00.net/youtube06.js?t=1797547080000
 Decoder=3
 
 The Short List,#genre#
 
-js=https://clonglii.serv00.net/youtube06.js?t=1797468069000
+js=https://clonglii.serv00.net/youtube06.js?t=1797547080000
 Decoder=3
 
 Pop Before It Breaks,#genre#
 
-js=https://clonglii.serv00.net/youtube06.js?t=1797468070000
+js=https://clonglii.serv00.net/youtube06.js?t=1797547081000
 Decoder=3
 
 Endless R&amp;B Throwbacks,#genre#
