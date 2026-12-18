@@ -51,7 +51,7 @@
         ],
         "url_key": "csp_wogg1",
         "threadinfo": {
-          "chunksize": 216,
+          "chunksize": 222,
           "threads": 16
         }
       }
@@ -70,7 +70,7 @@
         ],
         "url_key": "http://xn--dd2-mf3g9f.v.nxog.top/m/woog2",
         "threadinfo": {
-          "chunksize": 212,
+          "chunksize": 252,
           "threads": 16
         }
       }
@@ -366,7 +366,7 @@
     {
       "name": "欧歌dd2",
       "type": 0,
-      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c2",
+      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c3",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10

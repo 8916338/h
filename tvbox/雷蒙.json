@@ -1,5 +1,5 @@
 {
-  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1217.jar;md5;1F6F15511704442A1318962442D221B6",
+  "spider": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1218.jar;md5;90AF6FEE5358C05C8DA784584BD7389C",
   "logo": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/W/ICONSGIF.gif",
   "wallpaper": "https://pic.850930.xyz/",
   "lives": [
@@ -11,10 +11,9 @@
       "logo": "https://cors.isteed.cc/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/W/ICON1.png"
     },
     {
-      "name": "综合直播",
+      "name": "电视",
       "type": 0,
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang)",
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "playerType": 2
     },
     {
@@ -24,60 +23,11 @@
       "playerType": 2
     },
     {
-      "name": "雷蒙影视电视直播",
+      "name": "综合直播",
       "type": 0,
-      "url": "https://cors.isteed.cc/https://raw.githubusercontent.com/n3rddd/CTVLive/main/live.txt",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "雷蒙影视轻量直播",
-      "type": 0,
-      "url": "https://cors.isteed.cc/https://raw.githubusercontent.com/n3rddd/CTVLive/main/litelive.m3u",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "WEB直播",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/LIVE/web.txt",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "搜集",
-      "type": 0,
-      "url": "https://tv.iill.top/m3u/Gather",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "MyTV",
-      "type": 0,
-      "url": "https://tv.iill.top/m3u/MyTV",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "主播",
-      "type": 0,
-      "url": "https://tv.iill.top/m3u/Live",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "港台直播",
-      "type": 0,
-      "url": "http://aktv.top/live.m3u",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
+      "playerType": 2,
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "ua": "bingcha/1.1 (mianfeifenxiang) "
     },
     {
       "name": "YOUTUBE直播",
@@ -172,15 +122,6 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/js/豆瓣[官].js"
-    },
-    {
-      "key": "csp_YGPGuard",
-      "name": "雷蒙影视 | 🎞预告片(SP)",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
     },
     {
       "key": "csp_MusicGuard",
@@ -337,6 +278,15 @@
         "ratio": 1.597
       },
       "ext": {}
+    },
+    {
+      "key": "csp_AiDjGuard",
+      "name": "雷蒙影视 | ❤️短剧(SP)",
+      "type": 3,
+      "api": "csp_AiDjGuard",
+      "quickSearch": 0,
+      "searchable": 1,
+      "changeable": 0
     },
     {
       "key": "csp_MaiDuiDuiGuard",
@@ -504,21 +454,6 @@
       "changeable": 1
     },
     {
-      "key": "csp_AiDjGuard",
-      "name": "雷蒙影视 | ❤️短剧(SP)",
-      "type": 3,
-      "api": "csp_AiDjGuard",
-      "ext": {
-        "type": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/video",
-        "name": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/短剧",
-        "danMu": false
-      },
-      "indexs": 0,
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 0
-    },
-    {
       "key": "csp_SixVGuard",
       "name": "雷蒙影视 | 🧲6V电影网(SP)",
       "type": 3,
@@ -559,6 +494,18 @@
       "filterable": 1
     },
     {
+      "key": "csp_K9580Guard",
+      "name": "雷蒙影视 | ⚽九五(SP)",
+      "type": 3,
+      "api": "csp_K9580Guard",
+      "timeout": 10,
+      "searchable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      }
+    },
+    {
       "key": "csp_YHDM",
       "name": "雷蒙影视 | 🐾樱花动漫(SP)",
       "api": "csp_YHDM",
@@ -576,18 +523,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "csp_KanqiuGuard",
-      "name": "雷蒙影视 | ⚽88看球(SP)",
-      "type": 3,
-      "api": "csp_KanqiuGuard",
-      "timeout": 10,
-      "searchable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      }
     },
     {
       "key": "csp_DoubaoGuard",
@@ -1318,6 +1253,17 @@
       }
     },
     {
+      "key": "csp_Mhdy",
+      "name": "雷蒙影视 | 🎬猎手(SP)",
+      "type": 3,
+      "api": "csp_Mhdy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 20,
+      "ext": ""
+    },
+    {
       "key": "csp_Mahua",
       "name": "雷蒙影视 | 🍡麻花(SP)",
       "type": 3,
@@ -1412,6 +1358,24 @@
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       }
+    },
+    {
+      "key": "csp_AiZj",
+      "name": "雷蒙影视 | 📺爱追剧(SP)",
+      "type": 3,
+      "api": "csp_AiZj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "csp_NiuFan",
+      "name": "雷蒙影视 | 🐂牛番(SP)",
+      "type": 3,
+      "api": "csp_NiuFan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "csp_XiFanAcg",
