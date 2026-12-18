@@ -254,7 +254,7 @@
     },
     {
       "name": "tv",
-      "url": "https://a.nxog.top/m/tv/没了?ou=4c2",
+      "url": "https://a.nxog.top/m/tv/没了?ou=4c3",
       "ua": "",
       "source": "a_nxog_top_m"
     },
@@ -823,6 +823,12 @@
       "source": "qist_ugigc_dpdns_org"
     },
     {
+      "name": "Supprise0901",
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "ua": "",
+      "source": "qist_wyfc_qzz_io"
+    },
+    {
       "name": "Kimentanm2线",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
@@ -1035,12 +1041,6 @@
     {
       "name": "EPG直播",
       "url": "http://gh-proxy.org/https://raw.githubusercontent.com/Wirili/IPTV/main/live.txt",
-      "ua": "",
-      "source": "东篱"
-    },
-    {
-      "name": "电视直播1线",
-      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ua": "",
       "source": "东篱"
     },
@@ -1483,7 +1483,7 @@
       "source": "接口009"
     },
     {
-      "name": "电视直播2线",
+      "name": "电视直播1线",
       "url": "https://raw.githubusercontent.com/Tinker-TTW/TVBOX/main/live/JY_live.txt",
       "ua": "",
       "source": "接口010"
@@ -1934,7 +1934,7 @@
     },
     {
       "name": "tv1线",
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4c2",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4c3",
       "ua": "",
       "source": "欧歌1"
     },
@@ -2060,7 +2060,7 @@
     },
     {
       "name": "👖裤佬虎牙直播",
-      "url": "https://hyhy.445569.xyz/live.m3u",
+      "url": "https://hhhy.445569.xyz/live.m3u",
       "ua": "",
       "source": "裤佬线路"
     },
@@ -2101,20 +2101,20 @@
       "source": "裤佬线路"
     },
     {
-      "name": "🍿咪咕TV直播",
-      "url": "http://8.137.121.66:20241",
+      "name": "🍿华视界APP抓包",
+      "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
       "ua": "",
       "source": "裤佬线路"
     },
     {
       "name": "欧歌tkh",
-      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4c2",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4c3",
       "ua": "",
       "source": "讴歌tkh"
     },
     {
       "name": "欧歌dd2",
-      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c2",
+      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c3",
       "ua": "",
       "source": "讴歌家庭线路"
     },
@@ -2127,30 +2127,6 @@
     {
       "name": "雷蒙影视宣传片",
       "url": "https://cors.isteed.cc/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/LIVE/ctvpv.txt",
-      "ua": "okhttp/3.15",
-      "source": "雷蒙"
-    },
-    {
-      "name": "雷蒙影视电视直播",
-      "url": "https://cors.isteed.cc/https://raw.githubusercontent.com/n3rddd/CTVLive/main/live.txt",
-      "ua": "okhttp/3.15",
-      "source": "雷蒙"
-    },
-    {
-      "name": "雷蒙影视轻量直播",
-      "url": "https://cors.isteed.cc/https://raw.githubusercontent.com/n3rddd/CTVLive/main/litelive.m3u",
-      "ua": "okhttp/3.15",
-      "source": "雷蒙"
-    },
-    {
-      "name": "WEB直播",
-      "url": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/LIVE/web.txt",
-      "ua": "okhttp/3.15",
-      "source": "雷蒙"
-    },
-    {
-      "name": "港台直播",
-      "url": "http://aktv.top/live.m3u",
       "ua": "okhttp/3.15",
       "source": "雷蒙"
     },
