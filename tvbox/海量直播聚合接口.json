@@ -14,7 +14,7 @@
     },
     {
       "name": "港澳台",
-      "url": "http://rihou.cc:567/gggg.nzk",
+      "url": "http://62.210.89.250:24696/?list=txt",
       "ua": "",
       "source": "47_120_41_246_8025"
     },
@@ -35,6 +35,12 @@
       "url": "https://zb.7778.uk/starlink.m3u",
       "ua": "",
       "source": "47_96_82_41"
+    },
+    {
+      "name": "港澳台1线",
+      "url": "http://rihou.cc:567/gggg.nzk",
+      "ua": "",
+      "source": "700sjro44343_vicp_fun"
     },
     {
       "name": "榴芒电视",
@@ -254,7 +260,7 @@
     },
     {
       "name": "tv",
-      "url": "https://a.nxog.top/m/tv/没了?ou=4c3",
+      "url": "https://a.nxog.top/m/tv/没了?ou=4c4",
       "ua": "",
       "source": "a_nxog_top_m"
     },
@@ -333,7 +339,7 @@
     {
       "name": "歌手直播",
       "url": "https://mgtv.ottiptv.cc/mglist.m3u",
-      "ua": "okhttp/3.15",
+      "ua": "",
       "source": "clun"
     },
     {
@@ -823,7 +829,7 @@
       "source": "qist_ugigc_dpdns_org"
     },
     {
-      "name": "Supprise0901",
+      "name": "Supprise",
       "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ua": "",
       "source": "qist_wyfc_qzz_io"
@@ -1934,7 +1940,7 @@
     },
     {
       "name": "tv1线",
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4c3",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4c4",
       "ua": "",
       "source": "欧歌1"
     },
@@ -2108,13 +2114,13 @@
     },
     {
       "name": "欧歌tkh",
-      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4c3",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4c4",
       "ua": "",
       "source": "讴歌tkh"
     },
     {
       "name": "欧歌dd2",
-      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c3",
+      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c4",
       "ua": "",
       "source": "讴歌家庭线路"
     },
