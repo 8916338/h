@@ -1,11 +1,11 @@
 {
   "logo": "https://ncstatic-file.clewm.net/rsrc/2025/0930/20/945a6372224243d3f3d63cb309c0b7b1.png",
-  "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1219/19/1be7134180994d5799e46eb5550a0af6.JPG;md5;c91704166a33ce795546f427679a7b3e",
+  "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "sites": [
     {
       "key": "豆瓣2",
-      "name": "📢万事顺意、喜气洋洋、阖家幸福、岁岁平安！",
+      "name": "📢仅限测试用，请勿演示贩卖购买，谨防上当受骗！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -51,7 +51,7 @@
         ],
         "url_key": "csp_wogg1",
         "threadinfo": {
-          "chunksize": 256,
+          "chunksize": 269,
           "threads": 16
         }
       }
@@ -70,7 +70,7 @@
         ],
         "url_key": "http://tv.nxog.top/m/woog2",
         "threadinfo": {
-          "chunksize": 279,
+          "chunksize": 284,
           "threads": 16
         }
       }
@@ -366,7 +366,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4c4",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4c5",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
