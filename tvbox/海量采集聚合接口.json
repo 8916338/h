@@ -509,7 +509,7 @@
     },
     {
       "key": "索尼",
-      "name": "影视 • 索尼[直连]",
+      "name": "影视 | 索尼[直连]",
       "type": 0,
       "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
@@ -2156,9 +2156,9 @@
     },
     {
       "key": "U酷资源",
-      "name": "U酷资源┃刺桐",
-      "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "name": "U酷资源",
+      "type": 0,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2867,9 +2867,9 @@
     },
     {
       "key": "暴風",
-      "name": "暴風",
+      "name": "影视 • 暴風[直连]",
       "type": 1,
-      "api": "http://127.0.0.1:10079/p/0/proxy/https://bfzyapi.com/api.php/provide/vod?",
+      "api": "https://apibfzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2905,7 +2905,7 @@
       "key": "率率",
       "name": "影视 • 率率[直连]",
       "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

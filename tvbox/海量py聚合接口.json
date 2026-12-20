@@ -4937,6 +4937,33 @@
     },
     {
       "key": "26",
+      "name": "👖课堂",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/f7921d29.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "sz4k",
+      "name": "💝分享山楂",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/山楂.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "gg4k",
+      "name": "💝分享咕咕",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/咕噜噜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "27",
       "name": "👖广东",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/06370ddf.py",

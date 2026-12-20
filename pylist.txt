@@ -41,7 +41,6 @@ py_yangguang|阳光影视[py]|type: 3|api: https://clun.top/py/yangguang.py
 py_saohuo|骚火影视[py]|type: 3|api: https://clun.top/py/saohuo.py
 py_duoduo|多多影视[py]|type: 3|api: https://clun.top/py/duoduo.py
 py_oule|欧乐影院[py]|type: 3|api: https://clun.top/py/oule.py
-py_juok3|剧OK[py]|type: 3|api: https://clun.top/py/juok3.py
 py_fqdm|番茄动漫[py]|type: 3|api: https://clun.top/py/fqdm.py
 py_高清电影|高清电影[py]|type: 3|api: https://clun.top/py/高清电影.py
 py_金牌影院|金牌影院[py]|type: 3|api: https://clun.top/py/goldmedal.py
@@ -122,10 +121,9 @@ K客|💝分享库克|type: 3|api: https://pan.szfx.top/down.php/0c3d47e0fc18c4f
 盘库|💝分享盘库|type: 3|api: https://mpimg.cn/down.php/42c2170121ea4d0ce07e0d3dfc4d09d6.py
 小鹿|小鹿|type: 3|api: https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py
 聚会.py|💝分享多源|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/影探聚合.py
-懂骗_py|💝分享懂片|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/懂片.py
-片帝.py|💝分享片帝|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/片帝4K.py
+sz4k|💝分享山楂|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/山楂.py
+gg4k|💝分享咕咕|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/咕噜噜.py
 hT.py|💝分享河豚|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/河豚.py
-mnyy|💝分享米诺|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/分享者mino.py
 GZ|瓜子PY|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/瓜子APP.py
 ky4K|💝分享酷影|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/酷影聚.py
 ay4K|💝分享爱影|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/分享爱影.py
@@ -413,7 +411,8 @@ py_西饭短剧APP|✨py稀饭短剧✨乐哥甄选✨|type: 3|api: https://raw.
 21|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
 23|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
 24|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
-26|👖广东|type: 3|api: https://jsnz.pages.dev/f/06370ddf.py
+26|👖课堂|type: 3|api: https://jsnz.pages.dev/f/f7921d29.py
+27|👖广东|type: 3|api: https://jsnz.pages.dev/f/06370ddf.py
 测试专用|📌测试|type: 3|api: https://jsnz.pages.dev/f/e7124867.py
 热热影视|热热｜APP|type: 3|api: http://47.96.82.41:5188/svip/py/热播影视.py
 边缘影视|边缘｜影视|type: 3|api: http://47.96.82.41:5188/svip/py/边缘影视.py
@@ -473,6 +472,10 @@ py_好帅|雷蒙影视 | 🧿好帅(PY)|type: 3|api: https://raw.githubuserconte
 py_甜圈|雷蒙影视 | 🧿甜圈(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/甜圈短剧.py
 py_嗷呜|雷蒙影视 | 🧿嗷呜(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/嗷呜动漫.py
 py_柠檬|雷蒙影视 | 🧿柠檬(PY)|type: 3|api: https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/html/LIVES.py
+py_juok3|剧OK[py]|type: 3|api: https://clun.top/py/juok3.py
+懂骗_py|💝分享懂片|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/懂片.py
+片帝.py|💝分享片帝|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/片帝4K.py
+mnyy|💝分享米诺|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/分享者mino.py
 push_agent|UC盘|type: 3|api: https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py
 11|👖网盘|type: 3|api: https://jsnz.pages.dev/f/261c1664.py
 22|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
