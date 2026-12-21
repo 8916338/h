@@ -1,5 +1,5 @@
 {
-  "wallpaper": "https://imgs.catvod.com/",
+  "wallpaper": "https://wallpaper-1tg.pages.dev/",
   "spider": "https://raw.githubusercontent.com/zheng197600/tvbox/main/jar/XBPQ.jar",
   "lives": [
     {
@@ -503,14 +503,6 @@
       "quickSearch": 1
     },
     {
-      "key": "豌豆PRO",
-      "name": "豌豆PRO",
-      "type": 3,
-      "api": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/jie20091116/cat/342e485104866a1205e18f466fbca64a4d407103/TVBOX/PY/PYhudie/%E8%B1%8C%E8%B1%86PRO.py",
-      "searchable": 1,
-      "quickSearch": 1
-    },
-    {
       "key": "短剧聚合",
       "name": "短剧聚合",
       "type": 3,
@@ -696,17 +688,6 @@
       }
     },
     {
-      "key": "天鹅影视",
-      "name": "天鹅影视",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "分类url": "https://www.tianey.org/"
-      }
-    },
-    {
       "key": "蛋蛋魔法",
       "name": "蛋蛋魔法",
       "type": 3,
@@ -759,6 +740,28 @@
       "quickSearch": 1,
       "ext": {
         "分类url": "https://www.zjuba4.com/"
+      }
+    },
+    {
+      "key": "红叶影院",
+      "name": "红叶影院",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "分类url": "https://www.hyyycn.cc/"
+      }
+    },
+    {
+      "key": "88影视",
+      "name": "88影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "分类url": "https://www.movietv88.cc/"
       }
     },
     {
@@ -846,6 +849,14 @@
       "quickSearch": 1
     },
     {
+      "key": "淘片资源",
+      "name": "淘片资源",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
       "key": "无水印采集",
       "name": "无水印采集",
       "type": 1,
@@ -898,8 +909,7 @@
       "name": "红牛资源",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/josn/",
-      "searchable": 1,
-      "quickSearch": 1
+      "searchable": 1
     },
     {
       "key": "U酷资源",
@@ -938,14 +948,6 @@
       "name": "吉吉资源",
       "type": 0,
       "api": "https://caiji.jjzyapi.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1
-    },
-    {
-      "key": "淘片资源",
-      "name": "淘片资源",
-      "type": 0,
-      "api": "https://taopianapi.com/cjapi/mc10/vod/xml.html",
       "searchable": 1,
       "quickSearch": 1
     },
