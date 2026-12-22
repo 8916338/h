@@ -1,11 +1,11 @@
 {
   "logo": "https://ncstatic-file.clewm.net/rsrc/2025/0930/20/945a6372224243d3f3d63cb309c0b7b1.png",
-  "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/6599aab4db514429abf684b780aaac1d.png;md5;b5974a48d78e156b34cb328e1087950d",
+  "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "sites": [
     {
       "key": "豆瓣2",
-      "name": "📢网络收集免费仅限测试用内置接口会崩溃！",
+      "name": "📢仅限测试用，请勿演示贩卖购买，谨防上当受骗！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -51,7 +51,7 @@
         ],
         "url_key": "csp_wogg1",
         "threadinfo": {
-          "chunksize": 249,
+          "chunksize": 275,
           "threads": 16
         }
       }
@@ -70,7 +70,7 @@
         ],
         "url_key": "http://xn--dd2-mf3g9f.v.nxog.top/m/woog2",
         "threadinfo": {
-          "chunksize": 228,
+          "chunksize": 290,
           "threads": 16
         }
       }
@@ -366,7 +366,7 @@
     {
       "name": "欧歌dd2",
       "type": 0,
-      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c6",
+      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c7",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10

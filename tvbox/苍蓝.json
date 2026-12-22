@@ -5,7 +5,7 @@
   "sites": [
     {
       "key": "豆瓣",
-      "name": "🔰苍蓝小站🔰",
+      "name": "🔰苍蓝测试接口🔰",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -23,7 +23,7 @@
     },
     {
       "key": "预告",
-      "name": "🌀Q群：1091398307🌀",
+      "name": "🌀Q群：1030964575🌀",
       "type": 3,
       "api": "csp_YGP",
       "searchable": 0
@@ -171,7 +171,7 @@
   ],
   "parses": [
     {
-      "name": "QQ群：1091398307",
+      "name": "QQ群：1030964575",
       "type": 0,
       "url": "https://jx.xmflv.com/?url="
     }

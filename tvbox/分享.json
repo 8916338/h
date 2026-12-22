@@ -229,6 +229,36 @@
       "ext": {}
     },
     {
+      "key": "dongpiandi",
+      "name": "💝分享懂片",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/qist/tvbox/master/py/懂片帝.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "厂长影视",
+      "name": "💝分享厰長",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/qist/tvbox/master/js/厂长资源.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "ikanpp",
+      "name": "💝分享IKan",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/qist/tvbox/master/py/ikanpp.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
       "key": "sz4k",
       "name": "💝分享米诺",
       "type": 3,

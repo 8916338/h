@@ -503,6 +503,38 @@
       "quickSearch": 1
     },
     {
+      "key": "小鹿影视",
+      "name": "小鹿影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/分享者小鹿.py",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "小蜜蜂",
+      "name": "小蜜蜂",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/小蜜蜂.py",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "开端影视",
+      "name": "开端影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/开端影视.py",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "八戒影视",
+      "name": "八戒影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/zheng197600/jaychouqq/main/yingshi/py8/八戒影视.py",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
       "key": "短剧聚合",
       "name": "短剧聚合",
       "type": 3,
@@ -762,6 +794,39 @@
       "quickSearch": 1,
       "ext": {
         "分类url": "https://www.movietv88.cc/"
+      }
+    },
+    {
+      "key": "看戏影视",
+      "name": "看戏影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "分类url": "https://www.kanxiya.com/"
+      }
+    },
+    {
+      "key": "CN影院",
+      "name": "CN影院",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "分类url": "https://cnystv.com/"
+      }
+    },
+    {
+      "key": "C影院",
+      "name": "C影院",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "分类url": "https://www.c-tv6.cc/"
       }
     },
     {
