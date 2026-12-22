@@ -2237,18 +2237,18 @@
     },
     {
       "key": "py_shanzha",
-      "name": "山楂影视[py]",
+      "name": "💝分享山楂",
       "type": 3,
-      "api": "https://clun.top/py/shanzha.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/shanzha.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "py_qiyoudy",
-      "name": "奇优影视[py]",
+      "name": "💝分享奇优",
       "type": 3,
-      "api": "https://clun.top/py/qiyoudy.py",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/qiyoudy.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -4946,7 +4946,7 @@
     },
     {
       "key": "sz4k",
-      "name": "💝分享山楂",
+      "name": "💝分享米诺",
       "type": 3,
       "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/山楂.py",
       "searchable": 1,

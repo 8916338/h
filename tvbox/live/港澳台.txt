@@ -205,7 +205,7 @@
         <h2 data-i18n="contact.h2">联系我们</h2>
         <p class="lede" data-i18n="contact.lede">商务合作、部署咨询或使用问题，欢迎通过以下方式联系。</p>
         <ul class="contact-list">
-          <li><span data-i18n="contact.email_label">邮箱</span>：<a href="/cdn-cgi/l/email-protection#85e8fce6efffe7c5e2e8e4ece9abe6eae8"><span class="__cf_email__" data-cfemail="731e0a1019091133141e121a1f5d101c1e">[email&#160;protected]</span></a></li>
+          <li><span data-i18n="contact.email_label">邮箱</span>：<a href="/cdn-cgi/l/email-protection#b3decad0d9c9d1f3d4ded2dadf9dd0dcde"><span class="__cf_email__" data-cfemail="4e23372d24342c0e29232f2722602d2123">[email&#160;protected]</span></a></li>
           <li><span data-i18n="contact.qq_label">QQ 群</span>：29571076</li>
           <li><span data-i18n="contact.tg_label">Telegram</span>：<a href="https://t.me/zjjtv" target="_blank" rel="noopener">https://t.me/zjjtv</a></li>
         </ul>
@@ -223,7 +223,7 @@
         <a href="/js-rules" data-i18n="nav.docs">JS 规则</a>
         <a href="/download.html" data-i18n="nav.download">下载</a>
         <a href="https://tvlive.app" target="_blank" rel="noopener" data-i18n="nav.online">在线观看</a>
-        <a href="/cdn-cgi/l/email-protection#335e4a5059495173545e525a5f1d505c5e"><span class="__cf_email__" data-cfemail="bdd0c4ded7c7dffddad0dcd4d193ded2d0">[email&#160;protected]</span></a>
+        <a href="/cdn-cgi/l/email-protection#f4998d979e8e96b49399959d98da979b99"><span class="__cf_email__" data-cfemail="bcd1c5dfd6c6defcdbd1ddd5d092dfd3d1">[email&#160;protected]</span></a>
         <a href="https://t.me/zjjtv" target="_blank" rel="noopener">Telegram</a>
         <span data-i18n="foot.contact">QQ群 29571076</span>
       </nav>
