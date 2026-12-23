@@ -115,6 +115,8 @@ TangDou_Spider|💝分享糖豆|type: 3|api: https://raw.githubusercontent.com/m
 csp_XYQHikerNm|💖分享在线|type: 3|api: https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/八戒影视.py
 小苹果.py|💝分享苹果|type: 3|api: https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享者小苹果.py
 橘汁|橘汁|type: 3|api: https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py
+mqxhtv|💝分享星河|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/幕启星河.py
+fktv|💝分享凡客|type: 3|api: https://raw.githubusercontent.com/maoystv/6/main/PY/凡客.py
 大师兄|💝分享师兄|type: 3|api: https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py
 K看客|💝分享看客|type: 3|api: https://pan.szfx.top/down.php/5791f643190c0b70cea7eb7845256738.py
 K客|💝分享库克|type: 3|api: https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py
@@ -197,6 +199,7 @@ py_网易云音乐|💖分享网易|type: 3|api: https://gh-proxy.org/https://ra
 cy_kafei|初忆┃咖啡体育|type: 3|api: https://gitee.com/cycod/tvbox/raw/master/kfty.py
 cy_cctv|初忆┃央卫视频|type: 3|api: https://gitee.com/cycod/tvbox/raw/master/cctv.py
 push_agent1|UC盘|type: 3|api: https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py
+追忆|追忆|type: 3|api: https://pan.szfx.top/down.php/df8416dcdee4dab62d8dd3c3a8e43831.py
 漫国|漫国|type: 3|api: https://meow.668yun.top/api/s/HbTHpqxjkBpL890ploo4GZ7TaVCdAfVu/动漫共和国.py
 影视iy|影视iy|type: 3|api: https://mpimg.cn/down.php/a9b8ced9c81a230f4239c7c6f4e4d3d3.py
 爱影视|爱影视|type: 3|api: https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py
@@ -242,6 +245,7 @@ VIP兔|VIP兔 | 影视|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/m
 可可影视|可可影视|type: 3|api: https://raw.githubusercontent.com/zheng197600/tvbox/main/js/可可影视.py
 FreeOK|FreeOK | 影视|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/FreeOK.py
 听书网|听书网|type: 3|api: https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/%E5%90%AC%E4%B9%A6%E7%BD%91456.py
+275听书|275听书|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/275听书.py
 jieys|界影视|type: 3|api: https://raw.bgithub.xyz/MingHoChen/tvbox_cluntop/refs/heads/main/py/py_jieyingshi.py
 河马短剧|🦛┃河马┃短剧|type: 3|api: https://play.iptv365.org/肥猫/api/HMDJ.py
 橘子py|🙊橘子｜4K|type: 3|api: https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/jd4k.py
@@ -357,7 +361,6 @@ cctv|央视|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/cctv.py
 pomo|pomo|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/pomo.py
 枫叶影院PY|枫叶影院|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/枫叶影院.py
 韩小圈|韩小圈|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/韩小圈.py
-275听书|275听书|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/275听书.py
 枫叶|枫叶音乐|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/枫叶.py
 KW音乐|KW音乐|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/KW音乐.py
 千千音乐|千千音乐|type: 3|api: https://gitee.com/kevin0973/lc/raw/master/lib/千千音乐.py
