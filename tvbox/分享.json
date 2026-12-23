@@ -176,6 +176,24 @@
       "ext": ""
     },
     {
+      "key": "mqxhtv",
+      "name": "💝分享星河",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/幕启星河.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "fktv",
+      "name": "💝分享凡客",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/凡客.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "name": "💝分享师兄",
       "key": "大师兄",
       "type": 3,

@@ -1,11 +1,11 @@
 {
   "logo": "https://ncstatic-file.clewm.net/rsrc/2025/0930/20/945a6372224243d3f3d63cb309c0b7b1.png",
-  "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
+  "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1223/21/b07d83adf41d4d4b95d58bf7a177c603.png;md5;f8b2d1faba0897852899d27b171c2485",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "sites": [
     {
       "key": "豆瓣2",
-      "name": "📢仅限测试用，请勿演示贩卖购买，谨防上当受骗！",
+      "name": "📢万事顺意、喜气洋洋、阖家幸福、岁岁平安！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -51,7 +51,7 @@
         ],
         "url_key": "csp_wogg1",
         "threadinfo": {
-          "chunksize": 275,
+          "chunksize": 238,
           "threads": 16
         }
       }
@@ -70,7 +70,7 @@
         ],
         "url_key": "https://xn--tkh-mf3g9f.v.nxog.top/m/woog2",
         "threadinfo": {
-          "chunksize": 290,
+          "chunksize": 258,
           "threads": 16
         }
       }
@@ -366,7 +366,7 @@
     {
       "name": "欧歌tkh",
       "type": 0,
-      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4c7",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4c8",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
