@@ -260,7 +260,7 @@
     },
     {
       "name": "tv",
-      "url": "https://a.nxog.top/m/tv/没了?ou=4c8",
+      "url": "https://a.nxog.top/m/tv/没了?ou=4c9",
       "ua": "",
       "source": "a_nxog_top_m"
     },
@@ -1501,15 +1501,15 @@
       "source": "接口013"
     },
     {
-      "name": "🌐Guovin ┃ 全网聚合",
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
-      "ua": "okhttp/3.15",
-      "source": "接口013"
-    },
-    {
       "name": "📺EasyTV ┃ 熵侦卫视",
       "url": "https://easyzz.dpdns.org/api/tv.png",
       "ua": "",
+      "source": "接口013"
+    },
+    {
+      "name": "🌐Guovin ┃ 全网聚合",
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
+      "ua": "okhttp/3.15",
       "source": "接口013"
     },
     {
@@ -1940,7 +1940,7 @@
     },
     {
       "name": "tv1线",
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4c8",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4c9",
       "ua": "",
       "source": "欧歌1"
     },
@@ -2102,13 +2102,13 @@
     },
     {
       "name": "欧歌tkh",
-      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4c8",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4c9",
       "ua": "",
       "source": "讴歌tkh"
     },
     {
       "name": "欧歌dd2",
-      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c8",
+      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c9",
       "ua": "",
       "source": "讴歌家庭线路"
     },

@@ -5006,6 +5006,33 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "zy4ktv",
+      "name": "💝分享追忆",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/df8416dcdee4dab62d8dd3c3a8e43831.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xxgys",
+      "name": "💝分享西西",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/pomo修复v2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "幕启",
+      "name": "幕启",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/442c4d44236655659687fb98c2f62625.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "parses": [
