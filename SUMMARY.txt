@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261224_050712
+TVBox 接口抓取报告  20261225_050534
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -126,10 +126,10 @@ TVBox 接口抓取报告  20261224_050712
   文件: tvbox/传说.json
   成功URL: http://tjf1100.serv00.net
 
-[俊宇] okhttp/3.15
-  状态: JSON
-  文件: tvbox/俊宇.json
-  成功URL: http://home.jundie.top:81/top98.json
+[俊宇] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [clun] okhttp/3.15
   状态: JSON
@@ -256,10 +256,10 @@ TVBox 接口抓取报告  20261224_050712
   文件: None
   成功URL: 
 
-[dxawi] okhttp/3.15
-  状态: JSON
-  文件: tvbox/dxawi.json
-  成功URL: https://dxawi.github.io/0/0.json
+[dxawi] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [小盒子4K] okhttp/3.15
   状态: TEXT
@@ -536,10 +536,10 @@ TVBox 接口抓取报告  20261224_050712
   文件: tvbox/cnmb_cc_cd.json
   成功URL: http://cnmb.cc.cd/jk/xnf.json
 
-[dxawi.github.io] okhttp/3.15
-  状态: JSON
-  文件: tvbox/dxawi_github_io.json
-  成功URL: http://dxawi.github.io/0/0.json
+[dxawi.github.io] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [tvjuhe.mitetech.cn:5622] okhttp/3.15
   状态: JSON
@@ -736,10 +736,10 @@ TVBox 接口抓取报告  20261224_050712
   文件: None
   成功URL: 
 
-[ray] okhttp/3.15
-  状态: JSON
-  文件: tvbox/ray.json
-  成功URL: https://raw.githubusercontent.com/dxawi/0/main/0.json
+[ray] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [残月影视] 
   状态: FAILED
@@ -776,7 +776,7 @@ TVBox 接口抓取报告  20261224_050712
   文件: None
   成功URL: 
 
-[毛驴接口] okhttp/3.15
+[毛驴接口] okhttp/4.9.3
   状态: JSON
   文件: tvbox/毛驴接口.json
   成功URL: https://raw.githubusercontent.com/vcloudc/tvbox/main/tw/api.json
@@ -916,7 +916,7 @@ TVBox 接口抓取报告  20261224_050712
   文件: tvbox/南风1.json
   成功URL: https://play.iptv365.org/南风/api.json
 
-[刘备] okhttp/3.15
+[刘备] okhttp/4.9.3
   状态: JSON
   文件: tvbox/刘备.json
   成功URL: https://raw.githubusercontent.com/liu673cn/box/main/m.json
@@ -946,7 +946,7 @@ TVBox 接口抓取报告  20261224_050712
   文件: None
   成功URL: 
 
-[yw88075_js] okhttp/3.15
+[yw88075_js] okhttp/4.9.3
   状态: JSON
   文件: tvbox/yw88075_js.json
   成功URL: https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js.json
@@ -1376,7 +1376,7 @@ TVBox 接口抓取报告  20261224_050712
   文件: tvbox/接口019.json
   成功URL: https://raw.githubusercontent.com/523099929/tvbox/main/tvbox.json
 
-[接口020] okhttp/4.9.3
+[接口020] okhttp/3.15
   状态: JSON
   文件: tvbox/接口020.json
   成功URL: https://jihulab.com/blank7355005/box/-/raw/main/0.json
@@ -1396,12 +1396,12 @@ TVBox 接口抓取报告  20261224_050712
   文件: tvbox/接口023.json
   成功URL: https://raw.githubusercontent.com/liu673cn/box/main/m.json
 
-[接口024] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[接口024] okhttp/3.15
+  状态: JSON
+  文件: tvbox/接口024.json
+  成功URL: https://www.xn--rgv465a.top/pro.json
 
-[接口025] okhttp/3.15
+[接口025] okhttp/4.9.3
   状态: JSON
   文件: tvbox/接口025.json
   成功URL: https://raw.githubusercontent.com/hackyjso/box/main/jzy.txt
@@ -1526,7 +1526,7 @@ TVBox 接口抓取报告  20261224_050712
   文件: tvbox/接口049.json
   成功URL: http://mido.ittun.com/bh/box.json
 
-[接口050] okhttp/3.15
+[接口050] okhttp/4.9.3
   状态: TEXT
   文件: tvbox/接口050.json
   成功URL: https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json
@@ -1571,10 +1571,10 @@ TVBox 接口抓取报告  20261224_050712
   文件: tvbox/接口058.json
   成功URL: https://raw.githubusercontent.com/tushen6/Tattoo/refs/heads/main/OK/okys.json
 
-[接口059] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/接口059.json
-  成功URL: https://raw.githubusercontent.com/xiongjian83/TvBox/main/X.json
+[接口059] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [接口060] okhttp/3.15
   状态: JSON
