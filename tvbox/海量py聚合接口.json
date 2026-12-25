@@ -1427,9 +1427,9 @@
     },
     {
       "key": "猎手影视",
-      "name": "猎手｜影视",
+      "name": "🐆┃猎手┃影视",
       "type": 3,
-      "api": "http://47.96.82.41:5188/svip/py/猎手影视.py",
+      "api": "https://play.iptv365.org/肥猫/api/LSYS.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3695,9 +3695,9 @@
     },
     {
       "key": "央库云",
-      "name": "央视｜云聚",
+      "name": "☀央视🔹大全",
       "type": 3,
-      "api": "http://47.96.82.41:5188/svip/py/央库云.py",
+      "api": "https://raw.githubusercontent.com/vcloudc/tvbox/main/tw/py/央库云.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -5030,6 +5030,33 @@
       "name": "幕启",
       "type": 3,
       "api": "https://pan.szfx.top/down.php/442c4d44236655659687fb98c2f62625.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "csp_AppXY",
+      "name": "🎀️┃星牙┃短剧",
+      "type": 3,
+      "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "📺┃︎剧王┃短剧",
+      "name": "📺┃剧王┃短剧",
+      "type": 3,
+      "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "椰子",
+      "name": "💝分享椰子",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/00d2c2b1f00269354f1ec838663fa8f2.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

@@ -19,21 +19,15 @@
       "source": "47_120_41_246_8025"
     },
     {
-      "name": "电视狗",
-      "url": "https://zb.7778.uk",
+      "name": "Kimentanm",
+      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
       "source": "47_96_82_41"
     },
     {
-      "name": "电视狗1线",
-      "url": "http://47.120.41.246:8025/vip/jar/zb.php",
-      "ua": "",
-      "source": "47_96_82_41"
-    },
-    {
-      "name": "电视狗2线",
-      "url": "https://zb.7778.uk/starlink.m3u",
-      "ua": "",
+      "name": "综合直播",
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "ua": "bingcha/1.1 (mianfeifenxiang) ",
       "source": "47_96_82_41"
     },
     {
@@ -77,18 +71,6 @@
       "url": "https://sub.ottiptv.cc/yylunbo.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "8_138_7_223"
-    },
-    {
-      "name": "Kimentanm",
-      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "ua": "",
-      "source": "9280_kstore_space"
-    },
-    {
-      "name": "综合直播",
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang) ",
-      "source": "9280_kstore_space"
     },
     {
       "name": "DD",
@@ -260,7 +242,7 @@
     },
     {
       "name": "tv",
-      "url": "https://a.nxog.top/m/tv/没了?ou=4c9",
+      "url": "https://a.nxog.top/m/tv/没了?ou=4ca",
       "ua": "",
       "source": "a_nxog_top_m"
     },
@@ -1501,15 +1483,15 @@
       "source": "接口013"
     },
     {
-      "name": "📺EasyTV ┃ 熵侦卫视",
-      "url": "https://easyzz.dpdns.org/api/tv.png",
-      "ua": "",
-      "source": "接口013"
-    },
-    {
       "name": "🌐Guovin ┃ 全网聚合",
       "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
       "ua": "okhttp/3.15",
+      "source": "接口013"
+    },
+    {
+      "name": "📺EasyTV ┃ 熵侦卫视",
+      "url": "https://easyzz.dpdns.org/api/tv.png",
+      "ua": "",
       "source": "接口013"
     },
     {
@@ -1643,6 +1625,12 @@
       "url": "http://cjczydby.top/zxzb.m3u",
       "ua": "okhttp/3.15,AptvPlayer/1.4.0",
       "source": "接口030"
+    },
+    {
+      "name": "盛世直播",
+      "url": "http://47.120.41.246:8025/vip/jar/zb.php",
+      "ua": "",
+      "source": "接口031"
     },
     {
       "name": "平台直播2线",
@@ -1940,7 +1928,7 @@
     },
     {
       "name": "tv1线",
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4c9",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4ca",
       "ua": "",
       "source": "欧歌1"
     },
@@ -1961,6 +1949,12 @@
       "url": "https://fy.188766.xyz/?ip=&mima=mianfeidehaimaiqian&json=true",
       "ua": "bingcha/1.1",
       "source": "毛驴接口"
+    },
+    {
+      "name": "Kimentanm7线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "潇洒"
     },
     {
       "name": "tv2线",
@@ -2053,62 +2047,14 @@
       "source": "裤佬线路"
     },
     {
-      "name": "👖裤佬抖音直播",
-      "url": "https://douyin.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬快手直播",
-      "url": "https://kuaishou.445569.xyz/list.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬虎牙直播",
-      "url": "https://hhhy.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬斗鱼直播",
-      "url": "https://douyu.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬酷狗直播",
-      "url": "https://kugou.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬Twitch直播",
-      "url": "https://twitch.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "👖裤佬TikTok直播",
-      "url": "https://tiktok.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
-      "name": "🍿华视界APP抓包",
-      "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
       "name": "欧歌tkh",
-      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4c9",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/tv/没了?ou=4ca",
       "ua": "",
       "source": "讴歌tkh"
     },
     {
       "name": "欧歌dd2",
-      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4c9",
+      "url": "https://xn--dd2-mf3g9f.v.nxog.top/m/tv/没了?ou=4ca",
       "ua": "",
       "source": "讴歌家庭线路"
     },

@@ -7,36 +7,10 @@ acfun|A站｜4K(JX)|type: 1|api: https://nm.4688888.xyz/vod/acfun.php/provide/vo
 feifan|🍀┃非凡┃资源|type: 1|api: http://ffzy5.tv/api.php/provide/vod
 tiantang|🍀┃天堂┃资源|type: 1|api: https://api.dyttcj.com/api.php/provide/vod
 JuLiang|🍀┃巨量┃资源|type: 1|api: https://api.juliang.live/api/provide/vod
-dyttzy|电影天堂|type: 1|api: http://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list
-ryzy|牛牛资源|type: 1|api: https://api.niuniuzy.me/api.php/provide/vod/
-bfzy|暴风资源|type: 1|api: https://bfzyapi.com/api.php/provide/vod/?ac=list
-tyyszy|天涯资源|type: 1|api: https://tyyszy.com/api.php/provide/vod/?ac=list
-ffzy|非凡影视|type: 1|api: http://ffzy5.tv/api.php/provide/vod/?ac=list
-zy360|360资源|type: 1|api: https://360zy.com/api.php/provide/vod/?ac=list
-maotaizy|茅台资源|type: 1|api: https://caiji.maotaizy.cc/api.php/provide/vod/?ac=list
-jisu|极速资源|type: 1|api: https://jszyapi.com/api.php/provide/vod/?ac=list
-dbzy|豆瓣资源|type: 1|api: https://dbzy.tv/api.php/provide/vod/?ac=list
-ckzy|C K 资源|type: 1|api: https://api.xinlangapi.com/xinlangapi.php/provide/vod
-mdzy|魔都资源|type: 1|api: https://www.mdzyapi.com/api.php/provide/vod/?ac=list
-zuid|最大资源|type: 1|api: https://api.zuidapi.com/api.php/provide/vod/?ac=list
-yinghua|樱花资源|type: 1|api: https://api.ukuapi88.com/api.php/provide/vod/?ac=list
-wujin|影视 • 无尽|type: 1|api: https://api.wujinapi.com/api.php/provide/vod/
-heimuer|虎牙资源|type: 1|api: https://www.huyaapi.com/api.php/provide/vod/?ac=list
-lzi|量子资源|type: 1|api: https://cj.lziapi.com/api.php/provide/vod/?ac=list
-suonizy|索尼资源|type: 1|api: https://www.hongniuzy2.com/api.php/provide/vod/?ac=list
-site_mwek7dk983bmn|火狐资源|type: 1|api: https://hhzyapi.com/api.php/provide/vod/?ac=list
-site_mwek85v84fy7d|速播资源|type: 1|api: https://subocaiji.com/api.php/provide/vod/?ac=list
-site_mwek92qu36q2c|百度资源|type: 1|api: https://api.apibdzy.com/api.php/provide/vod/?ac=list
-site_mwek9i4l1p0tt|闪电资源|type: 1|api: http://sdzyapi.com/api.php/provide/vod/?ac=list
-site_mwekapidnvcvu|丫丫资源|type: 1|api: https://cj.yayazy.net/api.php/provide/vod/?ac=list
-site_mwekdvp9jrvf5|豪华资源|type: 1|api: https://hhzyapi.com/api.php/provide/vod
-wwzy|旺旺短剧|type: 1|api: https://wwzy.tv/api.php/provide/vod/?ac=list
-ruyi|如意资源|type: 1|api: https://cj.rycjapi.com/api.php/provide/vod/?ac=list
-wolong|卧龙资源|type: 1|api: https://wolongzyw.com/api.php/provide/vod/?ac=list
+360资源|360资源|type: 1|api: https://360zy.com/api.php/provide/vod/?ac=list
 ikun|ikun|type: 1|api: http://127.0.0.1:10079/p/0/proxy/https://ikunzyapi.com/api.php/provide/vod/?
-360资源|🍀｜360｜采集|type: 1|api: https://360zy.com/api.php/seaxml/vod/
 haiwaikan|海外看|type: 1|api: http://127.0.0.1:10079/p/0/proxy/https://haiwaikan.com/api.php/provide/vod?
-暴風|影视 • 暴風[直连]|type: 1|api: https://apibfzy.com/api.php/provide/vod/
+暴風|影视 | 暴風[直连]|type: 1|api: https://bfzyapi.com/api.php/provide/vod/?ac=list
 索尼|影视 | 索尼[直连]|type: 0|api: https://suoniapi.com/api.php/provide/vod/at/xml/
 快帆|快帆|type: 1|api: http://127.0.0.1:10079/p/0/proxy/https://api.kuaifan.tv/api.php/provide/vod?
 量子|量子 | 采集|type: 1|api: https://lzzyapi.com/api.php/provide/vod/
@@ -49,10 +23,14 @@ MV_vod|卡拉OK┃采集|type: 1|api: https://tvbox-mv--leosam2048.repl.co/mv/vo
 xkyk_4k_pan|影视 • 星光4K[直连]|type: 1|api: https://xkykmovie.com/api/maccms
 天涯采集|影视 • 天涯|type: 1|api: http://tyyszy.com/api.php/provide/vod
 U酷资源風|影视 • 尤酷[直连]|type: 1|api: https://api.ukuapi.com/api.php/provide/vod/?ac=list
+极速资源|极速资源|type: 1|api: https://www.jisuzy.com/api.php/provide/vod/?ac=list
 建安采集|影视 • 建安|type: 1|api: http://154.219.117.232:9981/jacloudapi.php/provide/vod
 率率|影视 • 率率[直连]|type: 1|api: https://suonizy.com/api.php/provide/vod/?ac=list
+百度|百度 | 采集|type: 1|api: https://api.apibdzy.com/api.php/provide/vod/
+wujin|影视 • 无尽|type: 1|api: https://api.wujinapi.com/api.php/provide/vod/
 modu|影视 • 魔都|type: 1|api: https://caiji.moduapi.cc/api.php/provide/vod/
 zuidazy|影视 • 最大|type: 1|api: https://api.zuidapi.com/api.php/provide/vod/
+鸭鸭影视|鸭鸭影视|type: 1|api: https://cj.yayazy.net/api.php/provide/vod/?ac=list
 U酷影视|U酷影视|type: 0|api: https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml
 量子影视|量子影视|type: 0|api: https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/xml/
 非凡影视|✅非凡┃影视|type: 1|api: http://cj.ffzyapi.com//api.php/provide/vod
@@ -67,7 +45,7 @@ OK影视|OK影视|type: 1|api: https://api.okzyw.net/api.php/provide/vod/from/ok
 aqy|aqy|type: 0|api: https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/
 大众资源|大众资源|type: 1|api: https://dzzy.com/api.php/provide/vod/
 魔都资源采集网|魔都资源采集网|type: 0|api: https://www.mdzyapi.com/api.php/provide/vod/at/xml/
-极速资源|极速资源|type: 1|api: https://www.jisuzy.com/api.php/provide/vod/?ac=list
+豪华资源|🚶‍♂️豪华┃影视|type: 1|api: https://hhzyapi.com/api.php/provide/vod/?ac=list
 巨量资源网|巨量资源网|type: 0|api: https://api.juliang.live/api/provide/vod/at/xml/
 豆瓣资源|🌼豆瓣┃影视🌼|type: 1|api: https://caiji.dbzy5.com/api.php/provide/vod
 旺旺资源|旺旺资源|type: 1|api: https://api.wwzy.tv/api.php/provide/vod/?ac=list
@@ -115,6 +93,7 @@ feisu|🛰️飞速┃采集|type: 1|api: https://www.feisuzyapi.com/api.php/pro
 创享|创享 | 采集|type: 1|api: https://ys.cxkjg.cn/api/provide/vod/
 无尽|无尽 | 采集|type: 1|api: https://api.wujinapi.me/api.php/provide/vod/
 金鹰|金鹰|点播|type: 1|api: https://jinyingzy.com/api.php/provide/vod/
+新浪|新浪 | 采集|type: 1|api: https://api.xinlangapi.com/xinlangapi.php/provide/vod/
 速播|速播 | 采集|type: 1|api: https://subocj.com/api.php/provide/vod/
 优质|优质 | 采集|type: 1|api: https://api.yyzy-tv.vip/inc/apijson.php
 樱花|樱花 | 采集|type: 1|api: https://m3u8.apiyhzy.com/api.php/provide/vod/
@@ -125,7 +104,7 @@ feisu|🛰️飞速┃采集|type: 1|api: https://www.feisuzyapi.com/api.php/pro
 光速|光速 | 采集|type: 1|api: https://api.guangsuapi.com/api.php/provide/vod/
 如意|如意 | 采集|type: 1|api: https://cj.rycjapi.com/api.php/provide/vod/
 极速|极速 | 采集|type: 1|api: https://jszyapicj.com/api.php/provide/vod/
-百度|百度 | 采集|type: 1|api: https://api.apibdzy.com/api.php/provide/vod/
+牛牛|牛牛 | 采集|type: 1|api: https://api.niuniuzy.me/api.php/provide/vod/
 鸭鸭|鸭鸭 | 采集|type: 1|api: https://cj.yayazy.net/api.php/provide/vod/
 牛牛影视|牛牛影视|type: 1|api: https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json
 飘零影视|飘零影视|type: 1|api: https://p2100.net/api.php/provide/vod/?ac=list
@@ -138,7 +117,7 @@ iKun资源|iKun资源|type: 0|api: https://ikunzyapi.com/api.php/provide/vod/at/
 点播源|点播源|type: 0|api: http://www.xyba.cn/api.php/provide/vod/at/xml/
 360资源ZZ|360资源ZZ|type: 1|api: https://360zyzz.com/api.php/provide/vod
 OK资源|OK资源┃刺桐|type: 1|api: https://api.okzyw.net/api.php/provide/vod/?ac=list
-U酷资源|U酷资源|type: 0|api: https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea
+U酷资源|U酷资源|type: 1|api: https://api.ukuapi88.com/api.php/provide/vod/?ac=list
 爱蛋资源|爱蛋资源|type: 1|api: https://lovedan.net/api.php/provide/vod
 爱奇艺资源|爱奇艺资源|type: 1|api: https://iqiyizyapi.com/api.php/provide/vod
 暴风资源2|暴风资源2|type: 1|api: http://bf.xoxowin86cisyap.com/api.php/provide/vod
@@ -150,6 +129,7 @@ U酷资源|U酷资源|type: 0|api: https://api.ukuapi88.com/api.php/provide/vod/
 快车资源|快车资源|type: 1|api: https://caiji.kuaichezy.org/api.php/provide/vod/?ac=list
 茅台资源|茅台资源┃刺桐|type: 1|api: https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/josn/
 猫眼资源|猫眼资源|type: 1|api: https://api.maoyanapi.top/api.php/provide/vod
+魔都资源|🤣魔都┃动漫|type: 1|api: https://caiji.moduapi.cc/api.php/provide/vod/?ac=list
 牛牛资源|牛牛资源|type: 0|api: https://api.niuniuzy.me/api.php/provide/vod/at/xml
 闪电API|闪电API|type: 1|api: https://sdzyapi.com/api.php/provide/vod
 闪电资源|闪电资源|type: 0|api: https://shandianzy.com/api.php/provide/vod/at/xml
@@ -197,18 +177,17 @@ bfzycj|👖裤佬丨暴风丨采集|type: 1|api: http://by.bfzyapi.com/api.php/p
 jszycj|👖裤佬丨极速丨采集|type: 1|api: https://jszyapi.com/api.php/provide/vod/from/jsm3u8/at/json
 映迷|📚七夏┃映迷|type: 1|api: https://www.inmi.app/api.php/provide/vod/
 高清资源网|📚七夏┃高大上|type: 1|api: https://api.1080zyku.com/inc/apijson.php
-魔都资源|🤣魔都┃动漫|type: 1|api: https://caiji.moduapi.cc/api.php/provide/vod/?ac=list
 sohu|搜狐|type: 1|api: http://tvbox-1-g5221611.deta.app/vod/sohu
 官采|💝分享官源|type: 1|api: https://cj.jusj.top/api.php/provide/vod/?ac=list
 奇异果|💖分享异果|type: 0|api: https://iqiyizyapi.com/api.php/provide/vod/at/xml/
 优质资源|优质资源┃刺桐|type: 1|api: https://api.yyzy-tv.vip/inc/api_mac10_all.php
+如意资源|如意资源|type: 1|api: https://www.ryzyw.com/api.php/provide/vod/
 天堂资源|🌶天堂资源(官)|type: 1|api: http://vipmv.cc/api.php/provide/vod/
 天翼资源|天翼资源┃刺桐|type: 1|api: https://www.911ysw.top/tianyi.php/provide/vod/
-最大资源|最大资源┃刺桐|type: 1|api: https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/
+最大资源|最大资源|type: 1|api: https://api.zuidapi.com/api.php/provide/vod/?ac=list
 影剧资源|影剧资源┃刺桐|type: 1|api: https://caiji.maotaizy.cc/api.php/provide/vod/
 789资源|789资源┃刺桐|type: 1|api: http://www.caiji.cyou/api.php/provide/vod/
 金蝉资源|金蝉资源┃刺桐|type: 1|api: https://zy.jinchancaiji.com/api.php/provide/vod/
-如意资源|如意资源|type: 1|api: https://www.ryzyw.com/api.php/provide/vod/
 taiee96|极速┃零一|type: 1|api: https://ww96.taiee.xyz/api.php/provide/vod/
 cms_diyi|第一┃资源|type: 1|api: https://caiji.diyizy.net/api.php/provide/vod/
 cms_bfzy2|暴风┃镜像|type: 1|api: https://bfzy2.tv/api.php/provide/vod/
@@ -225,6 +204,7 @@ itv_10|HG┃资源|type: 1|api: https://hong.hgyx.vip/api.php/provide/vod/
 itv_11|天天┃影视|type: 1|api: http://www.zitv.cc/api.php/provide/vod/
 itv_13|闪电┃二号|type: 1|api: https://shandianzy.com/api.php/provide/vod/
 csp_xml_天空|❤天空资源|type: 1|api: https://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8/?ac=list
+csp_xml_无尽|❤无尽资源|type: 1|api: https://api.wujinapi.me/api.php/provide/vod/?ac=list
 csp_xml_光速|❤光速资源|type: 1|api: https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/
 csp_xml_优质|❤优质资源|type: 1|api: https://api.1080zyku.com/inc/api_mac10.php?ac=list
 csp_xml_新浪|❤新浪资源|type: 1|api: https://api.xinlangapi.com/xinlangapi.php/provide//vod/
@@ -268,6 +248,8 @@ M3U8资源|🍇M3U8资源(官)|type: 1|api: https://www.zycaiji.net:7788/api.php
 千寻时光|🍱千寻时光(聚)|type: 1|api: http://wy.dqyhg.cn/api.php/provide/vod/
 MX 影院|🌭MX 影院(聚)|type: 1|api: http://49.235.107.145:81/api.php/provide/vod/
 MBO 影视|🍹MBO 影视(聚)|type: 0|api: https://www.mbomovie.com/api.php/provide/vod/at/xml/
+huya_虎牙采集|🐯虎牙┃采集|type: 1|api: https://www.huyaapi.com/api.php/provide/vod/?ac=list
+速博资源|速博资源|type: 1|api: https://subocaiji.com/api.php/provide/vod/?ac=list
 西瓜资源|西瓜资源|type: 1|api: https://xiguazy.tv/api.php/provide/vod/
 大众影视|大众影视|type: 1|api: https://cdn.dzzyapi.com/api.php/provide/vod/
 爱奇艺会员〔官源〕|🐝爱奇艺〔官源〕|type: 1|api: https://ikaola.tv/api.php/provide/vod/from/qiyi/?ac=list
@@ -354,6 +336,7 @@ CNTV低分辨|CNTV低分辨|type: 1|api: https://zhangqun1818.serv00.net/cctv.ph
 金鹰点播|金鹰点播|type: 1|api: https://jinyingzy.com/api.php/provide/vod/?ac=list
 乡村电视|乡村电视|type: 1|api: https://9c74296dd85649b3a03c0d438b3b0374.sg2.agentos-app.run/api.php/provide/vod/
 极风采集|极风采集|type: 1|api: https://2229527.xyz/caiji/wsy/wsy.php
+卧龙资源|影视 | 卧龙资源[直连]|type: 1|api: https://wolongzyw.com/api.php/provide/vod/?ac=list
 小绵阳采集|影视 | 小绵阳|type: 1|api: https://vs.okcdn100.top/api.php/provide/vod
 天翼影视|天翼｜影视|type: 1|api: http://7.qqqtv.top/api.php/provide/vod/
 豆瓣采集资源|豆瓣 | 采集|type: 1|api: https://caiji.dbzy.tv/api.php/provide/vod/from/dbm3u8/at/josn/
@@ -373,6 +356,31 @@ vod_无线|雷蒙影视 | ️🚀无线|type: 1|api: https://api.wuxianzy.net/ap
 vod_魔爪|雷蒙影视 | ️🚀魔爪|type: 1|api: https://mozhuazy.com/api.php/provide/vod/
 vod_蜂巢|雷蒙影视 | ️🚀蜂巢|type: 1|api: https://api.fczy888.me/api.php/provide/vod
 鸟叔采集6|6号采集【影片中插播的广告都有诈骗嫌疑,不要相信】|type: 1|api: https://www.feisuzyapi.com/api.php/provide/vod/
+dyttzy|电影天堂|type: 1|api: http://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list
+ryzy|牛牛资源|type: 1|api: https://api.niuniuzy.me/api.php/provide/vod/
+bfzy|暴风资源|type: 1|api: https://bfzyapi.com/api.php/provide/vod/?ac=list
+tyyszy|天涯资源|type: 1|api: https://tyyszy.com/api.php/provide/vod/?ac=list
+ffzy|非凡影视|type: 1|api: http://ffzy5.tv/api.php/provide/vod/?ac=list
+zy360|360资源|type: 1|api: https://360zy.com/api.php/provide/vod/?ac=list
+maotaizy|茅台资源|type: 1|api: https://caiji.maotaizy.cc/api.php/provide/vod/?ac=list
+jisu|极速资源|type: 1|api: https://jszyapi.com/api.php/provide/vod/?ac=list
+dbzy|豆瓣资源|type: 1|api: https://dbzy.tv/api.php/provide/vod/?ac=list
+ckzy|C K 资源|type: 1|api: https://api.xinlangapi.com/xinlangapi.php/provide/vod
+mdzy|魔都资源|type: 1|api: https://www.mdzyapi.com/api.php/provide/vod/?ac=list
+zuid|最大资源|type: 1|api: https://api.zuidapi.com/api.php/provide/vod/?ac=list
+yinghua|樱花资源|type: 1|api: https://api.ukuapi88.com/api.php/provide/vod/?ac=list
+heimuer|虎牙资源|type: 1|api: https://www.huyaapi.com/api.php/provide/vod/?ac=list
+lzi|量子资源|type: 1|api: https://cj.lziapi.com/api.php/provide/vod/?ac=list
+suonizy|索尼资源|type: 1|api: https://www.hongniuzy2.com/api.php/provide/vod/?ac=list
+site_mwek7dk983bmn|火狐资源|type: 1|api: https://hhzyapi.com/api.php/provide/vod/?ac=list
+site_mwek85v84fy7d|速播资源|type: 1|api: https://subocaiji.com/api.php/provide/vod/?ac=list
+site_mwek92qu36q2c|百度资源|type: 1|api: https://api.apibdzy.com/api.php/provide/vod/?ac=list
+site_mwek9i4l1p0tt|闪电资源|type: 1|api: http://sdzyapi.com/api.php/provide/vod/?ac=list
+site_mwekapidnvcvu|丫丫资源|type: 1|api: https://cj.yayazy.net/api.php/provide/vod/?ac=list
+site_mwekdvp9jrvf5|豪华资源|type: 1|api: https://hhzyapi.com/api.php/provide/vod
+wwzy|旺旺短剧|type: 1|api: https://wwzy.tv/api.php/provide/vod/?ac=list
+ruyi|如意资源|type: 1|api: https://cj.rycjapi.com/api.php/provide/vod/?ac=list
+wolong|卧龙资源|type: 1|api: https://wolongzyw.com/api.php/provide/vod/?ac=list
 暴风|暴风 | 采集|type: 1|api: https://apibfzy.com/api.php/provide/vod/
 feifanapi|🍀非凡API|type: 1|api: https://api.ffzyapi.com/api.php/provide/vod
 豆瓣|豆瓣 | 采集|type: 1|api: https://caiji.dbzy5.com/api.php/provide/vod/
@@ -394,7 +402,6 @@ cms_gqc4|共共┃青春|type: 1|api: https://gqc4.top/api.php/provide/vod/
 电影星球|电影星球|type: 1|api: https://www.ysxq.cc/api.php/provide/vod
 巨量资源|巨量资源|type: 1|api: https://api.juliang.live/api/provide/vod
 请勿扒取|💝分享亢龙|type: 1|api: http://110.42.66.100:12678/api.php
-豪华资源|🥬┃豪华┃影视|type: 1|api: https://hhzyapi.com/api.php/provide/vod/?ac=list
 天空|🦄天空┃资源|type: 1|api: https://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8/?ac=list
 ①暴風|🌊暴風(采集)|type: 1|api: https://bfzyapi.com/api.php/provide/vod
 ①量子|🔃量子(采集)|type: 1|api: https://cj.lziapi.com/api.php/provide/vod
@@ -409,9 +416,7 @@ cms_gqc4|共共┃青春|type: 1|api: https://gqc4.top/api.php/provide/vod/
 Ikun资源|Ikun资源(切片)|type: 0|api: https://ikunzyapi.com/api.php/provide/vod/at/xml/
 bfzy_暴风|🌪️┃暴风┃采集|type: 1|api: https://bfzyapi.com/api.php/provide/vod/?ac=list
 hongniu_红牛|🐂┃红牛┃采集|type: 1|api: https://www.hongniuzy2.com/api.php/provide/vod/
-huya_虎牙采集|🐯虎牙┃采集|type: 1|api: https://www.huyaapi.com/api.php/provide/vod/?ac=list
 wujin_无尽|♾️┃无尽┃采集|type: 1|api: https://api.wujinapi.com/api.php/provide/vod/
-速博资源|速博资源|type: 1|api: https://subocaiji.com/api.php/provide/vod/?ac=list
 淘片资源|❤淘片资源|type: 1|api: https://taopianapi.com/cjapi/mc/vod/json.html
 360zy|360zy|type: 1|api: https://360zy.com/api.php/provide/vod
 csp_xml_百度资源|🐝百度资源|type: 1|api: https://api.apibdzy.com/api.php/provide/vod/
@@ -435,8 +440,6 @@ a9e6e326-5a44-5764-fcd1-addc4c76ab76|最大｜平安™|type: 1|api: https://api
 剧屋影视|剧屋影视|type: 1|api: https://m.juwu.tv/api.php/provide/vod/
 快龙影视|快龙影视|type: 0|api: https://lz.118318.xyz/api.php/provide/vod/at/xml
 创享采集|创享采集|type: 1|api: https://ys.cxkjg.cn/api/provide/vod/
-卧龙资源|影视 | 卧龙资源[直连]|type: 1|api: https://wolongzyw.com/api.php/provide/vod/?ac=list
-牛牛|牛牛|点播|type: 1|api: https://api.niuniuzy.me/api.php/provide/vod/
 csp_xml_红牛资源|🐝红牛资源|type: 1|api: https://www.hongniuzy2.com/api.php/provide/vod/
 csp_xml_无尽资源|🐝无尽资源|type: 1|api: https://api.wujinapi.com/api.php/provide/vod/
 🚨暴风|暴风资源🔥无界|type: 1|api: https://bfzyapi.com/api.php/provide/vod/?ac=list
@@ -444,7 +447,6 @@ t1_新浪资源|🍃新浪资源┃采集|type: 1|api: https://api.xinlangapi.co
 采集┃新4K|采集┃新4K|type: 1|api: http://cmsyun2.qijiyun.vip/api.php/provide/vod/
 未来┃4K|未来┃4K|type: 1|api: http://110.42.66.100:12678/api.php
 csp_xml_百度|❤百度|type: 1|api: https://api.apibdzy.com/api.php/provide/vod/?ac=list
-csp_xml_无尽|❤无尽资源|type: 1|api: https://api.wujinapi.me/api.php/provide/vod/?ac=list
 日诚影院|日诚影院(聚)|type: 1|api: http://tv.rcz168.com/api.php/provide/vod/
 巨量|巨量 • 影视|type: 1|api: https://api.juliang.live/api/provide/vod
 TV无尽|🌻TV无尽🌻|type: 1|api: https://api.wujinapi.cc/api.php/provide/vod
