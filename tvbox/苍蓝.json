@@ -1,18 +1,18 @@
 {
-  "spider": "https://13537.kstore.vip/tvbox/lib/spider.jar",
+  "spider": "https://13537.kstore.vip/tvbox/苍蓝.jar",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wall",
   "logo": "https://p9.itc.cn/q_70/images03/20230119/7ef94aa2546243778f79744c3a3f22e7.gif",
   "sites": [
     {
       "key": "豆瓣",
-      "name": "🔰苍蓝测试接口🔰",
+      "name": "🔰苍蓝对外引流🔰",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
     },
     {
       "key": "文件",
-      "name": "🔰影链视界4K接口🔰",
+      "name": "🔰苍蓝vip接口，微信扫码🔰",
       "type": 3,
       "api": "csp_Market",
       "jar": "https://13537.kstore.vip/tvbox/lib/机哥剧圈.jar",
